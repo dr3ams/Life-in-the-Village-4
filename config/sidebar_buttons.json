@@ -5,6 +5,9 @@
 	"ftbquests": {
 		"quests": true
 	},
+	"superior_shop": {
+		"shop": true
+	},
 	"ftblibrary": {
 		"toggle.gamemode": true,
 		"toggle.rain": true,

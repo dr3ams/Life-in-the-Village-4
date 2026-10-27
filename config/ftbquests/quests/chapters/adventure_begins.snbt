@@ -746,110 +746,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["366659E50333BC5A"]
-			dependency_requirement: "one_started"
-			description: [
-				"Players earns knowledge points each time they use a grave's soul to enchant an item, when they free a soul from a receptacle, by praying near a decorative grave with a special item called Ankh of Pray (with a cooldown of 6 in-game hours), or by accomplishing the tombstone advancements."
-				""
-				"Theses points allow you to unlock some perks in a special gui \"Knowledge of Death\" (the keybind in \"misc\" is not defined by default)."
-				""
-				"The perks are small bonus related to all the features of tombstone, instead of providing them by default."
-			]
-			id: "2C5C6BA3B3AFEFD7"
-			rewards: [{
-				id: "688962A447F65683"
-				type: "xp"
-				xp: 100
-			}]
-			subtitle: "Chose your first knowledge of death"
-			tasks: [{
-				advancement: "tombstone:adventure/choose_knowledge"
-				criterion: ""
-				id: "518B97A059D9C268"
-				type: "advancement"
-			}]
-			x: -5.5d
-			y: -7.5d
-		}
-		{
-			dependencies: ["2C5C6BA3B3AFEFD7"]
-			description: [
-				"The Ankh allows you to use prayers by period."
-				""
-				"You can pray near a Decorative Grave giving you a chance to receive a beneficial effect or on certain creatures depending on your alignment."
-				""
-				"If your alignment is neutral or better, you can use Exorcism to convert a zombie-villager into a villager (or Zombify doing the opposite if your alignment is negative)"
-				""
-				"If your alignment is +1, you can use Prayer of Protection on a villager (or citizen of Minecolonies) preventing its next death."
-				""
-				"If your alignment is +2, you can use Prayer of Empathy to rally a tameable creature."
-			]
-			id: "0611628E78DF44FB"
-			rewards: [{
-				id: "453C2306AEB7BFD8"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "5A7D361140FECB49"
-				item: {
-					Count: 1
-					id: "tombstone:ankh_of_prayer"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: -6.5d
-			y: -7.5d
-		}
-		{
-			dependencies: ["2C5C6BA3B3AFEFD7"]
-			description: [
-				"The decorative graves are special blocks with a fog particle only during the night."
-				""
-				"The decorative graves can be haunted by a soul. The soul stays until used and allows some enchants like magic scroll/tablet, or upgrade the grave's key."
-				""
-				"To build a decorative grave, you will need to collect Grave's Dust (the common way to obtain them is by killing undeads or with Cat Morning Gift), and one Essence of Undeath being an ingredient obtainable through the advancements (the first one is by finding how to select your favorite grave in the config in game) and rarely foundable on undeads, Cat Morning Gift and by fishing in deep water (but don't hope to find them by theses ways except by luck)."
-				""
-				"Rarely, a Grave Guardian can appear near a decorative grave. This guardian will protect the surroundings from hostile creatures and will offer to trade with the players. This is one way to obtain Grave's Dust and Essence of Undeath. During special events, the trades may differ."
-			]
-			icon: "tombstone:essence_of_undeath"
-			id: "1747432114401210"
-			rewards: [{
-				id: "2ECF31D51DEB3A77"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [
-				{
-					id: "7FD817A158BC24AB"
-					item: "tombstone:essence_of_undeath"
-					type: "item"
-				}
-				{
-					id: "63E06DA1257CDC4A"
-					item: "tombstone:grave_dust"
-					type: "item"
-				}
-				{
-					id: "0707C6E6A7C3A185"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "tombstone:decorative_graves"
-						}
-					}
-					title: "Any #tombstone:decorative_graves"
-					type: "item"
-				}
-			]
-			x: -5.0d
-			y: -8.5d
-		}
-		{
 			dependencies: ["35A027D4B827463C"]
 			id: "366659E50333BC5A"
 			shape: "hexagon_important"
@@ -1412,7 +1308,7 @@
 				id: "747B9E78636AABC1"
 				type: "advancement"
 			}]
-			x: -3.5d
+			x: -4.0d
 			y: -7.5d
 		}
 		{
@@ -4104,8 +4000,8 @@
 				type: "item"
 			}]
 			tasks: [{
-				id: "4D72F6D0190701E4"
-				item: "astikorcarts:supply_cart"
+				id: "0A44B4B0CBE4AEE2"
+				item: "astikorcartsredux:oak_supply_cart"
 				type: "item"
 			}]
 			title: "Movement options"

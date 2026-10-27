@@ -10,6 +10,47 @@
 	quests: [
 		{
 			id: "0AADD30F4387FAA5"
+			rewards: [
+				{
+					count: 10
+					id: "2C598F740FE5626B"
+					item: "kubejs:copper_coin"
+					random_bonus: 10
+					type: "item"
+				}
+				{
+					count: 5
+					id: "6F35E9DD9987F937"
+					item: "kubejs:iron_coin"
+					random_bonus: 5
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4021E50A2C281CEB"
+					item: "kubejs:gold_coin"
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "07EC2491FF1DF53D"
+					item: "kubejs:diamond_coin"
+					random_bonus: 1
+					type: "item"
+				}
+				{
+					count: 10
+					id: "434E2D1C95FD7182"
+					item: "kubejs:monster_coin"
+					random_bonus: 5
+					type: "item"
+				}
+				{
+					id: "4409866A642CAD26"
+					type: "xp"
+					xp: 1000
+				}
+			]
 			tasks: [
 				{
 					id: "39AF966BEDF1317F"
@@ -187,15 +228,6 @@
 					item: {
 						Count: 1
 						id: "supplementaries:music_disc_heave_ho"
-						tag: { }
-					}
-					type: "item"
-				}
-				{
-					id: "18F7CE0F9037AE56"
-					item: {
-						Count: 1
-						id: "the_bumblezone:music_disc_flight_of_the_bumblebee_rimsky_korsakov"
 						tag: { }
 					}
 					type: "item"
@@ -576,6 +608,18 @@
 		}
 		{
 			id: "0F5C601327BB6BAE"
+			rewards: [
+				{
+					id: "1B3738286509E6F3"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "0255620E85F4E296"
+					item: "kubejs:diamond_coin"
+					type: "item"
+				}
+			]
 			tasks: [
 				{
 					id: "0A997B9C44C50A39"
@@ -809,6 +853,11 @@
 		}
 		{
 			id: "50F972738ED2B659"
+			rewards: [{
+				id: "2AE705ABF86C80E9"
+				type: "xp"
+				xp: 1000
+			}]
 			tasks: [
 				{
 					id: "7BE3BA961688908C"
@@ -929,6 +978,18 @@
 		}
 		{
 			id: "089FBD77ACBC4FE8"
+			rewards: [
+				{
+					id: "2FD97C4E0ABFE53D"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "2FEEC48180AC228E"
+					item: "kubejs:diamond_coin"
+					type: "item"
+				}
+			]
 			tasks: [
 				{
 					id: "056A0A6B63C6F200"
@@ -1134,43 +1195,48 @@
 					type: "item"
 				}
 				{
-					id: "7A2A4898160C90D4"
-					item: "bushes_update:miners_berries_juice"
-					type: "item"
-				}
-				{
-					id: "35125D1FED02AD47"
-					item: "bushes_update:golden_berries_juice"
-					type: "item"
-				}
-				{
-					id: "62C05B745C15C501"
-					item: "bushes_update:chorus_berries_juice"
-					type: "item"
-				}
-				{
-					id: "48F3CE32C411F2FF"
-					item: "bushes_update:shulker_berries_juice"
-					type: "item"
-				}
-				{
-					id: "78FCF7D40BE358FF"
-					item: "bushes_update:lava_berries_juice"
-					type: "item"
-				}
-				{
-					id: "5E41B58A36DC1A30"
-					item: "bushes_update:blue_berries_juice"
-					type: "item"
-				}
-				{
 					id: "62AA543AFAB0D35E"
 					item: "croptopia:tomato_juice"
 					type: "item"
 				}
 				{
-					id: "7C1F6CE96CACC84A"
-					item: "bushes_update:glowstone_berries_juice"
+					id: "475AEC6C20B7A3BE"
+					item: "morebushes:sweet_berry_juice"
+					type: "item"
+				}
+				{
+					id: "0CEA01BB5C1BC858"
+					item: "morebushes:blueberry_juice"
+					type: "item"
+				}
+				{
+					id: "3435485737BAA5F7"
+					item: "morebushes:miners_berry_juice"
+					type: "item"
+				}
+				{
+					id: "2144DA59612EC51E"
+					item: "morebushes:golden_berry_juice"
+					type: "item"
+				}
+				{
+					id: "6ED41BAC4D7B8E57"
+					item: "morebushes:glowstone_berry_juice"
+					type: "item"
+				}
+				{
+					id: "1F2DFD9EA14616C4"
+					item: "morebushes:lava_berry_juice"
+					type: "item"
+				}
+				{
+					id: "7E23DC41D8B5A79D"
+					item: "morebushes:shulker_berry_juice"
+					type: "item"
+				}
+				{
+					id: "6FE2EF415D3310C2"
+					item: "morebushes:chorus_berry_juice"
 					type: "item"
 				}
 			]
@@ -1480,6 +1546,18 @@
 		}
 		{
 			id: "58EB8AA7304A53D6"
+			rewards: [
+				{
+					id: "1696DCF04B051942"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "663CA6722B9ABFC4"
+					item: "kubejs:gold_coin"
+					type: "item"
+				}
+			]
 			tasks: [
 				{
 					id: "4B8D518172808BDC"

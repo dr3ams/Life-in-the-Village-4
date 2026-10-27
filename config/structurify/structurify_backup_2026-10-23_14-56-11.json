@@ -1,0 +1,43 @@
+{
+  "config_version": "2.0.43",
+  "config_datetime": "2026-10-23_14-53-51",
+  "general": {},
+  "structure_namespaces": [],
+  "structures": [
+    {
+      "name": "ati_structures:ancient_vessel",
+      "is_disabled": true
+    },
+    {
+      "name": "ati_structures:warden_monument",
+      "is_disabled": true
+    },
+    {
+      "name": "ati_structures:wither_cavern",
+      "is_disabled": true
+    }
+  ],
+  "structure_sets": [
+    {
+      "name": "create_rustic_structures:rustic_barn",
+      "spacing": 50,
+      "separation": 26
+    },
+    {
+      "name": "create_rustic_structures:rustic_smithy",
+      "spacing": 43,
+      "separation": 26
+    },
+    {
+      "name": "create_rustic_structures:rustic_well",
+      "spacing": 25,
+      "separation": 19
+    },
+    {
+      "name": "create_rustic_structures:rustic_windmill",
+      "spacing": 50,
+      "separation": 28
+    }
+  ],
+  "structure_template_pools": []
+}

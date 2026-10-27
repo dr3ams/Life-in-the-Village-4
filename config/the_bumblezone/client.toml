@@ -1,7 +1,7 @@
 # 
 #-----------------------------------------------------
 #
-# If on, Flight of the Bumblebee by Rimsky Korsakov will play when you have Wrath of the Hive effect on.
+# If on, custom songs will play when you have Wrath of the Hive effect on.
 #
 playWrathOfHiveEffectMusic = true
 # 
@@ -168,4 +168,22 @@ showBeeQueenSpeechBubble = true
 	# Turn this on if Variant Bee's model is messed up by another mod or resourcepack. Requires restart.
 	#
 	useBackupModelForVariantBee = false
+
+["Silly Stuff configs"]
+	#----------------------------
+	#
+	# For when you want the joy of bees always!
+	showBeesOnGuiAllYearRound = false
+	#----------------------------
+	#
+	# Gui Bees On April Fools!
+	showBeesOnGuiOnAprilFools = true
+	#----------------------------
+	#
+	# Show the Gui Bees only when player is in Bumblezone Dimension
+	restrictBeesOnGuiToBzDimension = false
+	#----------------------------
+	#
+	# 10000 bees for your GUIs!
+	maximumBeesOnGui = false
 

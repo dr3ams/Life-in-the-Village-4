@@ -1,15 +1,16 @@
 # Don't change this! Version used to track needed updates.
 version = 0
-chickenFeathers = true
-parrotFeathers = true
-snowGolemSnowflakes = true
 allayMagicDensity = 0.2
 vexMagicDensity = 0.2
+allayTwinklingSounds = true
+allayDuplicatedSounds = true
 sheepShearFluff = true
 improvedDragonFireballTrail = true
 dragonsBreathClouds = true
 commandBlockMinecartParticles = "ON"
-endCrystalParticles = true
+endCrystalMagicDensity = 1.0
+endCrystalMagicNeedsFire = false
+endCrystalsDisableFireEffects = true
 minecartSparksDisplayType = "DEFAULT"
 minecartSparksDensity = 0.41666666
 slimeTrails = true
@@ -32,6 +33,13 @@ animalFeedingSoundVolume = 1.0
 underwaterEntityPoofBubbles = true
 improvedWetWolfShakeEffects = true
 improvedVillagerSweatingEffects = true
+magmaCubeLandSparks = true
+snowGolemStepSounds = true
+chargedCreeperParticlesDensity = 0.2
+chargedCreeperExplosionParticles = true
+lightningStrikeParticles = true
+shulkerTeleportParticles = true
+entityUpdateFrequency = 20
 
 [sleeping]
 playerSnoreChance = 0.0
@@ -57,6 +65,8 @@ potionRingsParticleType = "BOTH"
 potionRingsScale = 1.0
 potionRingsAlpha = 1.0
 NPCsHavePotionRings = true
+reverseDirectionForHarmfulEffects = true
+glowingPotionRings = true
 
 [humanoids.frostyBreath]
 displayType = "DEFAULT"
@@ -88,10 +98,14 @@ mobRunning = true
 playerRunningRequiresSpeed = false
 
 [burning]
-smoke = "DEFAULT"
-flames = true
-sparks = true
-sounds = true
+smokeType = "DEFAULT"
+smokeDensity = 1.0
+flamesDensity = 1.0
+sparksDensity = 1.0
+soundVolume = 0.3
+entityBlocklist = [
+    "minecraft:lightning_bolt"
+]
 extinguishSteam = true
 
 [explosives]
@@ -105,14 +119,49 @@ creeperSparks = true
 splashEffects = true
 splashRipples = true
 splashDroplets = true
-splashBubbles = true
+splashDropletSounds = true
+waterSplashBubbles = true
 explosionsCauseSplashes = true
 splashOverlayTint = 0.2
 splashOverlayAlpha = 0.8
 splashVelocityThreshold = 0.35
 entityBlocklist = [  ]
+ignoreWaterloggedBlocks = false
+splashHeightScaleModifier = 1.0
 secondarySplash = true
 secondarySplashRipples = false
 secondarySplashVelocityThreshold = 0.3
-lavaSplashes = true
-lavaSplashRipples = true
+
+[damageTaken]
+damageTypes = [
+    "minecraft:generic",
+    "minecraft:stalagmite",
+    "minecraft:trident",
+    "minecraft:fall",
+    "minecraft:falling_stalactite",
+    "minecraft:mob_projectile",
+    "minecraft:arrow",
+    "minecraft:bad_respawn_point",
+    "minecraft:explosion",
+    "minecraft:falling_anvil",
+    "minecraft:falling_block",
+    "minecraft:fireball",
+    "minecraft:fly_into_wall",
+    "minecraft:lightning_bolt",
+    "minecraft:mob_attack",
+    "minecraft:mob_attack_no_aggro",
+    "minecraft:player_attack",
+    "minecraft:player_explosion",
+    "minecraft:sonic_boom",
+    "minecraft:sting",
+    "minecraft:thrown",
+    "minecraft:unattributed_fireball",
+    "minecraft:wither_skull"
+]
+damagedChickenFeathers = true
+damagedParrotFeathers = true
+damagedSnowGolemSnowflakes = true
+damagedSheepFluff = true
+damagedSlimeSlime = true
+damagedSkeletonBones = true
+damagedSkeletonHorseBones = true

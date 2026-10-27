@@ -5,6 +5,129 @@
 	group: "6454BAEA71CB61DD"
 	icon: "minecraft:skeleton_skull"
 	id: "49A6B8346C5B55D1"
+	images: [
+		{
+			color: 5649956
+			height: 20.0d
+			image: "araxers_bestiary:textures/gui/bestiary_background.png"
+			rotation: 0.0d
+			width: 20.0d
+			x: 1.0d
+			y: -3.5d
+		}
+		{
+			height: 1.5d
+			image: "collectorsalbum:textures/ui/bookmark_hovered_left.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -8.0d
+			y: -9.5d
+		}
+		{
+			height: 1.5d
+			image: "collectorsalbum:textures/ui/bookmark_hovered_left.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -8.0d
+			y: -3.5d
+		}
+		{
+			height: 1.5d
+			image: "collectorsalbum:textures/ui/bookmark_hovered_right.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 10.0d
+			y: -7.5d
+		}
+		{
+			height: 1.5d
+			image: "collectorsalbum:textures/ui/bookmark_hovered_right.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 10.0d
+			y: -6.0d
+		}
+		{
+			height: 1.5d
+			image: "collectorsalbum:textures/ui/bookmark_hovered_right.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 10.0d
+			y: -4.5d
+		}
+		{
+			height: 1.5d
+			image: "collectorsalbum:textures/ui/bookmark_hovered_right.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			height: 1.5d
+			image: "collectorsalbum:textures/ui/bookmark_hovered_right.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			height: 1.5d
+			image: "collectorsalbum:textures/ui/bookmark_hovered_right.png"
+			rotation: -90.0d
+			width: 2.0d
+			x: -1.5d
+			y: -12.12d
+		}
+		{
+			height: 1.5d
+			image: "collectorsalbum:textures/ui/bookmark_hovered_right.png"
+			rotation: -90.0d
+			width: 2.0d
+			x: 3.5d
+			y: -12.12d
+		}
+		{
+			height: 1.5d
+			image: "collectorsalbum:textures/ui/bookmark_hovered_right.png"
+			rotation: -90.0d
+			width: 2.0d
+			x: 5.0d
+			y: -12.12d
+		}
+		{
+			height: 1.5d
+			image: "collectorsalbum:textures/ui/bookmark_disabled_left.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -8.0d
+			y: -8.0d
+		}
+		{
+			height: 1.5d
+			image: "collectorsalbum:textures/ui/bookmark_disabled_left.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -8.0d
+			y: -0.5d
+		}
+		{
+			height: 1.5d
+			image: "collectorsalbum:textures/ui/bookmark_disabled_left.png"
+			rotation: 90.0d
+			width: 2.0d
+			x: -3.0d
+			y: -12.12d
+		}
+		{
+			height: 1.5d
+			image: "collectorsalbum:textures/ui/bookmark_disabled_left.png"
+			rotation: 90.0d
+			width: 2.0d
+			x: 8.0d
+			y: -12.12d
+		}
+	]
 	order_index: 4
 	quest_links: [ ]
 	quests: [
@@ -21,7 +144,7 @@
 				{
 					id: "25BE7B896A0288DE"
 					type: "xp"
-					xp: 250
+					xp: 100
 				}
 			]
 			tasks: [{
@@ -30,8 +153,8 @@
 				type: "kill"
 				value: 15L
 			}]
-			x: -7.5d
-			y: -2.0d
+			x: -6.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["273BBE58DA6C6B5E"]
@@ -40,7 +163,6 @@
 			optional: true
 			rewards: [
 				{
-					count: 2
 					id: "4644300289A38DED"
 					item: "kubejs:copper_coin"
 					type: "item"
@@ -57,8 +179,8 @@
 				type: "kill"
 				value: 30L
 			}]
-			x: -7.5d
-			y: -1.0d
+			x: -6.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["0C2F14176C8B6233"]
@@ -67,7 +189,6 @@
 			optional: true
 			rewards: [
 				{
-					count: 2
 					id: "5BD6D33E8CD27BE1"
 					item: "kubejs:iron_coin"
 					type: "item"
@@ -84,8 +205,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: -7.5d
-			y: 1.0d
+			x: -6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["24D7205FF1E55192"]
@@ -94,7 +215,6 @@
 			optional: true
 			rewards: [
 				{
-					count: 2
 					id: "7E0B63435788BD55"
 					item: "kubejs:iron_coin"
 					type: "item"
@@ -105,9 +225,9 @@
 					type: "item"
 				}
 				{
-					id: "35F4EE0AA203C2E6"
+					id: "34AACB47B3AA66A6"
 					type: "xp"
-					xp: 750
+					xp: 250
 				}
 			]
 			tasks: [{
@@ -116,8 +236,8 @@
 				type: "kill"
 				value: 200L
 			}]
-			x: -7.5d
-			y: 2.0d
+			x: -6.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["36CB6AB1F16744C3"]
@@ -136,9 +256,9 @@
 					type: "item"
 				}
 				{
-					id: "41E4702AB5C0B3A8"
+					id: "19E8B7680CE56854"
 					type: "xp"
-					xp: 1000
+					xp: 500
 				}
 			]
 			tasks: [{
@@ -147,8 +267,8 @@
 				type: "kill"
 				value: 500L
 			}]
-			x: -7.5d
-			y: 3.0d
+			x: -6.0d
+			y: 2.0d
 		}
 		{
 			icon: "minecraft:skeleton_skull"
@@ -163,7 +283,7 @@
 				{
 					id: "06526321374DD69D"
 					type: "xp"
-					xp: 250
+					xp: 100
 				}
 			]
 			tasks: [{
@@ -172,8 +292,8 @@
 				type: "kill"
 				value: 15L
 			}]
-			x: -6.0d
-			y: -2.0d
+			x: -4.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["3E1D08F6D98A914F"]
@@ -182,7 +302,6 @@
 			optional: true
 			rewards: [
 				{
-					count: 2
 					id: "437EFFE5518FF945"
 					item: "kubejs:copper_coin"
 					type: "item"
@@ -199,34 +318,27 @@
 				type: "kill"
 				value: 30L
 			}]
-			x: -6.0d
-			y: -1.0d
+			x: -4.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["708C3073CDD71408"]
 			icon: "minecraft:skeleton_skull"
 			id: "4A070C730B96D131"
 			optional: true
-			rewards: [
-				{
-					id: "1D3CE8613216ACF9"
-					item: "kubejs:iron_coin"
-					type: "item"
-				}
-				{
-					id: "0E1FA12575915928"
-					type: "xp"
-					xp: 350
-				}
-			]
+			rewards: [{
+				id: "4F6C796DA541D307"
+				type: "xp"
+				xp: 250
+			}]
 			tasks: [{
 				entity: "minecraft:skeleton"
 				id: "3F7D026CA8DECD17"
 				type: "kill"
 				value: 60L
 			}]
-			x: -6.0d
-			y: 0.0d
+			x: -4.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["4A070C730B96D131"]
@@ -235,15 +347,14 @@
 			optional: true
 			rewards: [
 				{
-					count: 2
 					id: "1B97003F30E133E5"
 					item: "kubejs:iron_coin"
 					type: "item"
 				}
 				{
-					id: "3CB05F9AB7D2A77D"
+					id: "7D2B6429E577FE78"
 					type: "xp"
-					xp: 500
+					xp: 300
 				}
 			]
 			tasks: [{
@@ -252,8 +363,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: -6.0d
-			y: 1.0d
+			x: -4.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7C643C8DA7163F80"]
@@ -262,7 +373,6 @@
 			optional: true
 			rewards: [
 				{
-					count: 2
 					id: "557A7964BA40DABE"
 					item: "kubejs:iron_coin"
 					type: "item"
@@ -273,9 +383,9 @@
 					type: "item"
 				}
 				{
-					id: "193C3F21CEC4583B"
+					id: "35FF6DF2EA2797D4"
 					type: "xp"
-					xp: 750
+					xp: 500
 				}
 			]
 			tasks: [{
@@ -284,39 +394,27 @@
 				type: "kill"
 				value: 200L
 			}]
-			x: -6.0d
-			y: 2.0d
+			x: -4.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["6D6F752283D9311E"]
 			icon: "minecraft:zombie_head"
 			id: "0C2F14176C8B6233"
 			optional: true
-			rewards: [
-				{
-					id: "4A53001F223BEEDD"
-					type: "xp"
-					xp: 250
-				}
-				{
-					id: "30498F77E1A2A59A"
-					item: "kubejs:iron_coin"
-					type: "item"
-				}
-				{
-					id: "7733D324392A4CB5"
-					type: "xp"
-					xp: 350
-				}
-			]
+			rewards: [{
+				id: "4A53001F223BEEDD"
+				type: "xp"
+				xp: 250
+			}]
 			tasks: [{
 				entity: "minecraft:zombie"
 				id: "5FCB62D2A01560CA"
 				type: "kill"
 				value: 60L
 			}]
-			x: -7.5d
-			y: 0.0d
+			x: -6.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["02CA897446FE0C16"]
@@ -335,9 +433,9 @@
 					type: "item"
 				}
 				{
-					id: "5881ED1C81CF5FEB"
+					id: "703397BF1DD1C0EC"
 					type: "xp"
-					xp: 1000
+					xp: 750
 				}
 			]
 			tasks: [{
@@ -346,8 +444,8 @@
 				type: "kill"
 				value: 500L
 			}]
-			x: -6.0d
-			y: 3.0d
+			x: -4.5d
+			y: 2.0d
 		}
 		{
 			icon: "minecraft:creeper_head"
@@ -364,6 +462,11 @@
 					type: "xp"
 					xp: 250
 				}
+				{
+					id: "059A164A48F67547"
+					item: "hmag:evil_crystal_fragment"
+					type: "item"
+				}
 			]
 			tasks: [{
 				entity: "minecraft:creeper"
@@ -371,8 +474,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: -4.5d
-			y: -2.0d
+			x: -3.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["36C063A88D708055"]
@@ -381,7 +484,6 @@
 			optional: true
 			rewards: [
 				{
-					count: 2
 					id: "02E13E388212B9AB"
 					item: "kubejs:copper_coin"
 					type: "item"
@@ -391,6 +493,12 @@
 					type: "xp"
 					xp: 400
 				}
+				{
+					count: 3
+					id: "04565A63B51EFE75"
+					item: "hmag:evil_crystal_fragment"
+					type: "item"
+				}
 			]
 			tasks: [{
 				entity: "minecraft:creeper"
@@ -398,8 +506,8 @@
 				type: "kill"
 				value: 30L
 			}]
-			x: -4.5d
-			y: -1.0d
+			x: -3.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["1D6BCC0FB9627EFB"]
@@ -408,14 +516,15 @@
 			optional: true
 			rewards: [
 				{
-					id: "79B47FCC1F9A91A0"
-					item: "kubejs:iron_coin"
-					type: "item"
+					id: "75FD611C760EA9CB"
+					type: "xp"
+					xp: 150
 				}
 				{
-					id: "1F0C0A73EED2288A"
-					type: "xp"
-					xp: 350
+					count: 6
+					id: "5A5A38C87012510B"
+					item: "hmag:evil_crystal_fragment"
+					type: "item"
 				}
 			]
 			tasks: [{
@@ -424,8 +533,8 @@
 				type: "kill"
 				value: 60L
 			}]
-			x: -4.5d
-			y: 0.0d
+			x: -3.0d
+			y: -0.5d
 		}
 		{
 			icon: "minecraft:wither_skeleton_skull"
@@ -449,8 +558,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 6.0d
-			y: -2.0d
+			x: 6.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["5C2C1E234FEA1C04"]
@@ -459,14 +568,14 @@
 			optional: true
 			rewards: [
 				{
+					id: "027233AED185959D"
+					type: "xp"
+					xp: 500
+				}
+				{
 					id: "582CD2344B2E3A55"
 					item: "kubejs:copper_coin"
 					type: "item"
-				}
-				{
-					id: "53C1D5CDB61F5E18"
-					type: "xp"
-					xp: 1000
 				}
 			]
 			tasks: [{
@@ -475,8 +584,8 @@
 				type: "kill"
 				value: 50L
 			}]
-			x: 6.0d
-			y: -1.0d
+			x: 6.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["682B081A32B48DDE"]
@@ -494,11 +603,6 @@
 					item: "kubejs:iron_coin"
 					type: "item"
 				}
-				{
-					id: "6A6C163E93C07772"
-					type: "xp"
-					xp: 2000
-				}
 			]
 			tasks: [{
 				entity: "minecraft:wither_skeleton"
@@ -506,8 +610,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 6.0d
-			y: 0.0d
+			x: 6.5d
+			y: -1.0d
 		}
 		{
 			icon: "minecraft:spider_spawn_egg"
@@ -522,7 +626,7 @@
 				{
 					id: "3CA0C115F0650194"
 					type: "xp"
-					xp: 250
+					xp: 50
 				}
 			]
 			tasks: [{
@@ -531,7 +635,7 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: -3.0d
+			x: -1.5d
 			y: -2.0d
 		}
 		{
@@ -548,7 +652,7 @@
 				{
 					id: "6BA1F234DCB7F988"
 					type: "xp"
-					xp: 500
+					xp: 200
 				}
 			]
 			tasks: [{
@@ -557,7 +661,7 @@
 				type: "kill"
 				value: 30L
 			}]
-			x: -3.0d
+			x: -1.5d
 			y: -1.0d
 		}
 		{
@@ -567,14 +671,14 @@
 			optional: true
 			rewards: [
 				{
+					id: "649482A4A4BB56D4"
+					type: "xp"
+					xp: 250
+				}
+				{
 					id: "44102DC6257DB15F"
 					item: "kubejs:iron_coin"
 					type: "item"
-				}
-				{
-					id: "31B62AC5D173A2B7"
-					type: "xp"
-					xp: 750
 				}
 			]
 			tasks: [{
@@ -583,7 +687,7 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: -3.0d
+			x: -1.5d
 			y: 0.0d
 		}
 		{
@@ -608,8 +712,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: -1.5d
-			y: -2.0d
+			x: 0.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["43B77AFB99476020"]
@@ -625,7 +729,7 @@
 				{
 					id: "11765586E21C5E98"
 					type: "xp"
-					xp: 350
+					xp: 150
 				}
 			]
 			tasks: [{
@@ -634,8 +738,8 @@
 				type: "kill"
 				value: 30L
 			}]
-			x: -1.5d
-			y: -1.0d
+			x: 0.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["08F70564BCE33B34"]
@@ -660,8 +764,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: -1.5d
-			y: 0.0d
+			x: 0.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["0A417DAC88234DED"]
@@ -669,14 +773,14 @@
 			optional: true
 			rewards: [
 				{
+					id: "3711EBA23F144E1B"
+					type: "xp"
+					xp: 250
+				}
+				{
 					id: "136259477533251B"
 					item: "kubejs:iron_coin"
 					type: "item"
-				}
-				{
-					id: "442B9B344068476D"
-					type: "xp"
-					xp: 600
 				}
 			]
 			tasks: [{
@@ -686,25 +790,18 @@
 				type: "kill"
 				value: 200L
 			}]
-			x: -1.5d
-			y: 1.0d
+			x: 0.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["5964A60436E9CAC5"]
 			id: "30CC1CE792CF948C"
 			optional: true
-			rewards: [
-				{
-					id: "485157E51F14D96F"
-					item: "kubejs:gold_coin"
-					type: "item"
-				}
-				{
-					id: "50892C271521DA09"
-					type: "xp"
-					xp: 2000
-				}
-			]
+			rewards: [{
+				id: "485157E51F14D96F"
+				item: "kubejs:gold_coin"
+				type: "item"
+			}]
 			tasks: [{
 				entity: "minecraft:slime"
 				icon: "minecraft:slime_ball"
@@ -712,8 +809,8 @@
 				type: "kill"
 				value: 400L
 			}]
-			x: -1.5d
-			y: 2.0d
+			x: 0.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["30CC1CE792CF948C"]
@@ -727,6 +824,11 @@
 					type: "item"
 				}
 				{
+					id: "085F0ED14F0E40F0"
+					type: "xp"
+					xp: 1000
+				}
+				{
 					id: "114BF9424C53D35D"
 					item: "kubejs:gold_coin"
 					type: "item"
@@ -736,11 +838,6 @@
 					item: "kubejs:diamond_coin"
 					type: "item"
 				}
-				{
-					id: "24DD021177DA6529"
-					type: "xp"
-					xp: 5000
-				}
 			]
 			tasks: [{
 				entity: "minecraft:slime"
@@ -748,8 +845,8 @@
 				type: "kill"
 				value: 1000L
 			}]
-			x: -1.5d
-			y: 3.0d
+			x: 0.0d
+			y: 3.5d
 		}
 		{
 			icon: "minecraft:evoker_spawn_egg"
@@ -757,14 +854,14 @@
 			optional: true
 			rewards: [
 				{
+					id: "080EF117FE6F7A42"
+					type: "xp"
+					xp: 50
+				}
+				{
 					id: "7F1C47929CB8BD30"
 					item: "kubejs:copper_coin"
 					type: "item"
-				}
-				{
-					id: "259931A173AC9F29"
-					type: "xp"
-					xp: 100
 				}
 			]
 			tasks: [{
@@ -773,8 +870,8 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 9.0d
-			y: -2.0d
+			x: 6.0d
+			y: -8.5d
 		}
 		{
 			dependencies: ["3E4FABF49DF8A4A0"]
@@ -784,14 +881,14 @@
 			optional: true
 			rewards: [
 				{
+					id: "5B70AAF40B7A9A45"
+					type: "xp"
+					xp: 150
+				}
+				{
 					id: "042BE7CE208279BB"
 					item: "kubejs:iron_coin"
 					type: "item"
-				}
-				{
-					id: "76EF23B06EBFE9F1"
-					type: "xp"
-					xp: 500
 				}
 			]
 			tasks: [{
@@ -800,8 +897,8 @@
 				type: "kill"
 				value: 5L
 			}]
-			x: 9.0d
-			y: -1.0d
+			x: 6.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["4C0A01CEE6B9573F"]
@@ -820,9 +917,9 @@
 					type: "item"
 				}
 				{
-					id: "44F3C4C61DDB94DF"
+					id: "2DE52B74FB8357C7"
 					type: "xp"
-					xp: 1000
+					xp: 50
 				}
 			]
 			tasks: [{
@@ -831,17 +928,24 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 9.0d
-			y: 0.0d
+			x: 6.0d
+			y: -6.5d
 		}
 		{
 			id: "6D160C596B6D789D"
 			optional: true
-			rewards: [{
-				id: "1328E01CC55A0862"
-				item: "kubejs:copper_coin"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "188A66C9F1277412"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1328E01CC55A0862"
+					item: "kubejs:copper_coin"
+					type: "item"
+				}
+			]
 			tasks: [{
 				entity: "minecraft:vindicator"
 				icon: {
@@ -855,18 +959,25 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 9.0d
-			y: 2.0d
+			x: 7.0d
+			y: -8.5d
 		}
 		{
 			dependencies: ["6D160C596B6D789D"]
 			id: "18023C5D8E985695"
 			optional: true
-			rewards: [{
-				id: "658A885A7ACF4470"
-				item: "kubejs:iron_coin"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "00936A70EF171C0A"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "658A885A7ACF4470"
+					item: "kubejs:iron_coin"
+					type: "item"
+				}
+			]
 			tasks: [{
 				entity: "minecraft:vindicator"
 				icon: {
@@ -880,8 +991,8 @@
 				type: "kill"
 				value: 30L
 			}]
-			x: 9.0d
-			y: 3.0d
+			x: 7.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["18023C5D8E985695"]
@@ -910,8 +1021,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 9.0d
-			y: 4.0d
+			x: 7.0d
+			y: -6.5d
 		}
 		{
 			id: "66E4D05FE4EB1B37"
@@ -941,8 +1052,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 10.5d
-			y: -2.0d
+			x: 8.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["66E4D05FE4EB1B37"]
@@ -966,8 +1077,8 @@
 				type: "kill"
 				value: 30L
 			}]
-			x: 10.5d
-			y: -1.0d
+			x: 8.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["78BCB063DF450FEA"]
@@ -975,14 +1086,14 @@
 			optional: true
 			rewards: [
 				{
+					id: "02A472AE57332F2E"
+					type: "xp"
+					xp: 250
+				}
+				{
 					id: "29906D7E8ACFDF2A"
 					item: "kubejs:iron_coin"
 					type: "item"
-				}
-				{
-					id: "0F27618EEE824BE1"
-					type: "xp"
-					xp: 1000
 				}
 			]
 			tasks: [{
@@ -991,8 +1102,8 @@
 				type: "kill"
 				value: 60L
 			}]
-			x: 10.5d
-			y: 0.0d
+			x: 8.0d
+			y: -8.0d
 		}
 		{
 			dependencies: ["3E37363F614DB7CF"]
@@ -1005,9 +1116,9 @@
 					type: "item"
 				}
 				{
-					id: "4926680CCD8F2F4E"
+					id: "64FFDE5E2127CB67"
 					type: "xp"
-					xp: 1500
+					xp: 250
 				}
 			]
 			tasks: [{
@@ -1016,58 +1127,44 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 10.5d
-			y: 1.0d
+			x: 8.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["372F44A7635E5FB8"]
 			id: "3A90C6BB095363CF"
 			optional: true
-			rewards: [
-				{
-					id: "58A1ABAC0ACE8DB2"
-					type: "xp"
-					xp: 2000
-				}
-				{
-					id: "72AED8CB8CBB7599"
-					item: "kubejs:gold_coin"
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "58A1ABAC0ACE8DB2"
+				type: "xp"
+				xp: 1000
+			}]
 			tasks: [{
 				entity: "minecraft:pillager"
 				id: "626C8D8D44CF3A0E"
 				type: "kill"
 				value: 200L
 			}]
-			x: 10.5d
-			y: 2.0d
+			x: 8.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["3A90C6BB095363CF"]
 			id: "386E3605520B9CC4"
 			optional: true
-			rewards: [
-				{
-					id: "7825E9B2C83FAE19"
-					item: "kubejs:diamond_coin"
-					type: "item"
-				}
-				{
-					id: "1169C6A39CA1F6BD"
-					type: "xp"
-					xp: 3000
-				}
-			]
+			rewards: [{
+				id: "7825E9B2C83FAE19"
+				item: "kubejs:diamond_coin"
+				type: "item"
+			}]
 			tasks: [{
 				entity: "minecraft:pillager"
 				id: "14612657FC694FA4"
 				type: "kill"
 				value: 400L
 			}]
-			x: 10.5d
-			y: 3.0d
+			x: 8.0d
+			y: -5.0d
 		}
 		{
 			icon: "minecraft:ghast_tear"
@@ -1075,14 +1172,14 @@
 			optional: true
 			rewards: [
 				{
+					id: "190FFC8F9AA2DD3A"
+					type: "xp"
+					xp: 100
+				}
+				{
 					id: "339E17C8396F61CD"
 					item: "kubejs:copper_coin"
 					type: "item"
-				}
-				{
-					id: "5C15BA5D340A7C2E"
-					type: "xp"
-					xp: 100
 				}
 			]
 			tasks: [{
@@ -1091,8 +1188,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 6.0d
-			y: 1.0d
+			x: 6.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["3C7112CE44982D6D"]
@@ -1101,15 +1198,15 @@
 			optional: true
 			rewards: [
 				{
+					id: "49B2EA58A60B061E"
+					type: "xp"
+					xp: 300
+				}
+				{
 					count: 3
 					id: "0F9D8AEA6897EEBC"
 					item: "kubejs:copper_coin"
 					type: "item"
-				}
-				{
-					id: "3003C5FBB9F74A32"
-					type: "xp"
-					xp: 300
 				}
 			]
 			tasks: [{
@@ -1118,8 +1215,8 @@
 				type: "kill"
 				value: 30L
 			}]
-			x: 6.0d
-			y: 2.0d
+			x: 6.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["43A621B14FB554AC"]
@@ -1144,8 +1241,8 @@
 				type: "kill"
 				value: 60L
 			}]
-			x: 6.0d
-			y: 3.0d
+			x: 6.5d
+			y: 2.5d
 		}
 		{
 			icon: "minecraft:piglin_spawn_egg"
@@ -1153,14 +1250,14 @@
 			optional: true
 			rewards: [
 				{
+					id: "70FDBFC55C98101D"
+					type: "xp"
+					xp: 100
+				}
+				{
 					id: "764FF0FD8D03F68A"
 					item: "kubejs:copper_coin"
 					type: "item"
-				}
-				{
-					id: "62DF1EF5CE136E00"
-					type: "xp"
-					xp: 100
 				}
 			]
 			tasks: [{
@@ -1169,8 +1266,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 4.5d
-			y: -2.0d
+			x: 5.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["04C9E8009D84B7A1"]
@@ -1179,14 +1276,14 @@
 			optional: true
 			rewards: [
 				{
+					id: "698822758EE9CA83"
+					type: "xp"
+					xp: 500
+				}
+				{
 					id: "3E95C8218F7BC914"
 					item: "kubejs:iron_coin"
 					type: "item"
-				}
-				{
-					id: "2D388EBC4C00873E"
-					type: "xp"
-					xp: 500
 				}
 			]
 			tasks: [{
@@ -1195,43 +1292,57 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 4.5d
-			y: -1.0d
+			x: 5.0d
+			y: -1.5d
 		}
 		{
 			id: "11944C68F6D95C77"
 			optional: true
-			rewards: [{
-				id: "6EB2700D2772AB71"
-				item: "kubejs:copper_coin"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "24D1555281A7FCEE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6EB2700D2772AB71"
+					item: "kubejs:copper_coin"
+					type: "item"
+				}
+			]
 			tasks: [{
 				entity: "minecraft:piglin_brute"
 				id: "3E1BB1EE7BF49EA5"
 				type: "kill"
 				value: 10L
 			}]
-			x: 4.5d
-			y: 2.0d
+			x: 5.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["11944C68F6D95C77"]
 			id: "307EEF462D4E001C"
 			optional: true
-			rewards: [{
-				id: "3ECD2DE213C1059B"
-				item: "kubejs:iron_coin"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "536B8F281F2D7360"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3ECD2DE213C1059B"
+					item: "kubejs:iron_coin"
+					type: "item"
+				}
+			]
 			tasks: [{
 				entity: "minecraft:piglin_brute"
 				id: "714191E33DE7E476"
 				type: "kill"
 				value: 50L
 			}]
-			x: 4.5d
-			y: 3.0d
+			x: 5.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["307EEF462D4E001C"]
@@ -1256,8 +1367,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 4.5d
-			y: 4.0d
+			x: 5.0d
+			y: 3.5d
 		}
 		{
 			icon: "minecraft:blaze_powder"
@@ -1281,7 +1392,7 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 3.0d
+			x: 3.5d
 			y: -2.0d
 		}
 		{
@@ -1306,7 +1417,7 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 1.5d
+			x: 2.0d
 			y: 0.5d
 		}
 		{
@@ -1315,14 +1426,14 @@
 			optional: true
 			rewards: [
 				{
+					id: "6050214241F27278"
+					type: "xp"
+					xp: 500
+				}
+				{
 					id: "048E68A1E432FD17"
 					item: "kubejs:copper_coin"
 					type: "item"
-				}
-				{
-					id: "6A2D0B96C8918F1E"
-					type: "xp"
-					xp: 500
 				}
 			]
 			tasks: [{
@@ -1331,8 +1442,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 1.5d
-			y: 3.0d
+			x: 2.0d
+			y: 2.5d
 		}
 		{
 			icon: {
@@ -1353,7 +1464,7 @@
 				{
 					id: "12D5A30B0CA73E5F"
 					type: "xp"
-					xp: 500
+					xp: 200
 				}
 			]
 			tasks: [{
@@ -1362,7 +1473,7 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 1.5d
+			x: 2.0d
 			y: -2.0d
 		}
 		{
@@ -1377,6 +1488,11 @@
 					type: "item"
 				}
 				{
+					id: "5EEBBF21DEA8A4EA"
+					type: "xp"
+					xp: 1500
+				}
+				{
 					id: "70A7BB210911D649"
 					item: "kubejs:gold_coin"
 					type: "item"
@@ -1386,11 +1502,6 @@
 					item: "kubejs:diamond_coin"
 					type: "item"
 				}
-				{
-					id: "1EB0BA82492A6972"
-					type: "xp"
-					xp: 2000
-				}
 			]
 			tasks: [{
 				entity: "minecraft:skeleton"
@@ -1398,8 +1509,8 @@
 				type: "kill"
 				value: 1000L
 			}]
-			x: -6.0d
-			y: 4.0d
+			x: -4.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["42B5C52B1EB2CF21"]
@@ -1413,6 +1524,11 @@
 					type: "item"
 				}
 				{
+					id: "4BA80BB9E8501FBB"
+					type: "xp"
+					xp: 1500
+				}
+				{
 					id: "5110AC491FBBE063"
 					item: "kubejs:gold_coin"
 					type: "item"
@@ -1422,11 +1538,6 @@
 					item: "kubejs:diamond_coin"
 					type: "item"
 				}
-				{
-					id: "1E382E126342BAA7"
-					type: "xp"
-					xp: 2000
-				}
 			]
 			tasks: [{
 				entity: "minecraft:zombie"
@@ -1434,8 +1545,8 @@
 				type: "kill"
 				value: 1000L
 			}]
-			x: -7.5d
-			y: 4.0d
+			x: -6.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["7DD33DBEE207DD46"]
@@ -1444,15 +1555,28 @@
 			optional: true
 			rewards: [
 				{
-					count: 2
 					id: "483BBCFB7167EA22"
-					item: "kubejs:iron_coin"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
+						}
+						id: "kubejs:iron_coin"
+					}
 					type: "item"
 				}
 				{
-					id: "6D77D480D7CC3F7F"
+					id: "120DF541D95EBE74"
 					type: "xp"
-					xp: 500
+					xp: 150
+				}
+				{
+					count: 10
+					id: "2D9E89CDDDA6AABA"
+					item: "hmag:evil_crystal_fragment"
+					type: "item"
 				}
 			]
 			tasks: [{
@@ -1461,8 +1585,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: -4.5d
-			y: 1.0d
+			x: -3.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["0674AD4EEDEEF4E4"]
@@ -1471,9 +1595,16 @@
 			optional: true
 			rewards: [
 				{
-					count: 2
 					id: "4B2858A89C35A31B"
-					item: "kubejs:iron_coin"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
+						}
+						id: "kubejs:iron_coin"
+					}
 					type: "item"
 				}
 				{
@@ -1482,9 +1613,15 @@
 					type: "item"
 				}
 				{
-					id: "53E8EF289573419D"
+					id: "4FF680569C6E4B4A"
 					type: "xp"
-					xp: 750
+					xp: 550
+				}
+				{
+					count: 20
+					id: "7D3A15733E61C8DE"
+					item: "hmag:evil_crystal_fragment"
+					type: "item"
 				}
 			]
 			tasks: [{
@@ -1493,8 +1630,8 @@
 				type: "kill"
 				value: 200L
 			}]
-			x: -4.5d
-			y: 2.0d
+			x: -3.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["781AA84E08C4367A"]
@@ -1521,9 +1658,15 @@
 					type: "item"
 				}
 				{
-					id: "31A284F2C94CB984"
+					id: "5B33919A7C586972"
 					type: "xp"
-					xp: 1000
+					xp: 1500
+				}
+				{
+					count: 50
+					id: "38B3462367D74E95"
+					item: "hmag:evil_crystal_fragment"
+					type: "item"
 				}
 			]
 			tasks: [{
@@ -1532,8 +1675,8 @@
 				type: "kill"
 				value: 500L
 			}]
-			x: -4.5d
-			y: 3.0d
+			x: -3.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["4B68EB265B0E1129"]
@@ -1559,11 +1702,6 @@
 					item: "kubejs:copper_coin"
 					type: "item"
 				}
-				{
-					id: "56E38B12B8FEA795"
-					type: "xp"
-					xp: 500
-				}
 			]
 			tasks: [{
 				entity: "minecraft:blaze"
@@ -1571,7 +1709,7 @@
 				type: "kill"
 				value: 50L
 			}]
-			x: 3.0d
+			x: 3.5d
 			y: -1.0d
 		}
 		{
@@ -1579,33 +1717,26 @@
 			icon: "minecraft:blaze_powder"
 			id: "5537F265CE8EBD3E"
 			optional: true
-			rewards: [
-				{
-					id: "0D0E1D3BEBDF95AC"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							"dungeons_libraries:built_in_enchantments": {
-								BuiltInEnchantments: [ ]
-							}
+			rewards: [{
+				id: "0D0E1D3BEBDF95AC"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"dungeons_libraries:built_in_enchantments": {
+							BuiltInEnchantments: [ ]
 						}
-						id: "kubejs:iron_coin"
 					}
-					type: "item"
+					id: "kubejs:iron_coin"
 				}
-				{
-					id: "5296EAEBFD921C0F"
-					type: "xp"
-					xp: 1000
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				entity: "minecraft:blaze"
 				id: "7E1DE21F68BC1487"
 				type: "kill"
 				value: 150L
 			}]
-			x: 3.0d
+			x: 3.5d
 			y: 0.0d
 		}
 		{
@@ -1613,33 +1744,26 @@
 			icon: "minecraft:blaze_powder"
 			id: "75244E4C3649BA77"
 			optional: true
-			rewards: [
-				{
-					id: "6C8B83DAC5286354"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							"dungeons_libraries:built_in_enchantments": {
-								BuiltInEnchantments: [ ]
-							}
+			rewards: [{
+				id: "6C8B83DAC5286354"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"dungeons_libraries:built_in_enchantments": {
+							BuiltInEnchantments: [ ]
 						}
-						id: "kubejs:gold_coin"
 					}
-					type: "item"
+					id: "kubejs:gold_coin"
 				}
-				{
-					id: "5BC6B70597C683AD"
-					type: "xp"
-					xp: 2000
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				entity: "minecraft:blaze"
 				id: "2225F5E4286A5440"
 				type: "kill"
 				value: 300L
 			}]
-			x: 3.0d
+			x: 3.5d
 			y: 1.0d
 		}
 		{
@@ -1668,9 +1792,9 @@
 					type: "item"
 				}
 				{
-					id: "05930F85AF04B421"
+					id: "787E00015670F0D8"
 					type: "xp"
-					xp: 1500
+					xp: 300
 				}
 			]
 			tasks: [{
@@ -1679,7 +1803,7 @@
 				type: "kill"
 				value: 200L
 			}]
-			x: 1.5d
+			x: 2.0d
 			y: -1.0d
 		}
 		{
@@ -1702,9 +1826,9 @@
 					type: "item"
 				}
 				{
-					id: "7B847999D5952BEB"
+					id: "54BE9995767DC307"
 					type: "xp"
-					xp: 2000
+					xp: 250
 				}
 			]
 			tasks: [{
@@ -1713,7 +1837,7 @@
 				type: "kill"
 				value: 200L
 			}]
-			x: 1.5d
+			x: 2.0d
 			y: 1.5d
 		}
 		{
@@ -1738,7 +1862,7 @@
 				{
 					id: "2BF5E0D015D90021"
 					type: "xp"
-					xp: 1500
+					xp: 500
 				}
 			]
 			tasks: [{
@@ -1747,34 +1871,27 @@
 				type: "kill"
 				value: 200L
 			}]
-			x: 1.5d
-			y: 4.0d
+			x: 2.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["686519D5266C6F27"]
 			icon: "minecraft:piglin_spawn_egg"
 			id: "37A9A6535E7429F0"
 			optional: true
-			rewards: [
-				{
-					id: "7BC474E47358CB3E"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							"dungeons_libraries:built_in_enchantments": {
-								BuiltInEnchantments: [ ]
-							}
+			rewards: [{
+				id: "7BC474E47358CB3E"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"dungeons_libraries:built_in_enchantments": {
+							BuiltInEnchantments: [ ]
 						}
-						id: "kubejs:gold_coin"
 					}
-					type: "item"
+					id: "kubejs:gold_coin"
 				}
-				{
-					id: "63EFDA1E1053DE1A"
-					type: "xp"
-					xp: 2000
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				entity: "minecraft:piglin"
 				icon: "minecraft:piglin_spawn_egg"
@@ -1782,8 +1899,8 @@
 				type: "kill"
 				value: 300L
 			}]
-			x: 4.5d
-			y: 0.0d
+			x: 5.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["3F4E0FB2177E7F52"]
@@ -1816,67 +1933,53 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 6.0d
-			y: 4.0d
+			x: 6.5d
+			y: 3.5d
 		}
 		{
 			icon: "minecraft:magma_cream"
 			id: "02BF15564572F2BA"
 			optional: true
-			rewards: [
-				{
-					id: "6F86B26E34FF4548"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							"dungeons_libraries:built_in_enchantments": {
-								BuiltInEnchantments: [ ]
-							}
+			rewards: [{
+				id: "6F86B26E34FF4548"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"dungeons_libraries:built_in_enchantments": {
+							BuiltInEnchantments: [ ]
 						}
-						id: "kubejs:iron_coin"
 					}
-					type: "item"
+					id: "kubejs:iron_coin"
 				}
-				{
-					id: "3DC3D9FC42A392D4"
-					type: "xp"
-					xp: 500
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				entity: "minecraft:magma_cube"
 				id: "4E22A2F800BF4D87"
 				type: "kill"
 				value: 100L
 			}]
-			x: 3.0d
-			y: 3.0d
+			x: 3.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["02BF15564572F2BA"]
 			icon: "minecraft:magma_cream"
 			id: "3CCA705BCF4124B9"
 			optional: true
-			rewards: [
-				{
-					id: "35B877360B97D6D0"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							"dungeons_libraries:built_in_enchantments": {
-								BuiltInEnchantments: [ ]
-							}
+			rewards: [{
+				id: "35B877360B97D6D0"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"dungeons_libraries:built_in_enchantments": {
+							BuiltInEnchantments: [ ]
 						}
-						id: "kubejs:gold_coin"
 					}
-					type: "item"
+					id: "kubejs:gold_coin"
 				}
-				{
-					id: "1F5A0ABF9A0DA11D"
-					type: "xp"
-					xp: 2000
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				entity: "minecraft:magma_cube"
 				icon: "minecraft:magma_cream"
@@ -1884,32 +1987,25 @@
 				type: "kill"
 				value: 300L
 			}]
-			x: 3.0d
-			y: 4.0d
+			x: 3.5d
+			y: 3.5d
 		}
 		{
 			id: "40F5EEC0C7474750"
 			optional: true
-			rewards: [
-				{
-					id: "56338ED0D36A5078"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							"dungeons_libraries:built_in_enchantments": {
-								BuiltInEnchantments: [ ]
-							}
+			rewards: [{
+				id: "56338ED0D36A5078"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"dungeons_libraries:built_in_enchantments": {
+							BuiltInEnchantments: [ ]
 						}
-						id: "kubejs:copper_coin"
 					}
-					type: "item"
+					id: "kubejs:copper_coin"
 				}
-				{
-					id: "4EBC61EA0EF0D728"
-					type: "xp"
-					xp: 500
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				entity: "minecraft:wandering_trader"
 				id: "634CFAF0104F83AF"
@@ -1917,33 +2013,26 @@
 				value: 10L
 			}]
 			title: "Bad Reputation I"
-			x: 7.5d
-			y: 2.0d
+			x: 8.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["40F5EEC0C7474750"]
 			id: "234394677552B368"
 			optional: true
-			rewards: [
-				{
-					id: "594952BE2D90F466"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							"dungeons_libraries:built_in_enchantments": {
-								BuiltInEnchantments: [ ]
-							}
+			rewards: [{
+				id: "594952BE2D90F466"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"dungeons_libraries:built_in_enchantments": {
+							BuiltInEnchantments: [ ]
 						}
-						id: "kubejs:iron_coin"
 					}
-					type: "item"
+					id: "kubejs:iron_coin"
 				}
-				{
-					id: "1E994AD4617B18AF"
-					type: "xp"
-					xp: 750
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				entity: "minecraft:wandering_trader"
 				id: "791007DE26AFE145"
@@ -1951,33 +2040,26 @@
 				value: 50L
 			}]
 			title: "Bad Reputation II"
-			x: 7.5d
-			y: 3.0d
+			x: 8.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["234394677552B368"]
 			id: "0F58A03E48624EA5"
 			optional: true
-			rewards: [
-				{
-					id: "49BF4FC6C3611AB8"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							"dungeons_libraries:built_in_enchantments": {
-								BuiltInEnchantments: [ ]
-							}
+			rewards: [{
+				id: "49BF4FC6C3611AB8"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"dungeons_libraries:built_in_enchantments": {
+							BuiltInEnchantments: [ ]
 						}
-						id: "kubejs:gold_coin"
 					}
-					type: "item"
+					id: "kubejs:gold_coin"
 				}
-				{
-					id: "1EB123943A7A80C6"
-					type: "xp"
-					xp: 1000
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				entity: "minecraft:wandering_trader"
 				id: "3081D7A3C8398AC1"
@@ -1985,8 +2067,8 @@
 				value: 100L
 			}]
 			title: "Bad Reputation III"
-			x: 7.5d
-			y: 4.0d
+			x: 8.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["552084F86F88D15C"]
@@ -2000,6 +2082,11 @@
 					type: "item"
 				}
 				{
+					id: "6013222909DFDB1C"
+					type: "xp"
+					xp: 1000
+				}
+				{
 					id: "3BEFB5FCFE8322CA"
 					item: "kubejs:gold_coin"
 					type: "item"
@@ -2010,9 +2097,10 @@
 					type: "item"
 				}
 				{
-					id: "047C389A27ABEAB0"
-					type: "xp"
-					xp: 2000
+					count: 100
+					id: "0382477134303439"
+					item: "hmag:evil_crystal_fragment"
+					type: "item"
 				}
 			]
 			tasks: [{
@@ -2021,8 +2109,8 @@
 				type: "kill"
 				value: 1000L
 			}]
-			x: -4.5d
-			y: 4.0d
+			x: -3.0d
+			y: 3.5d
 		}
 		{
 			icon: "supplementaries:enderman_head"
@@ -2046,8 +2134,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 7.5d
-			y: -2.0d
+			x: 8.0d
+			y: -3.0d
 		}
 		{
 			icon: "minecraft:cave_spider_spawn_egg"
@@ -2055,19 +2143,13 @@
 			optional: true
 			rewards: [
 				{
+					id: "7BFFABC1F04B191E"
+					type: "xp"
+					xp: 500
+				}
+				{
 					id: "5BB867538050ADC9"
 					item: "kubejs:gold_coin"
-					type: "item"
-				}
-				{
-					id: "54E39A6C0EA1286D"
-					type: "xp"
-					xp: 700
-				}
-				{
-					id: "27140BDEF7E05D01"
-					item: "kubejs:monster_coin"
-					random_bonus: 10
 					type: "item"
 				}
 			]
@@ -2077,8 +2159,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: -3.0d
-			y: 3.0d
+			x: -1.5d
+			y: -12.0d
 		}
 		{
 			dependencies: ["6EE8F9129E0A1D60"]
@@ -2087,14 +2169,14 @@
 			optional: true
 			rewards: [
 				{
+					id: "7D7BC37F07600B81"
+					type: "xp"
+					xp: 150
+				}
+				{
 					id: "1227E20C40BDE749"
 					item: "kubejs:copper_coin"
 					type: "item"
-				}
-				{
-					id: "42572C1ECA8C1CBA"
-					type: "xp"
-					xp: 700
 				}
 			]
 			tasks: [{
@@ -2104,26 +2186,19 @@
 				type: "kill"
 				value: 25L
 			}]
-			x: 7.5d
-			y: -1.0d
+			x: 8.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["2B0920822CAF3FEB"]
 			icon: "supplementaries:enderman_head"
 			id: "0AB325E800C9C5B9"
 			optional: true
-			rewards: [
-				{
-					id: "471945CB1316382F"
-					item: "kubejs:gold_coin"
-					type: "item"
-				}
-				{
-					id: "7673449404516F7C"
-					type: "xp"
-					xp: 1000
-				}
-			]
+			rewards: [{
+				id: "471945CB1316382F"
+				item: "kubejs:gold_coin"
+				type: "item"
+			}]
 			tasks: [{
 				entity: "minecraft:enderman"
 				icon: "supplementaries:enderman_head"
@@ -2131,8 +2206,8 @@
 				type: "kill"
 				value: 50L
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: 8.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0AB325E800C9C5B9"]
@@ -2141,14 +2216,14 @@
 			optional: true
 			rewards: [
 				{
+					id: "4D0AA9EF0DE9AFA8"
+					type: "xp"
+					xp: 150
+				}
+				{
 					id: "1E552240002200A9"
 					item: "kubejs:diamond_coin"
 					type: "item"
-				}
-				{
-					id: "7A2DE63538889BD6"
-					type: "xp"
-					xp: 2000
 				}
 			]
 			tasks: [{
@@ -2158,8 +2233,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 7.5d
-			y: 1.0d
+			x: 8.0d
+			y: 0.0d
 		}
 		{
 			id: "4F18B88B2A7608F8"
@@ -2171,9 +2246,9 @@
 					type: "item"
 				}
 				{
-					id: "3E22EF96A1ECB4CF"
-					type: "xp"
-					xp: 300
+					id: "5719AB06E0996AFC"
+					item: "kubejs:coin_01"
+					type: "item"
 				}
 			]
 			tasks: [{
@@ -2182,8 +2257,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 10.5d
-			y: 4.0d
+			x: 10.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["16B7281F7910FF1E"]
@@ -2192,14 +2267,14 @@
 			optional: true
 			rewards: [
 				{
+					id: "573369C602352F82"
+					type: "xp"
+					xp: 500
+				}
+				{
 					id: "12CF56270F00E5E3"
 					item: "collectorsalbum:legendary_card_pack"
 					type: "item"
-				}
-				{
-					id: "77C863C78A8C954A"
-					type: "xp"
-					xp: 1000
 				}
 			]
 			tasks: [{
@@ -2209,9 +2284,168 @@
 				type: "kill"
 				value: 500L
 			}]
-			x: -3.0d
+			x: -1.5d
 			y: 1.0d
 		}
+		{
+			description: [
+				"&5Araxer’s Bestiary&r is an immersive, dynamically generated in-game compendium of creatures. "
+				""
+				"It provides detailed information about &4monsters&r — including &nstats&r, &nspawn locations&r, and &nloot&r — in a clear and interactive UI."
+				""
+				"Unlock new entries of &4monsters&r and creatures as you encounter or defeat them. Use a &6spyglass&r to unlock clues about them for a better chance unlocking higher ranks."
+			]
+			hide_dependency_lines: false
+			id: "1D75D97C2FE79008"
+			rewards: [{
+				id: "1043082A583AFC43"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "octagon_important"
+			size: 2.0d
+			subtitle: "Explore the unknown, farm with precision, and master your enemies with Araxer’s Bestiary!"
+			tasks: [{
+				id: "4E6BA45A6B1809B2"
+				item: "araxers_bestiary:bestiary_book"
+				type: "item"
+			}]
+			title: "Bestiary"
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			id: "0824F1CB387FCBCF"
+			tasks: [{
+				entity: "quark:forgotten"
+				id: "0C24FED8C30E82D4"
+				type: "kill"
+				value: 50L
+			}]
+			x: -8.0d
+			y: -3.5d
+		}
+		{
+			id: "182F3C92D40C6EF9"
+			tasks: [{
+				entity: "minecolonies:amazonchief"
+				id: "3086F92EDB7183A9"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.0d
+			y: -6.0d
+		}
+		{
+			id: "7A88487E77FD136E"
+			tasks: [{
+				entity: "the_bumblezone:rootmin"
+				id: "56D1D87AFC7FFC08"
+				type: "kill"
+				value: 1L
+			}]
+			x: -8.0d
+			y: -9.5d
+		}
+		{
+			id: "31838FAC2B67D304"
+			tasks: [{
+				entity: "minecraft:elder_guardian"
+				id: "485858380252C883"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: -12.0d
+		}
+		{
+			id: "0460E2E3E70E4A25"
+			tasks: [{
+				entity: "minecraft:warden"
+				id: "70A42A4BAF00A0DF"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.0d
+			y: -12.0d
+		}
+		{
+			id: "6BA7B34DE04DAFF6"
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "13810EF84531FBE2"
+				type: "kill"
+				value: 1L
+			}]
+			x: -8.0d
+			y: -0.5d
+		}
+		{
+			id: "10BAFF7C18AC243C"
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "2AA488ECD8BA6C49"
+				type: "kill"
+				value: 1L
+			}]
+			x: -8.0d
+			y: -8.0d
+		}
+		{
+			id: "48A8EC6193766E7F"
+			tasks: [{
+				entity: "takesapillage:skirmisher"
+				id: "762B255C7926D6E4"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			id: "3E235D7A6DBD8BD1"
+			tasks: [{
+				entity: "takesapillage:legioner"
+				id: "567A3C19A99F420C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.0d
+			y: -4.5d
+		}
+		{
+			id: "08CC0EC2DACA641D"
+			tasks: [{
+				entity: "minecolonies:barbarian"
+				id: "37ACD4463FF98F22"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			id: "0FBA6B49138AA52C"
+			tasks: [{
+				entity: "minecolonies:camppharao"
+				id: "57290A2A61195735"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: -12.0d
+		}
+		{
+			id: "33D42B18C73C83B8"
+			tasks: [{
+				entity: "minecolonies:campmummy"
+				id: "248DFFF6B4E07F15"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.0d
+			y: -12.0d
+		}
 	]
-	title: "Monster Hunter"
+	title: "Hunt Never Stops"
 }

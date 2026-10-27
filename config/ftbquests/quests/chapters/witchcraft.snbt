@@ -1,0 +1,27 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "witchcraft"
+	group: "6454BAEA71CB61DD"
+	icon: "mcwholidays:witch_hat"
+	id: "6E0C7B56D81F7EBA"
+	order_index: 5
+	quest_links: [ ]
+	quests: [{
+		id: "649C79706D694BD7"
+		tasks: [{
+			id: "41301C9CCDB25E56"
+			item: {
+				Count: 1
+				id: "patchouli:guide_book"
+				tag: {
+					"patchouli:book": "enchanted:getting_started"
+				}
+			}
+			type: "item"
+		}]
+		x: -1.0d
+		y: 0.0d
+	}]
+	title: "Witchcraft"
+}

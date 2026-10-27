@@ -1,0 +1,31 @@
+
+[migration]
+	#When true, SDM configs are scanned and imported into superior shop storage.
+	enableMigration = true
+	#When true, migration builds a report only and does not write imported catalog.
+	migrationDryRun = false
+	#When true, successful migration disables itself for following server boots.
+	disableMigrationAfterSuccess = true
+
+[notifications]
+	chat = true
+	actionbar = false
+	#How many seconds before sale end to emit 'ending soon' notice.
+	#Range: 10 ~ 3600
+	endingSoonSeconds = 120
+
+[security]
+	#Minimum spacing per player between sensitive C2S packets.
+	#Range: 10 ~ 5000
+	packetRateLimitMs = 120
+	#Maximum requested buy/sell amount per packet.
+	#Range: 1 ~ 4096
+	maxTransactionCount = 64
+
+[runtime]
+	#Sale scheduler poll interval in server ticks.
+	#Range: 1 ~ 400
+	saleSchedulerIntervalTicks = 20
+	#When true, exposes unfinished development-only shop surfaces such as Player Market.
+	devMode = false
+

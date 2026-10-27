@@ -1,45 +1,72 @@
 {
-  "config_version": "1.0.21",
-  "config_datetime": "2025-09-30_12-55-06",
-  "general": {
-    "min_structure_distance_from_world_center": 0,
-    "disable_all_structures": false,
-    "enable_global_spacing_and_separation_modifier": false,
-    "global_spacing_and_separation_modifier": 1.0
-  },
-  "structures": [],
+  "config_version": "2.0.43",
+  "config_datetime": "2026-10-23_14-56-11",
+  "general": {},
+  "structure_namespaces": [],
+  "structures": [
+    {
+      "name": "ati_structures:ancient_vessel",
+      "is_disabled": true
+    },
+    {
+      "name": "ati_structures:warden_monument",
+      "is_disabled": true
+    },
+    {
+      "name": "ati_structures:wither_cavern",
+      "is_disabled": true
+    }
+  ],
   "structure_sets": [
     {
+      "name": "ati_structures:aboveground_large",
+      "spacing": 110,
+      "separation": 80
+    },
+    {
+      "name": "ati_structures:aboveground_medium",
+      "spacing": 80,
+      "separation": 55
+    },
+    {
+      "name": "ati_structures:aboveground_small",
+      "spacing": 50,
+      "separation": 30
+    },
+    {
+      "name": "ati_structures:rare",
+      "spacing": 550,
+      "separation": 400,
+      "is_disabled": true
+    },
+    {
+      "name": "ati_structures:underground_medium",
+      "is_disabled": true
+    },
+    {
+      "name": "ati_structures:underground_small",
+      "is_disabled": true
+    },
+    {
       "name": "create_rustic_structures:rustic_barn",
-      "salt": 1218093568,
-      "frequency": 1.0,
-      "override_global_spacing_and_separation_modifier": false,
       "spacing": 50,
       "separation": 26
     },
     {
       "name": "create_rustic_structures:rustic_smithy",
-      "salt": 703989288,
-      "frequency": 1.0,
-      "override_global_spacing_and_separation_modifier": false,
       "spacing": 43,
       "separation": 26
     },
     {
       "name": "create_rustic_structures:rustic_well",
-      "salt": 1221516354,
-      "frequency": 1.0,
-      "override_global_spacing_and_separation_modifier": false,
       "spacing": 25,
       "separation": 19
     },
     {
       "name": "create_rustic_structures:rustic_windmill",
-      "salt": 1297317345,
-      "frequency": 1.0,
-      "override_global_spacing_and_separation_modifier": false,
       "spacing": 50,
       "separation": 28
     }
-  ]
+  ],
+  "structure_template_pools": []
 }

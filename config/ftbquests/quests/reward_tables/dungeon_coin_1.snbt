@@ -10,7 +10,6 @@
 		{ count: 8, item: "minecraft:gunpowder" }
 		{ count: 4, item: "minecraft:coal" }
 		{ count: 4, item: "minecraft:redstone" }
-		{ item: "tombstone:bag_of_seeds" }
 		{ count: 16, item: "minecraft:torch" }
 		{ count: 8, item: "minecraft:glow_berries" }
 		{ count: 8, item: "miners_delight:cave_carrot" }

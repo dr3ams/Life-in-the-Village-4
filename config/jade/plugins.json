@@ -5,8 +5,8 @@
     "harvest_tool.show_unbreakable": false,
     "animal_owner": true,
     "harvest_tool.effective_tool": true,
-    "item_storage": true,
     "item_storage.normal_amount": 9,
+    "item_storage": true,
     "harvest_tool": true,
     "armor_stand": true,
     "fluid_storage.detailed": false,
@@ -64,9 +64,8 @@
     "goggles.detailed": false,
     "placard": true
   },
-  "tombstone": {
-    "decorative_graves": true,
-    "player_graves": true
+  "stagecoach": {
+    "coach": true
   },
   "jade": {
     "coordinates.rel": false,
@@ -82,11 +81,6 @@
     "brewing_stand": true,
     "block": true,
     "note_block": true
-  },
-  "dragnlivestock": {
-    "age_time": true,
-    "dry_time": true,
-    "o_tooltips": true
   },
   "functionalstorage": {
     "armory": true
@@ -112,16 +106,14 @@
   "jadeaddons.lootr": {
     "info": true
   },
-  "player_companions": {
-    "player_companion_entity_provider": true,
-    "player_companion_collector_entity_provider": true,
-    "player_companion_guard_entity_provider": true
-  },
   "supplementaries": {
     "hat_stand": true
   },
   "waystones": {
     "waystone": true
+  },
+  "corpse": {
+    "corpse": true
   },
   "cookingforblockheads": {
     "fridge": true,

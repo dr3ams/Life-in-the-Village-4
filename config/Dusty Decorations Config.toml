@@ -12,6 +12,8 @@
 	"% Drop Canine Skull" = 0.025
 	#Chance of donkeys, horses and mules dropping skull ( 0.05 by default)
 	"% Drop Equine Skull" = 0.05
+	#Enable or Disable Cows & Mooshrooms dropping Cow-hides (True by default)
+	"Drop Cow Hides" = true
 
 ["Client Settings"]
 	#Enable or Disable the spark particles emitted from shoddy copper lamps (True by default)

@@ -1,0 +1,27 @@
+{
+  "uiMode": "MODERN",
+  "appearance": {
+    "mainColor": "slate",
+    "accentColor": "#000000",
+    "selectionColor": "#4FFF3D",
+    "surfaceColor": "#000000",
+    "panelColor": "#000000",
+    "controlColor": "#34425D",
+    "frameColor": "#587090",
+    "textColor": "#F8FAFD"
+  },
+  "effects": {
+    "profile": "PREMIUM",
+    "hoverParticles": false
+  },
+  "layout": {
+    "density": "BALANCED"
+  },
+  "performance": {
+    "catalogPerformanceMode": false
+  },
+  "accessibility": {
+    "reducedEffects": false,
+    "highContrast": false
+  }
+}

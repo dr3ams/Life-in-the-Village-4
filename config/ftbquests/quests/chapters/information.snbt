@@ -89,7 +89,6 @@
 				"• To search by mod name use the \"@\" key before search in search box. (e.g. @notreepunch)"
 				"• To select the search box without clicking on it, the player can press Ctrl + F."
 				"• To bookmark a recipe (for easier crafting later, will also save in a menu on the left side of the inventory screen): Hover over the item + A."
-				""
 			]
 			id: "000000000000009B"
 			rewards: [{
@@ -276,7 +275,7 @@
 				type: "checkmark"
 			}]
 			x: -3.0d
-			y: 1.0d
+			y: 2.0d
 		}
 		{
 			description: [
@@ -302,7 +301,7 @@
 			}]
 			title: "End Overhaul"
 			x: -3.0d
-			y: -3.0d
+			y: -2.0d
 		}
 		{
 			description: [
@@ -339,21 +338,27 @@
 			}]
 			title: "Collector's Album"
 			x: -3.0d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
 			description: [
-				"&5&nPassive Skill Tree&r&r"
+				"As you adventure, survive, and master the world, your actions reward you with Skill Experience to unlock powerful passive perks."
 				""
-				"To get started, gather some &aexperience&r to acquire your first skill point."
+				"&2Press [K] (default key) at any time to open your Skill Tree.&r"
 				""
-				"Then press O (default key, if it doesn't work - check your key bindings)."
+				"&3Ways to Earn Skill XP:&r"
 				""
-				"Then select your &5class&r but choose carefully, &nyou cannot change it.&r"
+				"• &4Combat&r: Slaying mobs grants XP based on their max health and dropped experience."
 				""
-				"You can path to other classes later if you think it is worth it."
+				"• &6Bosses&r: Major targets (Warden, Ender Dragon, Wither, Elder Guardian, Ravager, Evoker) reward massive flat XP bonuses."
 				""
-				"&nMaximum number of skill points is 55&r so choose wisely. (you can respec later with a special item)"
+				"• &9Mining&r: Mining ore deposits yields XP per vein mined."
+				""
+				"• &eFishing&r: Catching any fish awards bonus XP."
+				""
+				"• &5Enchanting&r: Imbuing gear at an enchanting table grants XP scaling with levels spent."
+				""
+				"&oNote on Mob Grinders: Normal mob kills have an anti-farming cap per chunk with a cooldown. Active exploration and dungeon crawling will progress your skills much faster than stationary grinding!&r"
 			]
 			icon: "create:experience_nugget"
 			id: "1A6295743A494017"
@@ -362,15 +367,16 @@
 				type: "xp"
 				xp: 50
 			}]
+			subtitle: "Press \"K\" to open skill tree"
 			tasks: [{
 				id: "46C5AFE3AA95EE33"
 				points: false
 				type: "xp"
 				value: 1L
 			}]
-			title: "&5&nPassive Skill Tree&r&r"
+			title: "Earning Skill Experience"
 			x: -1.0d
-			y: -3.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["444EE0B011D2925F"]
@@ -678,24 +684,7 @@
 				type: "advancement"
 			}]
 			x: -1.0d
-			y: 1.0d
-		}
-		{
-			description: [
-				"&9Corail Tombstone&r handles your death in Minecraft by providing tons of configuration options, many features to encourage to discover the world and several compatibilities between mods."
-				""
-				"It also introduces a &a&nperk system&r&r : the Knowledge of Death, and a &5magic&r system based on some enchantable items with the help of the Souls haunting the Decorative Graves and waiting for a way to be freed for their eternal sentence. A screen in game allows to configure player preferences, access a Compendium of infos and the selection of the perks."
-			]
-			id: "1ED269967D867860"
-			subtitle: "Keeps safe your inventory items on death with many features for better survivability and exploration"
-			tasks: [{
-				advancement: "tombstone:adventure/first_knowledge"
-				criterion: ""
-				id: "771BE235B704F53A"
-				type: "advancement"
-			}]
-			x: -3.0d
-			y: 3.0d
+			y: 2.0d
 		}
 		{
 			description: [
@@ -735,8 +724,8 @@
 				type: "item"
 			}]
 			title: "Coin Exchange"
-			x: -1.0d
-			y: 3.0d
+			x: -3.0d
+			y: 4.0d
 		}
 		{
 			description: [
@@ -775,7 +764,7 @@
 				type: "checkmark"
 			}]
 			x: -1.0d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
 			description: [
@@ -800,8 +789,8 @@
 				type: "checkmark"
 			}]
 			title: "More Movement Options"
-			x: 1.0d
-			y: -3.0d
+			x: -1.0d
+			y: 4.0d
 		}
 	]
 	title: "&l&f⭐ Information&r&r"

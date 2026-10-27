@@ -1,0 +1,97 @@
+#Master switch for speech bubbles.
+enabled = true
+#Bubbles are only shown, and idle chatter only starts, for mobs within this many blocks.
+#Range: 4.0 ~ 128.0
+maxDistance = 24.0
+
+[timing]
+	#Minimum time a bubble stays up, including its fade in and fade out.
+	#Range: 10 ~ 1200
+	baseDisplayTicks = 50
+	#Extra display time per character, so longer text stays up longer.
+	#Range: 0.0 ~ 20.0
+	ticksPerCharacter = 1.5
+	#A single bubble never stays up longer than this.
+	#Range: 10 ~ 2400
+	maxDisplayTicks = 200
+	#Length of the fade in and the fade out. 0 disables fading.
+	#Range: 0 ~ 40
+	fadeTicks = 8
+	#Pause between consecutive bubbles of a multi-page line.
+	#Range: 0 ~ 100
+	pageGapTicks = 4
+
+[idle]
+	#Whether mobs occasionally say something on their own.
+	enabled = true
+	#How often nearby mobs are checked for idle chatter. Larger is cheaper and quieter.
+	#Range: 5 ~ 1200
+	scanIntervalTicks = 40
+	#Chance, per eligible mob per scan, that it starts talking once its cooldown is over.
+	#With the defaults a lone mob speaks about every 20-30 seconds. At most one mob starts per scan,
+	#and mobs that have been quiet longest are offered the chance first.
+	#Range: 0.0 ~ 1.0
+	chancePerScan = 0.3
+	#Minimum time before the same mob may start idle chatter again (400 = 20 seconds).
+	#Range: 0 ~ 72000
+	minTicksBetweenSpeechPerMob = 400
+	#Minimum time between any two new idle bubbles anywhere in view. This is what keeps a
+	#crowded village from turning into constant chatter (120 = 6 seconds).
+	#Range: 0 ~ 6000
+	minTicksBetweenSpeechGlobal = 120
+	#Only start idle chatter for mobs in front of the player with a clear line of sight,
+	#so bubbles are not wasted on mobs behind you or behind walls.
+	onlyWhenVisible = true
+	#A mob that has a clear view of the player within this many blocks may greet them (the notice_player lines).
+	#Range: 2.0 ~ 32.0
+	noticeRange = 8.0
+	#Chance, per scan, that a mob which can notice the player actually does.
+	#Range: 0.0 ~ 1.0
+	noticeChance = 0.5
+	#Minimum time before the same mob greets the player again (1200 = 1 minute).
+	#Range: 0 ~ 72000
+	noticeCooldownTicks = 1200
+
+[reactions]
+	#Whether mobs react to being hurt or targeting a player.
+	#These are detected on the server, so they need the mod installed there too (singleplayer is fine).
+	enabled = true
+	#Chance that a reaction produces a bubble.
+	#Range: 0.0 ~ 1.0
+	chance = 0.7
+	#Minimum time before the same mob may react again.
+	#Range: 0 ~ 6000
+	cooldownTicks = 60
+	#For things that happen somewhere (a bell rings, a chest opens), only mobs within this many
+	#blocks of the event may react.
+	#Range: 2.0 ~ 48.0
+	eventRadius = 16.0
+	#Minimum time between reactions to the same kind of event, so building or mining does not
+	#make everyone talk at once (100 = 5 seconds).
+	#Range: 0 ~ 6000
+	eventCooldownTicks = 100
+
+[appearance]
+	#Maximum number of bubbles visible at once. Idle chatter waits when this is reached;
+	#reactions replace the oldest idle bubble.
+	#Range: 1 ~ 64
+	maxSimultaneousBubbles = 4
+	#World size of one font pixel, in blocks. Vanilla name tags use 0.025.
+	#Range: 0.005 ~ 0.1
+	scale = 0.02
+	#Gap between the top of the mob and the tip of the bubble's tail, in blocks.
+	#Range: -1.0 ~ 4.0
+	heightOffset = 0.12
+	#Text wraps once a line is this many font pixels wide.
+	#Range: 30 ~ 240
+	maxLineWidth = 84
+	#Maximum text lines in one bubble. Longer text continues in a following bubble.
+	#Range: 1 ~ 8
+	maxLinesPerBubble = 3
+	#Maximum characters of one dialogue entry. Anything longer is cut off with an ellipsis.
+	#Range: 8 ~ 2000
+	maxCharacters = 160
+	#Draw bubbles over blocks and walls that are in front of them, so they are always readable
+	#(like vanilla name tags). Turn off to have blocks hide bubbles.
+	seeThroughWalls = true
+

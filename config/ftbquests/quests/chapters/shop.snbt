@@ -485,6 +485,8 @@
 				table_id: 3101518903568742149L
 				type: "choice"
 			}]
+			shape: "circle"
+			size: 1.5d
 			tasks: [{
 				consume_items: true
 				count: 64L
@@ -502,16 +504,16 @@
 			}]
 			title: "Exchange modded logs -> Regular logs"
 			x: -6.0d
-			y: 3.5d
+			y: 3.75d
 		}
 		{
 			can_repeat: true
 			disable_toast: true
-			icon: "compactxpbottles:x4experiencebottle"
+			icon: "compactxpbottles:experience_bottle_x4"
 			id: "326CD8117C39A83E"
 			rewards: [{
-				id: "031805A00A7C2F1E"
-				item: "compactxpbottles:x4experiencebottle"
+				id: "6EDF65660635D65B"
+				item: "compactxpbottles:experience_bottle_x4"
 				type: "item"
 			}]
 			tasks: [{
@@ -528,11 +530,11 @@
 		{
 			can_repeat: true
 			disable_toast: true
-			icon: "compactxpbottles:x16experiencebottle"
+			icon: "compactxpbottles:experience_bottle_x16"
 			id: "72BE2452BD0715C2"
 			rewards: [{
-				id: "67FFC0F7C406063E"
-				item: "compactxpbottles:x16experiencebottle"
+				id: "5ECB611D9E5CC522"
+				item: "compactxpbottles:experience_bottle_x16"
 				type: "item"
 			}]
 			tasks: [{
@@ -549,11 +551,11 @@
 		{
 			can_repeat: true
 			disable_toast: true
-			icon: "compactxpbottles:x64experiencebottle"
+			icon: "compactxpbottles:experience_bottle_x64"
 			id: "5277156E874B1653"
 			rewards: [{
-				id: "27B45F2D4342DBAB"
-				item: "compactxpbottles:x64experiencebottle"
+				id: "02B09A03AD86EFB0"
+				item: "compactxpbottles:experience_bottle_x64"
 				type: "item"
 			}]
 			tasks: [{
@@ -570,11 +572,11 @@
 		{
 			can_repeat: true
 			disable_toast: true
-			icon: "compactxpbottles:x256experiencebottle"
+			icon: "compactxpbottles:experience_bottle_x256"
 			id: "2E3645091A1E921F"
 			rewards: [{
-				id: "3F31B0D8714ACF1A"
-				item: "compactxpbottles:x256experiencebottle"
+				id: "498122269E9F0C54"
+				item: "compactxpbottles:experience_bottle_x256"
 				type: "item"
 			}]
 			tasks: [{
@@ -587,27 +589,6 @@
 			title: "Experience Bottle"
 			x: 4.0d
 			y: 3.5d
-		}
-		{
-			can_repeat: true
-			disable_toast: true
-			icon: "skilltree:amnesia_scroll"
-			id: "03ED494B84C6AB02"
-			rewards: [{
-				id: "6A8DE2412D581610"
-				item: "skilltree:amnesia_scroll"
-				type: "item"
-			}]
-			tasks: [{
-				consume_items: true
-				disable_toast: true
-				id: "70CF626C40D73EEF"
-				item: "kubejs:iron_coin"
-				type: "item"
-			}]
-			title: "Passive Skill Tree reset"
-			x: -4.0d
-			y: 5.0d
 		}
 		{
 			can_repeat: true
@@ -826,6 +807,23 @@
 			}]
 			title: "Warp Plate"
 			x: 0.0d
+			y: 5.0d
+		}
+		{
+			icon: "stagecoach:oak_stagecoach"
+			id: "2A86BBF9D425DBDA"
+			rewards: [{
+				id: "1C907A17801A5C36"
+				item: "stagecoach:oak_stagecoach"
+				type: "item"
+			}]
+			tasks: [{
+				id: "236FEDD7EE336C65"
+				item: "kubejs:iron_coin"
+				type: "item"
+			}]
+			title: "Stagecoach"
+			x: -4.0d
 			y: 5.0d
 		}
 	]

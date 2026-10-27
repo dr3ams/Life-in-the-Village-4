@@ -2450,8 +2450,8 @@
 				type: "item"
 			}]
 			tasks: [{
-				id: "6EBD3DA71D412E10"
-				item: "nethersdelight:stuffed_hoglin"
+				id: "11A2FF96842D7F48"
+				item: "mynethersdelight:roast_stuffed_hoglin"
 				type: "item"
 			}]
 			x: 3.0d
@@ -2474,8 +2474,8 @@
 				}
 			]
 			tasks: [{
-				id: "64D04F82B130CA93"
-				item: "nethersdelight:grilled_strider"
+				id: "186A00489A6F378D"
+				item: "mynethersdelight:strider_with_grilled_fungus"
 				type: "item"
 			}]
 			x: 4.5d
@@ -2498,8 +2498,8 @@
 				}
 			]
 			tasks: [{
-				id: "197041DD1DF197FF"
-				item: "nethersdelight:strider_moss_stew"
+				id: "2B3C457212F7C060"
+				item: "mynethersdelight:strider_stew"
 				type: "item"
 			}]
 			x: 5.5d
@@ -2521,8 +2521,8 @@
 				}
 			]
 			tasks: [{
-				id: "48B34DF5305144B1"
-				item: "nethersdelight:nether_skewer"
+				id: "7D111D5658D92637"
+				item: "mynethersdelight:spicy_skewer"
 				type: "item"
 			}]
 			x: 11.0d
@@ -3577,54 +3577,6 @@
 		{
 			dependencies: ["18F8DADD01FEC9C2"]
 			hide_dependency_lines: true
-			id: "39AD3A22B31C8205"
-			rewards: [
-				{
-					id: "2B2AC8ECD15B0860"
-					type: "xp"
-					xp: 100
-				}
-				{
-					id: "5D21D7E1301E1C62"
-					item: "aquaculture:lockbox"
-					type: "item"
-				}
-			]
-			tasks: [{
-				id: "02CFF8329E113B86"
-				item: "moredelight:chicken_salad"
-				type: "item"
-			}]
-			x: 3.5d
-			y: -9.5d
-		}
-		{
-			dependencies: ["18F8DADD01FEC9C2"]
-			hide_dependency_lines: true
-			id: "5546E0CDAD6F509B"
-			rewards: [
-				{
-					id: "5B4AB19AF1708C58"
-					type: "xp"
-					xp: 100
-				}
-				{
-					id: "0CAF7957738CD1C1"
-					item: "aquaculture:lockbox"
-					type: "item"
-				}
-			]
-			tasks: [{
-				id: "19006F1F396CBBED"
-				item: "moredelight:loaded_hamburger"
-				type: "item"
-			}]
-			x: -0.5d
-			y: -5.5d
-		}
-		{
-			dependencies: ["18F8DADD01FEC9C2"]
-			hide_dependency_lines: true
 			id: "3A8F197F98CE9536"
 			rewards: [
 				{
@@ -3741,54 +3693,6 @@
 			}]
 			x: 12.0d
 			y: -6.5d
-		}
-		{
-			dependencies: ["18F8DADD01FEC9C2"]
-			hide_dependency_lines: true
-			id: "2F4349D2902CAE53"
-			rewards: [
-				{
-					id: "7981CF4DF09B6917"
-					type: "xp"
-					xp: 100
-				}
-				{
-					id: "02AB63D0C0AE897C"
-					item: "aquaculture:lockbox"
-					type: "item"
-				}
-			]
-			tasks: [{
-				id: "17723C0C30B3AB6B"
-				item: "moredelight:cooked_rice_with_chicken_cuts"
-				type: "item"
-			}]
-			x: 1.5d
-			y: -3.5d
-		}
-		{
-			dependencies: ["18F8DADD01FEC9C2"]
-			hide_dependency_lines: true
-			id: "632D7F34292B1D94"
-			rewards: [
-				{
-					id: "6DC6F98BB5D640E0"
-					type: "xp"
-					xp: 100
-				}
-				{
-					id: "663AE919DA7B6852"
-					item: "aquaculture:lockbox"
-					type: "item"
-				}
-			]
-			tasks: [{
-				id: "257C75903DEF284E"
-				item: "moredelight:egg_with_bacon_sandwich"
-				type: "item"
-			}]
-			x: 1.0d
-			y: -2.5d
 		}
 		{
 			dependencies: ["2E6B01D966F551D3"]
