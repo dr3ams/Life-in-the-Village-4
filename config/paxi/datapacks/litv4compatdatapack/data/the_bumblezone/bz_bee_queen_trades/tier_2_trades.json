@@ -288,7 +288,6 @@
 	    {      "id": "tconstruct:sky_slime_dirt",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }, 
 	    {      "id": "tconstruct:slimesteel_nugget",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }, 
 	    {      "id": "tconstruct:sky_vanilla_slime_grass",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }, 
-	    {      "id": "compactxpbottles:x4experiencebottle",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }, 
 	    {      "id": "tconstruct:sky_ender_slime_grass",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }, 
 	    {      "id": "tconstruct:amethyst_bronze_nugget",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }, 
 	    {      "id": "tconstruct:earth_vanilla_slime_grass",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }, 

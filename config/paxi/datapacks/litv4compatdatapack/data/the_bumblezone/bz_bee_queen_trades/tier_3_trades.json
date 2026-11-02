@@ -254,7 +254,6 @@
     {      "id": "tconstruct:ender_slime_ball",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }, 
     {      "id": "create:polished_rose_quartz",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }, 
     {      "id": "tconstruct:ichor_slime_dirt",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }, 
-    {      "id": "compactxpbottles:x4experiencebottle",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }, 
     {      "id": "regions_unexplored:alpha_sapling",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }, 
     {      "id": "tconstruct:sky_cake",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }, 
     {      "id": "tconstruct:manyullyn_nugget",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }

@@ -594,7 +594,6 @@
     {      "id": "tconstruct:blood_cake",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }, 
     {      "id": "regions_unexplored:mauve_sapling",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }, 
     {      "id": "regions_unexplored:brimwood_sapling",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }, 
-    {      "id": "compactxpbottles:x16experiencebottle",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    },
     {      "id": "tconstruct:magma_cake",      "count": 1,      "xp_reward": 1,      "weight": 10,      "required": true    }
   ]
 }
