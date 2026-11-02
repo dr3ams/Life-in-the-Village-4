@@ -36,11 +36,19 @@
       "hidden": false
     },
     {
+      "id": "magic",
+      "parentCategoryId": "",
+      "title": "Magic Resources",
+      "icon": "gag:hearthstone",
+      "order": 3,
+      "hidden": false
+    },
+    {
       "id": "create",
       "parentCategoryId": "",
       "title": "Create Machines",
       "icon": "create:wrench",
-      "order": 3,
+      "order": 4,
       "hidden": false
     },
     {
@@ -48,7 +56,7 @@
       "parentCategoryId": "",
       "title": "Mob Drops",
       "icon": "minecraft:bone",
-      "order": 4,
+      "order": 5,
       "hidden": false
     },
     {
@@ -56,7 +64,7 @@
       "parentCategoryId": "",
       "title": "Farming",
       "icon": "minecraft:carrot",
-      "order": 5,
+      "order": 6,
       "hidden": false
     },
     {
@@ -64,7 +72,7 @@
       "parentCategoryId": "",
       "title": "Food",
       "icon": "minecraft:cake",
-      "order": 6,
+      "order": 7,
       "hidden": false
     },
     {
@@ -72,7 +80,7 @@
       "parentCategoryId": "",
       "title": "Rare & Special Items",
       "icon": "minecraft:diamond",
-      "order": 7,
+      "order": 8,
       "hidden": false
     },
     {
@@ -80,7 +88,7 @@
       "parentCategoryId": "",
       "title": "Enchanted Books",
       "icon": "minecraft:book",
-      "order": 8,
+      "order": 9,
       "hidden": false
     },
     {
@@ -88,7 +96,7 @@
       "parentCategoryId": "",
       "title": "Loot Boxes",
       "icon": "create:white_toolbox",
-      "order": 9,
+      "order": 10,
       "hidden": false
     }
   ],
@@ -4112,7 +4120,333 @@
       ]
     },
     {
-      "id": "resources__create_zinc_ingot__6__00000000",
+      "id": "resources__minecraft_lapis_lazuli__6__00000000",
+      "categoryId": "resources",
+      "item": {
+        "id": "minecraft:lapis_lazuli",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 6,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 8421504,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 4,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "minecraft:lapis_lazuli",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "minecraft:lapis_lazuli",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 2,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resources__minecraft_redstone__7__00000000",
+      "categoryId": "resources",
+      "item": {
+        "id": "minecraft:redstone",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 7,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 8421504,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 2,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "minecraft:redstone",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "minecraft:redstone",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 1,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resources__create_zinc_ingot__8__00000000",
       "categoryId": "resources",
       "item": {
         "id": "create:zinc_ingot",
@@ -4126,7 +4460,7 @@
         "nbt": ""
       },
       "previewCount": 1,
-      "order": 6,
+      "order": 8,
       "entryTag": "",
       "sellerId": "",
       "sellerName": "",
@@ -4275,7 +4609,7 @@
       ]
     },
     {
-      "id": "resources__create_brass_ingot__7__00000000",
+      "id": "resources__create_brass_ingot__9__00000000",
       "categoryId": "resources",
       "item": {
         "id": "create:brass_ingot",
@@ -4289,7 +4623,7 @@
         "nbt": ""
       },
       "previewCount": 1,
-      "order": 7,
+      "order": 9,
       "entryTag": "",
       "sellerId": "",
       "sellerName": "",
@@ -4438,7 +4772,7 @@
       ]
     },
     {
-      "id": "resources__create_raw_zinc__8__00000000",
+      "id": "resources__create_raw_zinc__10__00000000",
       "categoryId": "resources",
       "item": {
         "id": "create:raw_zinc",
@@ -4452,7 +4786,7 @@
         "nbt": ""
       },
       "previewCount": 1,
-      "order": 8,
+      "order": 10,
       "entryTag": "",
       "sellerId": "",
       "sellerName": "",
@@ -4601,7 +4935,7 @@
       ]
     },
     {
-      "id": "resources__create_rose_quartz__9__00000000",
+      "id": "resources__create_rose_quartz__11__00000000",
       "categoryId": "resources",
       "item": {
         "id": "create:rose_quartz",
@@ -4615,7 +4949,7 @@
         "nbt": ""
       },
       "previewCount": 1,
-      "order": 9,
+      "order": 11,
       "entryTag": "",
       "sellerId": "",
       "sellerName": "",
@@ -4764,7 +5098,7 @@
       ]
     },
     {
-      "id": "resources__create_polished_rose_quartz__10__00000000",
+      "id": "resources__create_polished_rose_quartz__12__00000000",
       "categoryId": "resources",
       "item": {
         "id": "create:polished_rose_quartz",
@@ -4778,7 +5112,7 @@
         "nbt": ""
       },
       "previewCount": 1,
-      "order": 10,
+      "order": 12,
       "entryTag": "",
       "sellerId": "",
       "sellerName": "",
@@ -4927,7 +5261,7 @@
       ]
     },
     {
-      "id": "resources__create_crushed_raw_iron__11__00000000",
+      "id": "resources__create_crushed_raw_iron__13__00000000",
       "categoryId": "resources",
       "item": {
         "id": "create:crushed_raw_iron",
@@ -4941,7 +5275,7 @@
         "nbt": ""
       },
       "previewCount": 1,
-      "order": 11,
+      "order": 13,
       "entryTag": "",
       "sellerId": "",
       "sellerName": "",
@@ -5022,7 +5356,7 @@
       ]
     },
     {
-      "id": "resources__create_crushed_raw_copper__12__00000000",
+      "id": "resources__create_crushed_raw_copper__14__00000000",
       "categoryId": "resources",
       "item": {
         "id": "create:crushed_raw_copper",
@@ -5036,7 +5370,7 @@
         "nbt": ""
       },
       "previewCount": 1,
-      "order": 12,
+      "order": 14,
       "entryTag": "",
       "sellerId": "",
       "sellerName": "",
@@ -5117,7 +5451,7 @@
       ]
     },
     {
-      "id": "resources__create_crushed_raw_zinc__13__00000000",
+      "id": "resources__create_crushed_raw_zinc__15__00000000",
       "categoryId": "resources",
       "item": {
         "id": "create:crushed_raw_zinc",
@@ -5131,7 +5465,7 @@
         "nbt": ""
       },
       "previewCount": 1,
-      "order": 13,
+      "order": 15,
       "entryTag": "",
       "sellerId": "",
       "sellerName": "",
@@ -5212,7 +5546,7 @@
       ]
     },
     {
-      "id": "resources__create_crushed_raw_gold__14__00000000",
+      "id": "resources__create_crushed_raw_gold__16__00000000",
       "categoryId": "resources",
       "item": {
         "id": "create:crushed_raw_gold",
@@ -5226,7 +5560,7 @@
         "nbt": ""
       },
       "previewCount": 1,
-      "order": 14,
+      "order": 16,
       "entryTag": "",
       "sellerId": "",
       "sellerName": "",
@@ -5286,6 +5620,2614 @@
                   "kind": "CURRENCY",
                   "currencyId": "internal:coins",
                   "amount": 4,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic__enchanted_alder_sapling__0__00000000",
+      "categoryId": "magic",
+      "item": {
+        "id": "enchanted:alder_sapling",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 0,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 13737192,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 12,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:alder_sapling",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:alder_sapling",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 4,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic__enchanted_hawthorn_sapling__1__00000000",
+      "categoryId": "magic",
+      "item": {
+        "id": "enchanted:hawthorn_sapling",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 1,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 13737192,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 12,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:hawthorn_sapling",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:hawthorn_sapling",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 4,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic__enchanted_rowan_sapling__2__00000000",
+      "categoryId": "magic",
+      "item": {
+        "id": "enchanted:rowan_sapling",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 2,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 13737192,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 12,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:rowan_sapling",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:rowan_sapling",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 4,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic__enchanted_water_artichoke_seeds__3__00000000",
+      "categoryId": "magic",
+      "item": {
+        "id": "enchanted:water_artichoke_seeds",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 3,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 13737192,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 6,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:water_artichoke_seeds",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:water_artichoke_seeds",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 2,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic__enchanted_belladonna_seeds__4__00000000",
+      "categoryId": "magic",
+      "item": {
+        "id": "enchanted:belladonna_seeds",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 4,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 13737192,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 8,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:belladonna_seeds",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:belladonna_seeds",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 2,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic__enchanted_mandrake_seeds__5__00000000",
+      "categoryId": "magic",
+      "item": {
+        "id": "enchanted:mandrake_seeds",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 5,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 13737192,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 10,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:mandrake_seeds",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:mandrake_seeds",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 3,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic__enchanted_snowbell_seeds__6__00000000",
+      "categoryId": "magic",
+      "item": {
+        "id": "enchanted:snowbell_seeds",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 6,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 13737192,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 8,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:snowbell_seeds",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:snowbell_seeds",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 2,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic__enchanted_wolfsbane_seeds__7__00000000",
+      "categoryId": "magic",
+      "item": {
+        "id": "enchanted:wolfsbane_seeds",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 7,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 13737192,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 14,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:wolfsbane_seeds",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:wolfsbane_seeds",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 4,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic__enchanted_wolfsbane_flower__8__00000000",
+      "categoryId": "magic",
+      "item": {
+        "id": "enchanted:wolfsbane_flower",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 8,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 13737192,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 20,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:wolfsbane_flower",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:wolfsbane_flower",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 6,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic__enchanted_blood_poppy__9__00000000",
+      "categoryId": "magic",
+      "item": {
+        "id": "enchanted:blood_poppy",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 9,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 13737192,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 24,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:blood_poppy",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:blood_poppy",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 8,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic__enchanted_spanish_moss__10__00000000",
+      "categoryId": "magic",
+      "item": {
+        "id": "enchanted:spanish_moss",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 10,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 13737192,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 16,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:spanish_moss",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:spanish_moss",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 5,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic__enchanted_belladonna_flower__11__00000000",
+      "categoryId": "magic",
+      "item": {
+        "id": "enchanted:belladonna_flower",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 11,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 13737192,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 18,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:belladonna_flower",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:belladonna_flower",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 5,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic__enchanted_mandrake_root__12__00000000",
+      "categoryId": "magic",
+      "item": {
+        "id": "enchanted:mandrake_root",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 12,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 13737192,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 22,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:mandrake_root",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:mandrake_root",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 7,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic__enchanted_water_artichoke__13__00000000",
+      "categoryId": "magic",
+      "item": {
+        "id": "enchanted:water_artichoke",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 13,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 13737192,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 15,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:water_artichoke",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:water_artichoke",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 5,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic__enchanted_glint_weed__14__00000000",
+      "categoryId": "magic",
+      "item": {
+        "id": "enchanted:glint_weed",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 14,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 13737192,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 28,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:glint_weed",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:glint_weed",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 9,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic__enchanted_ember_moss__15__00000000",
+      "categoryId": "magic",
+      "item": {
+        "id": "enchanted:ember_moss",
+        "state": "RESOLVED",
+        "missing": {
+          "rawId": "minecraft:air",
+          "lastFailureEpochMs": 0,
+          "note": "default"
+        },
+        "componentData": "",
+        "nbt": ""
+      },
+      "previewCount": 1,
+      "order": 15,
+      "entryTag": "",
+      "sellerId": "",
+      "sellerName": "",
+      "hoverThemeRgb": 13737192,
+      "visibleIf": "",
+      "unlockedIf": "",
+      "unlocked": true,
+      "lockedTooltip": [],
+      "actions": [
+        {
+          "id": "buy",
+          "labelKey": "Buy",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_buy",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 25,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:ember_moss",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "enchanted:ember_moss",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 8,
                   "item": {
                     "id": "minecraft:air",
                     "state": "UNRESOLVED",
@@ -22161,6 +25103,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "minecraft:cooked_beef",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 4,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -22252,6 +25262,74 @@
                   },
                   "quantity": 1,
                   "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:cooked_rice",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 2,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
                 }
               ]
             }
@@ -22351,6 +25429,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:beef_stew",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 7,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -22442,6 +25588,74 @@
                   },
                   "quantity": 1,
                   "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:roast_chicken",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 9,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
                 }
               ]
             }
@@ -22541,6 +25755,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:bacon_and_eggs",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 7,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -22632,6 +25914,74 @@
                   },
                   "quantity": 1,
                   "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:stuffed_potato",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 6,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
                 }
               ]
             }
@@ -22731,6 +26081,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:pumpkin_soup",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 6,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -22822,6 +26240,74 @@
                   },
                   "quantity": 1,
                   "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:melon_juice",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 4,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
                 }
               ]
             }
@@ -22921,6 +26407,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:chicken_soup",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 7,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -23012,6 +26566,74 @@
                   },
                   "quantity": 1,
                   "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:apple_pie",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 10,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
                 }
               ]
             }
@@ -23111,6 +26733,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:sweet_berry_cheesecake",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 11,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -23202,6 +26892,74 @@
                   },
                   "quantity": 1,
                   "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:cake_slice",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 3,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
                 }
               ]
             }
@@ -23301,6 +27059,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:apple_pie_slice",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 3,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -23392,6 +27218,74 @@
                   },
                   "quantity": 1,
                   "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:sweet_berry_cheesecake_slice",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 3,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
                 }
               ]
             }
@@ -23491,6 +27385,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:sweet_berry_cookie",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 2,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -23582,6 +27544,74 @@
                   },
                   "quantity": 1,
                   "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:honey_cookie",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 2,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
                 }
               ]
             }
@@ -23681,6 +27711,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:melon_popsicle",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 2,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -23772,6 +27870,74 @@
                   },
                   "quantity": 1,
                   "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:glow_berry_custard",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 4,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
                 }
               ]
             }
@@ -23871,6 +28037,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:fruit_salad",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 6,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -23962,6 +28196,74 @@
                   },
                   "quantity": 1,
                   "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:mixed_salad",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 5,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
                 }
               ]
             }
@@ -24061,6 +28363,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:nether_salad",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 7,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -24152,6 +28522,74 @@
                   },
                   "quantity": 1,
                   "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:barbecue_stick",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 5,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
                 }
               ]
             }
@@ -24251,6 +28689,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:egg_sandwich",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 5,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -24342,6 +28848,74 @@
                   },
                   "quantity": 1,
                   "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:chicken_sandwich",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 6,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
                 }
               ]
             }
@@ -24441,6 +29015,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:hamburger",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 7,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -24532,6 +29174,74 @@
                   },
                   "quantity": 1,
                   "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:bacon_sandwich",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 6,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
                 }
               ]
             }
@@ -24631,6 +29341,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:mutton_wrap",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 6,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -24722,6 +29500,74 @@
                   },
                   "quantity": 1,
                   "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:dumplings",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 5,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
                 }
               ]
             }
@@ -24821,6 +29667,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:cabbage_rolls",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 6,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -24912,6 +29826,74 @@
                   },
                   "quantity": 1,
                   "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:salmon_roll",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 5,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
                 }
               ]
             }
@@ -25011,6 +29993,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:cod_roll",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 4,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -25106,6 +30156,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:kelp_roll",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 3,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -25197,6 +30315,74 @@
                   },
                   "quantity": 1,
                   "matchMode": "EXACT_STACK"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sell",
+          "labelKey": "Sell",
+          "allowCart": true,
+          "visibleIf": "",
+          "unlockedIf": "",
+          "unlocked": true,
+          "currentTradeCount": 0,
+          "limit": {
+            "count": 0,
+            "windowId": "permanent",
+            "scope": "player"
+          },
+          "scaling": {
+            "mode": "NONE",
+            "delta": 0.0,
+            "factor": 1.0,
+            "expr": "",
+            "round": "NONE"
+          },
+          "options": [
+            {
+              "id": "default_sell",
+              "labelKey": "Default",
+              "order": 0,
+              "requirements": [
+                {
+                  "kind": "ITEM",
+                  "currencyId": "",
+                  "amount": 0,
+                  "item": {
+                    "id": "farmersdelight:kelp_roll_slice",
+                    "state": "RESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
+                }
+              ],
+              "rewards": [
+                {
+                  "kind": "CURRENCY",
+                  "currencyId": "internal:coins",
+                  "amount": 2,
+                  "item": {
+                    "id": "minecraft:air",
+                    "state": "UNRESOLVED",
+                    "missing": {
+                      "rawId": "minecraft:air",
+                      "lastFailureEpochMs": 0,
+                      "note": "default"
+                    },
+                    "componentData": "",
+                    "nbt": ""
+                  },
+                  "quantity": 1,
+                  "matchMode": "ITEM"
                 }
               ]
             }
@@ -27457,7 +32643,7 @@
                 {
                   "kind": "CURRENCY",
                   "currencyId": "internal:coins",
-                  "amount": 20,
+                  "amount": 50,
                   "item": {
                     "id": "minecraft:air",
                     "state": "UNRESOLVED",
@@ -27552,7 +32738,7 @@
                 {
                   "kind": "CURRENCY",
                   "currencyId": "internal:coins",
-                  "amount": 30,
+                  "amount": 150,
                   "item": {
                     "id": "minecraft:air",
                     "state": "UNRESOLVED",
@@ -27647,7 +32833,7 @@
                 {
                   "kind": "CURRENCY",
                   "currencyId": "internal:coins",
-                  "amount": 40,
+                  "amount": 300,
                   "item": {
                     "id": "minecraft:air",
                     "state": "UNRESOLVED",

@@ -32,7 +32,6 @@
 		{ count: 16, item: "minecraft:crimson_stem" }
 		{ count: 16, item: "minecraft:warped_stem" }
 		{ count: 8, item: "minecraft:warped_fungus" }
-		{ count: 10, item: "nethersdelight:hoglin_sirloin" }
 		{ count: 6, item: "minecraft:bone_block" }
 		{ item: "minecraft:hoglin_spawn_egg" }
 		{
@@ -59,7 +58,6 @@
 		{ count: 2, item: "spelunkery:cinnabar", random_bonus: 3 }
 		{ item: "spelunkery:rough_cinnabar", random_bonus: 2 }
 		{ count: 2, item: "spelunkery:red_glowstick", random_bonus: 2 }
-		{ count: 2, item: "nethersdelight:hoglin_sirloin", random_bonus: 3 }
 		{ item: "aquaculture:box", random_bonus: 3 }
 		{ item: "aquaculture:lockbox" }
 		{ item: "aquaculture:treasure_chest" }
@@ -71,9 +69,14 @@
 		{ item: "tconstruct:blood_slime_grass_seeds" }
 		{ item: "create:experience_nugget" }
 		{ item: "create:raw_zinc" }
-		{ item: "create_central_kitchen:chocolate_cake_slice" }
 		{ item: "tconstruct:ichor_slime_crystal_cluster" }
 		{ item: "create:brass_nugget" }
+		{ item: "mynethersdelight:hoglin_hide" }
+		{ item: "mynethersdelight:powdery_torch" }
+		{ item: "mynethersdelight:powder_cannon" }
+		{ item: "mynethersdelight:magma_cake_slice" }
+		{ item: "mynethersdelight:hot_cream_cone" }
+		{ item: "mynethersdelight:chilidog" }
 	]
 	title: "Nether loot crate"
 }

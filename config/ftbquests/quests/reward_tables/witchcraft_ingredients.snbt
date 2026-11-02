@@ -1,0 +1,31 @@
+{
+	id: "7A633B8E6BE0DEB0"
+	loot_size: 1
+	order_index: 47
+	rewards: [
+		{ item: "enchanted:rowan_berries" }
+		{ item: "enchanted:garlic" }
+		{ item: "enchanted:water_artichoke" }
+		{ item: "enchanted:belladonna_flower" }
+		{ item: "enchanted:mandrake_root" }
+		{ item: "enchanted:icy_needle" }
+		{ item: "enchanted:wolfsbane_flower" }
+		{ item: "enchanted:ember_moss" }
+		{ item: "enchanted:glint_weed" }
+		{ item: "enchanted:wool_of_bat" }
+		{ item: "enchanted:tongue_of_dog" }
+		{ item: "enchanted:creeper_heart" }
+		{ item: "enchanted:ent_twig" }
+		{ item: "enchanted:bone_needle" }
+		{ item: "minecraft:experience_bottle" }
+		{ count: 5, item: "enchanted:wood_ash" }
+		{ count: 2, item: "enchanted:quicklime" }
+		{ item: "enchanted:gypsum" }
+		{ item: "enchanted:clay_jar" }
+		{ item: "enchanted:mutandis" }
+		{ item: "enchanted:anointing_paste" }
+		{ item: "enchanted:blood_poppy" }
+		{ item: "enchanted:spanish_moss" }
+	]
+	title: "Witchcraft Ingredients"
+}

@@ -5,23 +5,3331 @@
 	group: "6454BAEA71CB61DD"
 	icon: "mcwholidays:witch_hat"
 	id: "6E0C7B56D81F7EBA"
+	images: [
+		{
+			height: 18.0d
+			image: "enchanted:textures/gui/circle_magic_shapes/medium_circle_ritual_chalk.png"
+			rotation: 0.0d
+			width: 18.0d
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			height: 4.0d
+			image: "enchanted:block/glyph_gold"
+			rotation: 0.0d
+			width: 4.0d
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "enchanted:textures/gui/circle_magic_shapes/small_circle_otherwhere_chalk.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 11.0d
+			y: -6.5d
+		}
+		{
+			height: 12.0d
+			image: "enchanted:textures/gui/circle_magic_shapes/medium_circle_nether_chalk.png"
+			rotation: 0.0d
+			width: 12.0d
+			x: -0.5d
+			y: 0.0d
+		}
+	]
 	order_index: 5
 	quest_links: [ ]
-	quests: [{
-		id: "649C79706D694BD7"
-		tasks: [{
-			id: "41301C9CCDB25E56"
-			item: {
+	quests: [
+		{
+			description: ["Witchcraft is the art of using seemingly mundane objects and their magical properties to achieve an intended effect. This book is to help understand the basics of the art."]
+			id: "649C79706D694BD7"
+			rewards: [{
+				id: "177BE32B7689786A"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "octagon_important"
+			size: 2.0d
+			subtitle: "Getting started"
+			tasks: [{
+				id: "41301C9CCDB25E56"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "enchanted:getting_started"
+					}
+				}
+				type: "item"
+			}]
+			title: "&bThe Art of Witchcraft&r"
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"1000000000000082"
+				"1000000000000083"
+			]
+			description: [
+				"The altar is an essential device used by Witches and Warlocks to collect magical energy from nature around them. Six altar blocks must be placed in a 3x2 rectangle to form a valid altar."
+				""
+				"An altar may be upgraded by placing specific items on top of it, these are detailed in the rest of the chapter."
+				""
+				"See &bWitchcraft: Extraction&r to find out more about these materials."
+			]
+			icon: "enchanted:altar"
+			id: "1000000000000098"
+			rewards: [
+				{
+					id: "213F455AEF611E61"
+					item: "kubejs:copper_coin"
+					type: "item"
+				}
+				{
+					id: "3F251E7E691501EB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "The Power of Nature"
+			tasks: [{
+				count: 6L
+				id: "2000000000000101"
+				item: "enchanted:altar"
+				type: "item"
+			}]
+			title: "&bAltars&r"
+			x: -7.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1000000000000098"]
+			description: [
+				"A chalice may be placed on an altar to increase power capacity."
+				""
+				"&bChalice:&r +1x Power Capacity"
+				"&bFilled Chalice:&r +2x Power Capacity"
+				""
+				"A chalice may be filled by using &bRedstone Soup&r on it."
+			]
+			icon: "enchanted:chalice_filled"
+			id: "1000000000000099"
+			rewards: [
+				{
+					id: "0D6D48080472B68B"
+					item: "kubejs:copper_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "01B429B632BC25A5"
+					table_id: 8818957978202857136L
+					type: "random"
+				}
+			]
+			subtitle: "The Power of Nature"
+			tasks: [{
+				id: "2000000000000102"
+				item: "enchanted:chalice"
+				type: "item"
+			}]
+			title: "&bChalice Upgrades&r"
+			x: -8.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1000000000000098"]
+			description: [
+				"One upgrade from the torch category may be placed on an altar, the benefits of each upgrade in this category are as follows:"
+				""
+				"&bTorch:&r +0.5x Recharge Rate"
+				"&bCandle:&r +1x Recharge Rate"
+				"&bCandelabra:&r +2x Recharge Rate"
+			]
+			icon: "enchanted:candelabra"
+			id: "1000000000000100"
+			rewards: [
+				{
+					id: "729B4EC0ACF67034"
+					item: "kubejs:copper_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "187FC3EA06CB4B58"
+					table_id: 8818957978202857136L
+					type: "random"
+				}
+			]
+			subtitle: "The Power of Nature"
+			tasks: [{
+				id: "2000000000000103"
+				item: "enchanted:candelabra"
+				type: "item"
+			}]
+			title: "&bTorch Upgrades&r"
+			x: -6.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1000000000000098"]
+			description: [
+				"Skulls are able to enhance both the capacity and recharge rate of an altar, with varying effectiveness."
+				""
+				"&bSkeleton:&r +1x Power Capacity +1x Recharge Rate"
+				"&bWither:&r +2x Power Capacity +2x Recharge Rate"
+				"&bPlayer:&r +2.5x Power Capacity +3x Recharge Rate"
+			]
+			icon: "minecraft:skeleton_skull"
+			id: "1000000000000101"
+			rewards: [
+				{
+					id: "767744202F7126F7"
+					item: "kubejs:copper_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B234507FBA64EF1"
+					table_id: 8818957978202857136L
+					type: "random"
+				}
+			]
+			subtitle: "The Power of Nature"
+			tasks: [{
+				id: "2000000000000104"
+				item: "minecraft:skeleton_skull"
+				type: "item"
+			}]
+			title: "&bSkull Upgrades&r"
+			x: -7.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["786298791A83ABA0"]
+			description: [
+				"The arthana is a ritual knife typically used for sacrifice, which allows mobs to drop rare magical materials. The materials possible are listed below:"
+				""
+				"&bWolf:&r Tongue of Dog"
+				"&bCreeper:&r Creeper Heart"
+				"&bBat:&r Wool of Bat"
+			]
+			icon: {
 				Count: 1
-				id: "patchouli:guide_book"
+				id: "enchanted:arthana"
 				tag: {
-					"patchouli:book": "enchanted:getting_started"
+					Damage: 0
 				}
 			}
-			type: "item"
-		}]
-		x: -1.0d
-		y: 0.0d
-	}]
+			id: "1000000000000102"
+			rewards: [{
+				id: "75B49B525C228C94"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "Magickal Tools"
+			tasks: [{
+				id: "2000000000000105"
+				item: {
+					Count: 1
+					id: "enchanted:arthana"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bArthana&r"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["786298791A83ABA0"]
+			description: ["A broom can be used to sweep away chalk quickly, without having to spend time erasing it."]
+			icon: "enchanted:broom"
+			id: "1000000000000104"
+			rewards: [{
+				id: "1D5332F725760904"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "Magickal Tools"
+			tasks: [{
+				id: "2000000000000107"
+				item: "enchanted:broom"
+				type: "item"
+			}]
+			title: "&bBroom&r"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["649C79706D694BD7"]
+			description: ["Bone needles are used to craft many other useful tools."]
+			icon: "enchanted:bone_needle"
+			id: "1000000000000105"
+			rewards: [{
+				id: "153FBA76B692850F"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "Crafting Materials"
+			tasks: [{
+				id: "2000000000000108"
+				item: "enchanted:bone_needle"
+				type: "item"
+			}]
+			title: "&bBone Needle&r"
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1000000000000105"]
+			description: ["A taglock kit is used to gather some kind of link to another creature, this could be anything from blood to hair. Can be used on entities or used beds."]
+			icon: "enchanted:taglock"
+			id: "1000000000000106"
+			rewards: [{
+				id: "3921869F923359E6"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "Crafting Materials"
+			tasks: [{
+				id: "2000000000000109"
+				item: "enchanted:taglock"
+				type: "item"
+			}]
+			title: "&bTaglocks&r"
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1000000000000085"]
+			description: ["The attuned stone is a diamond which has been modified to have a greater magical affinity. It can be charged to be used as a portable container for Altar Power, allowing the user to cast circle magic without an altar being present, and is also used in the creation of a lot of magical tools."]
+			icon: "enchanted:attuned_stone"
+			id: "1000000000000107"
+			rewards: [{
+				id: "75CC9E3A4940F48E"
+				item: "kubejs:iron_coin"
+				type: "item"
+			}]
+			subtitle: "Crafting Materials"
+			tasks: [{
+				id: "2000000000000110"
+				item: "enchanted:attuned_stone"
+				type: "item"
+			}]
+			title: "&bAttuned Stone&r"
+			x: -10.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["649C79706D694BD7"]
+			description: ["Saplings can be bundled together to create a wicker bundle."]
+			icon: "enchanted:wicker_bundle"
+			id: "1000000000000108"
+			rewards: [{
+				id: "55E5F8992319085B"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "Crafting Materials"
+			tasks: [{
+				id: "2000000000000111"
+				item: "enchanted:wicker_bundle"
+				type: "item"
+			}]
+			title: "&bWicker Bundle&r"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["649C79706D694BD7"]
+			description: [
+				"Cats are the most common familiar you might see around Witches. Having a cat familiar increases the potency of curses, and the removal of curses."
+				""
+				"Cats can be found and tamed in villages and swamp huts."
+			]
+			icon: "minecraft:cod"
+			id: "1000000000000109"
+			rewards: [{
+				id: "59A9021383BC7531"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "Familiars"
+			tasks: [{
+				id: "2000000000000112"
+				title: "Cat Familiar"
+				type: "checkmark"
+			}]
+			title: "&bCat Familiar&r"
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["649C79706D694BD7"]
+			description: ["One of the essential skills for a Witch is being able to create brews in cauldrons and kettles. This book aims to display some recipes for brews."]
+			id: "49F6CEBD86515BB9"
+			rewards: [{
+				id: "3489294CB64DF607"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "Cauldrons and Kettles"
+			tasks: [{
+				id: "4E215F50B21AA8C5"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "enchanted:brewing"
+					}
+				}
+				type: "item"
+			}]
+			title: "&bWitchcraft: Brewing&r"
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["649C79706D694BD7"]
+			description: ["The art of Witchcraft and other Occult or magical practices require the use of various common (or rare) plants for the preparation of magicks and brews. This book aims to detail some of rarer of these plants, which should not be known to common folk."]
+			id: "6E1B8656C8416BD4"
+			rewards: [{
+				id: "61BA3F46BCCED9EF"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "Common and Mutated Flora"
+			tasks: [{
+				id: "043BF53429E3707C"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "enchanted:herbology"
+					}
+				}
+				type: "item"
+			}]
+			title: "&bWitchcraft: Herbology&r"
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["649C79706D694BD7"]
+			description: ["Circle magic is the practice of using chalk circles or other materials in combination with foci items to collect magical energy from the environment and achieve the intended affect. This book details a number of useful Rites and Rituals."]
+			id: "786298791A83ABA0"
+			rewards: [{
+				id: "6DDFAC6144D6EABA"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "Rites and Rituals"
+			tasks: [{
+				id: "3F3BF6B8D6A30C28"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "enchanted:circle_magic"
+					}
+				}
+				type: "item"
+			}]
+			title: "&bWitchcraft: Circle Magic&r"
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["649C79706D694BD7"]
+			description: ["Poppets are a type of sympathetic magic used to transfer effects on a person to a doll and vice versa, which can help or harm the target."]
+			id: "52C200F60062E3C2"
+			rewards: [{
+				id: "36287FD9DBF723F6"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "Sympathetic Magic"
+			tasks: [{
+				id: "55EE09E3681D1FB1"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "enchanted:poppetry"
+					}
+				}
+				type: "item"
+			}]
+			title: "&bWitchcraft: Poppetry&r"
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["649C79706D694BD7"]
+			description: ["Many resources used in the art of Witchcraft or other magical practices requires the extraction of magical properties or materials from seemingly mundane objects. This book details the two main processes; fume collection and distillation."]
+			id: "6D4EE91067CEDA8C"
+			rewards: [{
+				id: "29553F5DB78B320D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "Fumes and Distillation"
+			tasks: [{
+				id: "7CC6D983B5F45AAF"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "enchanted:extraction"
+					}
+				}
+				type: "item"
+			}]
+			title: "&bWitchcraft: Extraction&r"
+			x: -5.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["49F6CEBD86515BB9"]
+			description: [
+				"The witch's cauldron is an upgraded cauldron used to create magical substances and custom brews (WIP)."
+				""
+				"The cauldron must be placed over a heat source to boil and may require altar power."
+				""
+				"If a Cauldron does not have sufficient heat or power, the brew will turn brown and spoil, which must be removed."
+				""
+				"Use &bAnointing Paste&r on a regular cauldron to turn it into a Witch's cauldron."
+				""
+				"A brew may be created by filling the cauldron with water and dropping the correct items in the correct order into the cauldron."
+			]
+			icon: "enchanted:witch_cauldron"
+			id: "1000000000000001"
+			rewards: [
+				{
+					id: "7ADC543C31C60F3A"
+					item: "kubejs:copper_coin"
+					type: "item"
+				}
+				{
+					id: "655B541662CBF3C1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.2d
+			subtitle: "Witch's Cauldron"
+			tasks: [
+				{
+					id: "2000000000000001"
+					item: "enchanted:anointing_paste"
+					type: "item"
+				}
+				{
+					id: "2000000000000002"
+					item: "enchanted:witch_cauldron"
+					type: "item"
+				}
+			]
+			title: "&bWitch's Cauldron&r"
+			x: -3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1000000000000001"]
+			description: [
+				"Another use for a witch's cauldron is to boil food to cook it without requiring fuel. This is an effective method of cooking and works with any food."
+				""
+				"Currently only works on vanilla foods, will add more later."
+			]
+			icon: "minecraft:cooked_beef"
+			id: "1000000000000002"
+			rewards: [{
+				id: "05FE629138641A94"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "Witch's Cauldron"
+			tasks: [{
+				id: "2000000000000003"
+				item: "minecraft:cooked_beef"
+				type: "item"
+			}]
+			title: "&bBoiling Food&r"
+			x: -5.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1000000000000001"]
+			description: [
+				"While expensive, nether wart can be synthesised in a cauldron in the case that the Witch cannot find any via normal means."
+				""
+				"It is recommended to not do this as it is both expensive and ineffective."
+			]
+			icon: "minecraft:nether_wart"
+			id: "1000000000000003"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "632A6FE606F7AD15"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Witch's Cauldron"
+			tasks: [{
+				id: "2000000000000004"
+				item: "minecraft:nether_wart"
+				type: "item"
+			}]
+			title: "&bNether Wart&r"
+			x: -5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1000000000000001"]
+			description: ["Drop of luck is a liquid which enhances the luck of anybody who drinks it, and can be used in rites or the creation of magickal items. It's main uses are in poppets and brews."]
+			icon: "enchanted:drop_of_luck"
+			id: "1000000000000004"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "33BE7F45D9B32009"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Witch's Cauldron"
+			tasks: [{
+				id: "2000000000000005"
+				item: "enchanted:drop_of_luck"
+				type: "item"
+			}]
+			title: "&bDrop of Luck&r"
+			x: -5.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["1000000000000001"]
+			description: [
+				"Mutandis is a mutagen used to mutate plants into other species you could not normally obtain. Using this substance on a small plant such as grass, saplings, and flowers will mutate it into another."
+				""
+				"&bProcurement:&r"
+				"Created with a cauldron brew."
+			]
+			icon: "enchanted:mutandis"
+			id: "1000000000000005"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "72356596FFA2B7F3"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Witch's Cauldron"
+			tasks: [{
+				id: "2000000000000006"
+				item: "enchanted:mutandis"
+				type: "item"
+			}]
+			title: "&bMutandis&r"
+			x: -1.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1000000000000005"]
+			description: [
+				"Mutandis Extremis, an enhanced form of mutandis, is able to mutate multi-stage plants such as cactus, sugar cane and wheat. Additionally, it can do everything normal mutandis can do. (WIP)"
+				""
+				"&bProcurement:&r"
+				"Created with a cauldron brew."
+			]
+			icon: "enchanted:mutandis_extremis"
+			id: "1000000000000006"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "74D4051FF7B6134C"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Witch's Cauldron"
+			tasks: [{
+				id: "2000000000000007"
+				item: "enchanted:mutandis_extremis"
+				type: "item"
+			}]
+			title: "&bMutandis Extremis&r"
+			x: -1.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["1000000000000001"]
+			description: ["Golden chalk is used to create the heart glyph of a magic circle, which must be right clicked to be activated. No rite will function without a heart glyph."]
+			icon: {
+				Count: 1
+				id: "enchanted:golden_chalk"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000007"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27CAC39E2DAD55B3"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Witch's Cauldron"
+			tasks: [{
+				id: "2000000000000008"
+				item: {
+					Count: 1
+					id: "enchanted:golden_chalk"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bGolden Chalk&r"
+			x: -4.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["1000000000000001"]
+			description: [
+				"Infernal chalk is a deep red chalk which appears to be burning."
+				""
+				"Infernal chalk is used for most rites involving the nether, demonic beings or fire. Must be created in a cauldron."
+			]
+			icon: {
+				Count: 1
+				id: "enchanted:nether_chalk"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000008"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3D9650930A4DB945"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Witch's Cauldron"
+			tasks: [{
+				id: "2000000000000009"
+				item: {
+					Count: 1
+					id: "enchanted:nether_chalk"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bInfernal Chalk&r"
+			x: -3.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["1000000000000001"]
+			description: ["Otherwhere chalk is a rich purple chalk, typically used for rites involving teleportation/transposition, relocation or the End."]
+			icon: {
+				Count: 1
+				id: "enchanted:otherwhere_chalk"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000009"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4D61CDD86AE3F0BC"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Witch's Cauldron"
+			tasks: [{
+				id: "2000000000000010"
+				item: {
+					Count: 1
+					id: "enchanted:otherwhere_chalk"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bOtherwhere Chalk&r"
+			x: -2.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["49F6CEBD86515BB9"]
+			description: [
+				"The kettle, similar to the witch's cauldron, is a type of brewing apparatus used primarily to create infusions but may have other uses."
+				""
+				"Kettles require altar power and a sufficient heat source to function."
+				""
+				"A lack of sufficient power or heat will make a brew spoil, and must be removed before the kettle is used again."
+				""
+				"A brew or infusion may be created by filling the kettle with water and dropping the correct items in the correct order into the kettle. Brews can be collected with empty glass bottles once complete."
+			]
+			icon: "enchanted:kettle"
+			id: "1000000000000010"
+			rewards: [
+				{
+					id: "28E26AA7A1124597"
+					item: "kubejs:copper_coin"
+					type: "item"
+				}
+				{
+					id: "63A22FBF0CC0A4DE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.2d
+			subtitle: "Kettle"
+			tasks: [{
+				id: "2000000000000011"
+				item: "enchanted:kettle"
+				type: "item"
+			}]
+			title: "&bKettle&r"
+			x: 1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1000000000000010"]
+			description: ["This brew can be thrown to cause all nearby animals to become infatuated."]
+			icon: "enchanted:brew_of_love"
+			id: "1000000000000011"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1175E877646C3E90"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Kettle"
+			tasks: [{
+				id: "2000000000000012"
+				item: "enchanted:brew_of_love"
+				type: "item"
+			}]
+			title: "&bBrew of Love&r"
+			x: 3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["1000000000000010"]
+			description: ["This brew can be thrown to cause a branch to sprout from the ground where it lands."]
+			icon: "enchanted:brew_of_sprouting"
+			id: "1000000000000012"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "24851214F7E90C8F"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Kettle"
+			tasks: [{
+				id: "2000000000000013"
+				item: "enchanted:brew_of_sprouting"
+				type: "item"
+			}]
+			title: "&bBrew of Sprouting&r"
+			x: 3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["1000000000000010"]
+			description: ["Drinking this brew will grant the ability to breathe underwater for a few minutes."]
+			icon: "enchanted:brew_of_the_depths"
+			id: "1000000000000013"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "55C296706B31D7B1"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Kettle"
+			tasks: [{
+				id: "2000000000000014"
+				item: "enchanted:brew_of_the_depths"
+				type: "item"
+			}]
+			title: "&bBrew of the Depths&r"
+			x: 3.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["1000000000000010"]
+			description: [
+				"This brew makes the drinker unrecognisably grotesque, preventing nearby mobs from approaching."
+				""
+				"Additionally acts as a base for most curses."
+			]
+			icon: "enchanted:brew_of_the_grotesque"
+			id: "1000000000000014"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2ED6A85BAD4340F1"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Kettle"
+			tasks: [{
+				id: "2000000000000015"
+				item: "enchanted:brew_of_the_grotesque"
+				type: "item"
+			}]
+			title: "&bBrew of the Grotesque&r"
+			x: 3.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["1000000000000010"]
+			description: [
+				"Redstone Soup acts as a base for other infusions and brews, it seems to have very few effects outside of this."
+				""
+				"Drinking Redstone Soup can increase your health for a short time."
+			]
+			icon: "enchanted:redstone_soup"
+			id: "1000000000000015"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "53BB6C1D75BEDB01"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Kettle"
+			tasks: [{
+				id: "2000000000000016"
+				item: "enchanted:redstone_soup"
+				type: "item"
+			}]
+			title: "&bRedstone Soup&r"
+			x: 1.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1000000000000015"]
+			description: [
+				"Flying ointment is a liquid which seems to defy gravity. Anything imbued with it will gain the property of flight, including players who drink it."
+				""
+				"Used for infusing broomsticks."
+			]
+			icon: "enchanted:flying_ointment"
+			id: "1000000000000016"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5C03B8D96D2EECBA"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Kettle"
+			tasks: [{
+				id: "2000000000000017"
+				item: "enchanted:flying_ointment"
+				type: "item"
+			}]
+			title: "&bFlying Ointment&r"
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["1000000000000015"]
+			description: [
+				"Mystic Unguent is a curious concoction which allows an object to give form to thoughts."
+				""
+				"Used in a mystic branch infusion, consuming this will weaken you."
+			]
+			icon: "enchanted:mystic_unguent"
+			id: "1000000000000017"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4A934FD11CD3A9DD"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Kettle"
+			tasks: [{
+				id: "2000000000000018"
+				item: "enchanted:mystic_unguent"
+				type: "item"
+			}]
+			title: "&bMystic Unguent&r"
+			x: 1.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["1000000000000015"]
+			description: [
+				"Happenstance Oil is said to let witches look into the future, and is as such used to infuse Crystal Balls."
+				""
+				"Consuming this will give night vision for a short time."
+			]
+			icon: "enchanted:happenstance_oil"
+			id: "1000000000000018"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A1E138086E9C02B"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Kettle"
+			tasks: [{
+				id: "2000000000000019"
+				item: "enchanted:happenstance_oil"
+				type: "item"
+			}]
+			title: "&bHappenstance Oil&r"
+			x: 2.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["1000000000000015"]
+			description: [
+				"Soul of the World is a derivation of redstone soup imbued with nature's energy, used for human infusions."
+				""
+				"This infusion is extremely toxic and should not be consumed."
+			]
+			icon: "enchanted:soul_of_the_world"
+			id: "1000000000000019"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "07CB54D4084A1FD1"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Kettle"
+			tasks: [{
+				id: "2000000000000020"
+				item: "enchanted:soul_of_the_world"
+				type: "item"
+			}]
+			title: "&bSoul of the World&r"
+			x: 0.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["1000000000000015"]
+			description: [
+				"Spirit of Otherwhere is another derivation of redstone soup, imbued with the same properties as the End and it's inhabitants."
+				""
+				"This infusion is extremely toxic and should not be consumed."
+			]
+			icon: "enchanted:spirit_of_otherwhere"
+			id: "1000000000000020"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "731CDF04D2B81C46"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Kettle"
+			tasks: [{
+				id: "2000000000000021"
+				item: "enchanted:spirit_of_otherwhere"
+				type: "item"
+			}]
+			title: "&bSpirit of Otherwhere&r"
+			x: 2.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["1000000000000027"]
+			description: [
+				"Atropa Belladonna, commonly known as deadly nightshade, is a poisonous member of the Solanaceae family."
+				""
+				"The foliage and berries of this plant are known to be extremely toxic to humans and should be handled with care."
+				""
+				"&bProcurement:&r"
+				"Known to be dropped by Tall Grass"
+			]
+			icon: "enchanted:belladonna_flower"
+			id: "1000000000000021"
+			rewards: [{
+				id: "533BFDB650F021E8"
+				item: "kubejs:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Common Magical Plants"
+			tasks: [{
+				id: "2000000000000022"
+				item: "enchanted:belladonna_flower"
+				type: "item"
+			}]
+			title: "&bBelladonna Flowers&r"
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1000000000000027"]
+			description: [
+				"Garlic, a species of bulbous flowering plant in the Allium genus, is a best known for it's use as seasoning in many cuisines."
+				""
+				"A lesser known use of this plant is being a strong repellent for vampiric beings."
+				""
+				"&bProcurement:&r"
+				"Known to be dropped by Tall Grass"
+			]
+			icon: "enchanted:garlic"
+			id: "1000000000000022"
+			rewards: [{
+				id: "22182901B0087133"
+				item: "kubejs:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Common Magical Plants"
+			tasks: [{
+				id: "2000000000000023"
+				item: "enchanted:garlic"
+				type: "item"
+			}]
+			title: "&bGarlic&r"
+			x: 6.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1000000000000027"]
+			description: [
+				"Mandrakes are a group of perennial herbaceous plants with long, parsnip shaped roots."
+				""
+				"The screams of this plant can cause injury or death. Wear earmuffs and harvest at night to reduce risk."
+				""
+				"&bProcurement:&r"
+				"Known to be dropped by Tall Grass"
+				""
+				"Wearing &bEarmuffs&r will protect against the mandrake's screams."
+			]
+			icon: "enchanted:mandrake_root"
+			id: "1000000000000023"
+			rewards: [{
+				id: "432755BCE31DF341"
+				item: "kubejs:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Common Magical Plants"
+			tasks: [
+				{
+					id: "2000000000000024"
+					item: "enchanted:mandrake_root"
+					type: "item"
+				}
+				{
+					id: "2000000000000025"
+					item: {
+						Count: 1
+						id: "enchanted:earmuffs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&bMandrakes&r"
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1000000000000027"]
+			description: [
+				"Snowbell, or Styrax, is a genus of large shrubs from the Styracaceae family. Despite the name, they are native to warm climates in Asia."
+				""
+				"Their resin is used for purification, dispelling anger or soothing tension."
+				""
+				"&bProcurement:&r"
+				"Known to be dropped by Tall Grass"
+			]
+			icon: "enchanted:icy_needle"
+			id: "1000000000000024"
+			rewards: [{
+				id: "3D6C68407379E5FA"
+				item: "kubejs:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Common Magical Plants"
+			tasks: [{
+				id: "2000000000000026"
+				item: "enchanted:icy_needle"
+				type: "item"
+			}]
+			title: "&bSnowbells&r"
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1000000000000027"]
+			description: [
+				"This subspecies of the common Artichoke only grows on still water. Unlike it's green cousin, it is not considered edible."
+				""
+				"Consumption of this plant will satiate hunger but empty your stomach."
+				""
+				"&bProcurement:&r"
+				"Known to be dropped by Tall Grass"
+			]
+			icon: "enchanted:water_artichoke"
+			id: "1000000000000025"
+			rewards: [{
+				id: "648AA28D346CD376"
+				item: "kubejs:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Common Magical Plants"
+			tasks: [{
+				id: "2000000000000027"
+				item: "enchanted:water_artichoke"
+				type: "item"
+			}]
+			title: "&bWater Artichoke&r"
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1000000000000027"]
+			description: [
+				"Aconitum, common name of Wolfsbane, refers to many flowering plants native to mountainous areas of Europe, North America and Asia."
+				""
+				"Wolfsbane roots contain a substantial amount of aconitine, a potent neurotoxin and cardiotoxin."
+				""
+				"&bProcurement:&r"
+				"Known to be dropped by Tall Grass"
+			]
+			icon: "enchanted:wolfsbane_flower"
+			id: "1000000000000026"
+			rewards: [{
+				id: "6E275637F5AC2DA9"
+				item: "kubejs:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Common Magical Plants"
+			tasks: [{
+				id: "2000000000000028"
+				item: "enchanted:wolfsbane_flower"
+				type: "item"
+			}]
+			title: "&bWolfsbane Flowers&r"
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6E1B8656C8416BD4"]
+			description: [
+				"Mutandis is a mutagen used to mutate plants into other species you could not normally obtain. Using this substance on a small plant such as grass, saplings, and flowers will mutate it into another."
+				""
+				"&bProcurement:&r"
+				"Created with a cauldron brew."
+			]
+			icon: "enchanted:mutandis"
+			id: "1000000000000027"
+			rewards: [
+				{
+					id: "20A4F31664310A99"
+					item: "kubejs:copper_coin"
+					type: "item"
+				}
+				{
+					id: "2992DF4D741E9BB1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.2d
+			subtitle: "Mutated Plants"
+			tasks: [{
+				id: "2000000000000029"
+				item: "enchanted:mutandis"
+				type: "item"
+			}]
+			title: "&bMutandis (Herbology)&r"
+			x: 7.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1000000000000027"]
+			description: [
+				"Mutandis Extremis, an enhanced form of mutandis, is able to mutate multi-stage plants such as cactus, sugar cane and wheat. Additionally, it can do everything normal mutandis can do."
+				""
+				"&bProcurement:&r"
+				"Created with a cauldron brew."
+			]
+			icon: "enchanted:mutandis_extremis"
+			id: "1000000000000028"
+			rewards: [
+				{
+					id: "659B6826A2FFABBE"
+					item: "kubejs:iron_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "18C5592261B0ABAC"
+					table_id: 8818957978202857136L
+					type: "random"
+				}
+			]
+			subtitle: "Mutated Plants"
+			tasks: [{
+				id: "2000000000000030"
+				item: "enchanted:mutandis_extremis"
+				type: "item"
+			}]
+			title: "&bMutandis Extremis (Herbology)&r"
+			x: 10.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1000000000000027"]
+			description: [
+				"The rowan, or mountain-ash, a small deciduous tree native to Europe, has many uses in witchcraft and occultism."
+				""
+				"The magical affinity of the Rowan is seldom matched by other trees, and is thought to give protection against malevolant beings."
+				""
+				"&bProcurement:&r"
+				"Mutated from small plants."
+			]
+			icon: "enchanted:rowan_sapling"
+			id: "1000000000000029"
+			rewards: [{
+				id: "3A99E00B1A4B9716"
+				item: "kubejs:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Mutated Plants"
+			tasks: [{
+				id: "2000000000000031"
+				item: "enchanted:rowan_sapling"
+				type: "item"
+			}]
+			title: "&bRowan Tree&r"
+			x: 8.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1000000000000027"]
+			description: [
+				"This species of crataegus, commonly referred to as Hawthorn, is native to northern Europe and known as a tree of purity."
+				""
+				"In addition to herbal uses, hawthorn is known to be an effective material for dispatching vampires."
+				""
+				"&bProcurement:&r"
+				"Mutated from small plants."
+			]
+			icon: "enchanted:hawthorn_sapling"
+			id: "1000000000000030"
+			rewards: [{
+				id: "3DA2FCF22A258984"
+				item: "kubejs:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Mutated Plants"
+			tasks: [{
+				id: "2000000000000032"
+				item: "enchanted:hawthorn_sapling"
+				type: "item"
+			}]
+			title: "&bHawthorn Tree&r"
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1000000000000027"]
+			description: [
+				"Alder trees, of the Alnus genus, are monoecious trees distributed throughout the north temperature zone thought to bleed when cut as the white wood can turn red."
+				""
+				"This tree is thought to be both a bringer of misfortune and a repellent of negativity."
+				""
+				"&bProcurement:&r"
+				"Mutated from small plants."
+			]
+			icon: "enchanted:alder_sapling"
+			id: "1000000000000031"
+			rewards: [{
+				id: "739AE16EBAA04826"
+				item: "kubejs:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Mutated Plants"
+			tasks: [{
+				id: "2000000000000033"
+				item: "enchanted:alder_sapling"
+				type: "item"
+			}]
+			title: "&bAlder Tree&r"
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1000000000000027"]
+			description: [
+				"An epiphytic flowering plant, similar to a moss or lichen, found growing on trees in tropical or subtropical climates. Spanish Moss is often used in the creation of Poppets."
+				""
+				"Should be harvested with shears to be kept intact."
+				""
+				"&bProcurement:&r"
+				"Mutated from small plants."
+			]
+			icon: "enchanted:spanish_moss"
+			id: "1000000000000032"
+			rewards: [{
+				id: "5849A3F6EE9DB43E"
+				item: "kubejs:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Mutated Plants"
+			tasks: [{
+				id: "2000000000000034"
+				item: "enchanted:spanish_moss"
+				type: "item"
+			}]
+			title: "&bSpanish Moss&r"
+			x: 9.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1000000000000027"]
+			description: [
+				"Ember Moss of the Takakia genus is a plant which has a very peculiar and unique defense mechanism where it bursts into flames at the slightest touch or disturbance."
+				""
+				"Should be harvested with shears to avoid destruction."
+				""
+				"&bProcurement:&r"
+				"Mutated from small plants."
+			]
+			icon: "enchanted:ember_moss"
+			id: "1000000000000033"
+			rewards: [{
+				id: "06F7B977BD3FC80C"
+				item: "kubejs:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Mutated Plants"
+			tasks: [{
+				id: "2000000000000035"
+				item: "enchanted:ember_moss"
+				type: "item"
+			}]
+			title: "&bEmber Moss&r"
+			x: 9.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1000000000000027"]
+			description: [
+				"This magical weed which emits a glow around it, acting like a torch, can survive on nearly any surface but only spreads on grass, dirt and sand."
+				""
+				"No special harvesting requirements are needed."
+				""
+				"&bProcurement:&r"
+				"Mutated from small plants."
+			]
+			icon: "enchanted:glint_weed"
+			id: "1000000000000034"
+			rewards: [{
+				id: "30A3C7D3015F3E28"
+				item: "kubejs:copper_coin"
+				type: "item"
+			}]
+			subtitle: "Mutated Plants"
+			tasks: [{
+				id: "2000000000000036"
+				item: "enchanted:glint_weed"
+				type: "item"
+			}]
+			title: "&bGlint Weed&r"
+			x: 8.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["786298791A83ABA0"]
+			description: [
+				"To perform a rite, the correct chalk circles must be constructed first. Rites can use three types of chalk; ritual, infernal and otherwhere, which are placed around a heart glyph drawn with golden chalk."
+				""
+				"Each rite needs a suitable amount of power from an altar and foci items, this is displayed in a diagram."
+			]
+			icon: {
+				Count: 1
+				id: "enchanted:golden_chalk"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000035"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0090FB464ECF1A0D"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			size: 1.2d
+			subtitle: "Performing Rites"
+			tasks: [{
+				id: "2000000000000037"
+				title: "Performing Rites"
+				type: "checkmark"
+			}]
+			title: "&bPerforming Rites&r"
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1000000000000035"]
+			description: ["Golden chalk is used to create the heart glyph of a magic circle, which must be right clicked to be activated. No rite will function without a heart glyph."]
+			icon: {
+				Count: 1
+				id: "enchanted:golden_chalk"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000036"
+			rewards: [
+				{
+					id: "2F7F1109EC55ADF7"
+					item: "kubejs:copper_coin"
+					type: "item"
+				}
+				{
+					id: "4B709F7ABD125642"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Performing Rites"
+			tasks: [{
+				id: "2000000000000038"
+				item: {
+					Count: 1
+					id: "enchanted:golden_chalk"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bGolden Chalk (Circle Magic)&r"
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1000000000000036"]
+			description: ["Ritual chalk is the most basic form of chalk used in circle magic, it is fairly easily obtained and used for a lot of simple applications as well as more complex rites."]
+			icon: {
+				Count: 1
+				id: "enchanted:ritual_chalk"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000037"
+			rewards: [
+				{
+					id: "20F54C49E8AF1D28"
+					item: "kubejs:iron_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "28A3B94FD384F726"
+					table_id: 8818957978202857136L
+					type: "random"
+				}
+			]
+			subtitle: "Performing Rites"
+			tasks: [{
+				id: "2000000000000039"
+				item: {
+					Count: 1
+					id: "enchanted:ritual_chalk"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bRitual Chalk&r"
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1000000000000036"]
+			description: [
+				"Infernal chalk is a deep red chalk which appears to be burning."
+				""
+				"Infernal chalk is used for most rites involving the nether, demonic beings or fire. Must be created in a cauldron."
+			]
+			icon: {
+				Count: 1
+				id: "enchanted:nether_chalk"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000038"
+			rewards: [{
+				id: "39F066BDDD9AF6E8"
+				item: "kubejs:monster_coin"
+				type: "item"
+			}]
+			subtitle: "Performing Rites"
+			tasks: [{
+				id: "2000000000000040"
+				item: {
+					Count: 1
+					id: "enchanted:nether_chalk"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bInfernal Chalk (Circle Magic)&r"
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1000000000000036"]
+			description: ["Otherwhere chalk is a rich purple chalk, typically used for rites involving teleportation/transposition, relocation or the End."]
+			icon: {
+				Count: 1
+				id: "enchanted:otherwhere_chalk"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000039"
+			rewards: [{
+				id: "1D3CD8303614AA71"
+				item: "kubejs:iron_coin"
+				type: "item"
+			}]
+			subtitle: "Performing Rites"
+			tasks: [{
+				id: "2000000000000041"
+				item: {
+					Count: 1
+					id: "enchanted:otherwhere_chalk"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bOtherwhere Chalk (Circle Magic)&r"
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1000000000000037"]
+			description: [
+				"Gather power to imbue an attuned stone with magical energy. This stone can be used for various purposes such as substituting an altar or creating magical objects."
+				""
+				"&bRite:&r Charging Stone"
+			]
+			icon: "enchanted:attuned_stone_charged"
+			id: "1000000000000040"
+			rewards: [
+				{
+					id: "25956EBF2984ED9E"
+					item: "kubejs:iron_coin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1DC51C527E442944"
+					table_id: 8818957978202857136L
+					type: "random"
+				}
+			]
+			subtitle: "Charging Rites"
+			tasks: [{
+				id: "2000000000000042"
+				item: "enchanted:attuned_stone_charged"
+				type: "item"
+			}]
+			title: "&bAttuned Stone Charging&r"
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1000000000000040"]
+			description: [
+				"Imbue a standard broom with the power of flight, allowing the witch or warlock to ride it."
+				""
+				"Default controls are WASD, Space/LControl and C/V."
+				""
+				"&bRite:&r Infusion Broom"
+			]
+			icon: "enchanted:enchanted_broomstick"
+			id: "1000000000000041"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "220A91420C728469"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Infusion Rites"
+			tasks: [{
+				id: "2000000000000043"
+				item: "enchanted:enchanted_broomstick"
+				type: "item"
+			}]
+			title: "&bBroom Infusion&r"
+			x: 5.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["1000000000000040"]
+			description: [
+				"&bWaystone:&r"
+				"Perform this rite to bind the location of the circle used to a waystone, to be used in other location based rites."
+				""
+				"&bWaystone Duplication:&r"
+				"Transfer the bound location of a waystone to another waystone, to create two identical waystones."
+				""
+				"&bBlooded Waystone:&r"
+				"This rite binds a waystone to the location of a player, which will move as the player moves."
+			]
+			icon: "enchanted:bound_waystone"
+			id: "1000000000000042"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3A5011B6AA6AEE86"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Binding Rites"
+			tasks: [{
+				id: "2000000000000044"
+				item: "enchanted:bound_waystone"
+				type: "item"
+			}]
+			title: "&bWaystone Binding&r"
+			x: 3.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["1000000000000040"]
+			description: [
+				"This rite of binding is used to bind chalk circles of the correct configuration to a Circle Talisman. These circles can be placed in another location using the talisman, and the bound circle is released into the world."
+				""
+				"&bRite:&r Bind Talisman / Bind Talisman Charged"
+			]
+			icon: "enchanted:circle_talisman"
+			id: "1000000000000043"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "54EE4D9A97D84DB5"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Binding Rites"
+			tasks: [{
+				id: "2000000000000045"
+				item: "enchanted:circle_talisman"
+				type: "item"
+			}]
+			title: "&bTalisman Binding&r"
+			x: 4.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["1000000000000037"]
+			description: [
+				"Use this rite to bind a familiar to yourself, which can give bonuses to witches. The Familiars chapter in The Art of Witchcraft discusses familiars in more detail."
+				""
+				"&bRite:&r Bind Familiar"
+			]
+			icon: {
+				Count: 1
+				id: "enchanted:arthana"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000044"
+			rewards: [{
+				id: "1578BAE9395BDDED"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "Binding Rites"
+			tasks: [{
+				id: "2000000000000046"
+				title: "Bind Familiar"
+				type: "checkmark"
+			}]
+			title: "&bFamiliar Binding&r"
+			x: 7.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1000000000000039"]
+			description: [
+				"Teleport the caster to the location contained within a bound or blooded waystone."
+				""
+				"Known to leave some parts behind on rare occasions if cast poorly."
+				""
+				"&bRite:&r Transpose Caster Waystone / Transpose Caster Blooded"
+			]
+			icon: "minecraft:ender_pearl"
+			id: "1000000000000045"
+			rewards: [{
+				id: "348E7E4A365FECA8"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "Translocation Rites"
+			tasks: [{
+				id: "2000000000000047"
+				title: "Transpose Player"
+				type: "checkmark"
+			}]
+			title: "&bTranspose Player&r"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1000000000000039"]
+			description: [
+				"Transpose all useful iron from underneath the circle to the surface, leaving behind the stone."
+				""
+				"&bRite:&r Transpose Iron"
+			]
+			icon: "minecraft:raw_iron"
+			id: "1000000000000046"
+			rewards: [{
+				id: "5A39634334BDE5EE"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "Translocation Rites"
+			tasks: [{
+				id: "2000000000000048"
+				title: "Transpose Iron"
+				type: "checkmark"
+			}]
+			title: "&bTranspose Iron&r"
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1000000000000039"]
+			description: [
+				"Summon the taglocked being, causing them to teleport to the casting circle. Large chance for failure on Witch Hunters."
+				""
+				"Unloaded or despawned entities cannot be summoned."
+				""
+				"&bRite:&r Summon Entity"
+			]
+			icon: "minecraft:ender_eye"
+			id: "1000000000000047"
+			rewards: [{
+				id: "47F09B627D5056CF"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "Translocation Rites"
+			tasks: [{
+				id: "2000000000000049"
+				title: "Summon Entity"
+				type: "checkmark"
+			}]
+			title: "&bSummon Entity&r"
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1000000000000044"]
+			description: [
+				"Summon the familiar bound to the caster of the rite, causing them to teleport to the casting circle. This rite is capable of summoning dismissed or deceased familiars."
+				""
+				"&bRite:&r Summon Familiar"
+			]
+			icon: {
+				Count: 1
+				id: "enchanted:arthana"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000048"
+			rewards: [{
+				id: "6CE965FD36C04358"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "Translocation Rites"
+			tasks: [{
+				id: "2000000000000050"
+				title: "Summon Familiar"
+				type: "checkmark"
+			}]
+			title: "&bSummon Familiar&r"
+			x: 7.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1000000000000037"]
+			description: [
+				"Prevent monsters from entering the circle."
+				""
+				"While effective, this barrier is certainly not impenetrable. High speeds can cause a monster to rebound inside the circle."
+				""
+				"Requires an additional 3 power per tick"
+				""
+				"&bRite:&r Sanctity"
+			]
+			icon: "minecraft:feather"
+			id: "1000000000000049"
+			rewards: [{
+				id: "4425C1CEBBC4B8F9"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "Creature Rites"
+			tasks: [{
+				id: "2000000000000051"
+				title: "Sanctity"
+				type: "checkmark"
+			}]
+			title: "&bSanctity&r"
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1000000000000037"]
+			description: [
+				"Prevent monsters from leaving the circle."
+				""
+				"While effective, this barrier is certainly not impenetrable. High speeds or teleportation can cause a monster to escape."
+				""
+				"Requires an additional 3 power per tick"
+				""
+				"&bRite:&r Imprisonment"
+			]
+			icon: "minecraft:iron_bars"
+			id: "1000000000000050"
+			rewards: [{
+				id: "56D78535BDA027AD"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "Creature Rites"
+			tasks: [{
+				id: "2000000000000052"
+				title: "Imprisonment"
+				type: "checkmark"
+			}]
+			title: "&bImprisonment&r"
+			x: 4.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["1000000000000037"]
+			description: [
+				"&bProtection:&r"
+				"Summon an impenetrable dome which can only be passed through by sneaking players. A bound or blooded waystone may be used to target a different position. Requires an additional 4 power per tick."
+				""
+				"&bProtection (Large):&r"
+				"Summon an impenetrable dome which can only be passed through by sneaking players. A bound or blooded waystone may be used to target a different position. Requires an additional 6 power per tick."
+				""
+				"&bProtection (Temporary):&r"
+				"Summon an impenetrable dome which cannot be passed through by anything for 60 seconds. A bound or blooded waystone may be used to target a different position."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:shield"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000051"
+			rewards: [{
+				id: "07AF5B895E6337AF"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "Creature Rites"
+			tasks: [{
+				id: "2000000000000053"
+				title: "Protection"
+				type: "checkmark"
+			}]
+			title: "&bProtection&r"
+			x: 2.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1000000000000037"]
+			description: [
+				"Cause plants within a large range to grow, heal sick animals and cure zombie villagers."
+				""
+				"&bRite:&r Fertility / Fertility Charged"
+			]
+			icon: "minecraft:emerald"
+			id: "1000000000000052"
+			rewards: [{
+				id: "441C62B25CFDF99D"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "World Rites"
+			tasks: [{
+				id: "2000000000000054"
+				title: "Fertility"
+				type: "checkmark"
+			}]
+			title: "&bFertility&r"
+			x: 6.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1000000000000037"]
+			description: [
+				"Create a forest of trees around the circle using whatever sapling was dropped inside the circle during casting."
+				""
+				"&bRite:&r Forest"
+			]
+			icon: "minecraft:oak_sapling"
+			id: "1000000000000053"
+			rewards: [{
+				id: "75E804B373461ECD"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "World Rites"
+			tasks: [{
+				id: "2000000000000055"
+				title: "Forest"
+				type: "checkmark"
+			}]
+			title: "&bForest&r"
+			x: 5.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1000000000000038"]
+			description: [
+				"Rapidly cook all raw foods within the circle"
+				""
+				"As the heat is so intense, there is a chance that some of the food may burn."
+				""
+				"&bRite:&r Broiling"
+			]
+			icon: "minecraft:beef"
+			id: "1000000000000054"
+			rewards: [{
+				id: "05D840BBB58A94F2"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "World Rites"
+			tasks: [{
+				id: "2000000000000056"
+				title: "Broiling"
+				type: "checkmark"
+			}]
+			title: "&bBroiling&r"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1000000000000037"]
+			description: [
+				"Call a focused lightning storm around the circle."
+				""
+				"Adding a bound or blooded waystone allows the caster to direct the lightning to that location."
+				""
+				"&bRite:&r Sky Wrath / Sky Wrath Charged"
+			]
+			icon: "minecraft:lightning_rod"
+			id: "1000000000000055"
+			rewards: [{
+				id: "263961F209726755"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "World Rites"
+			tasks: [{
+				id: "2000000000000057"
+				title: "Sky's Wrath"
+				type: "checkmark"
+			}]
+			title: "&bSky's Wrath&r"
+			x: 3.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["1000000000000037"]
+			description: [
+				"Cover the sky with darkness and blot out the sun."
+				""
+				"(Sets the time to midnight)"
+				""
+				"&bRite:&r Total Eclipse / Total Eclipse Charged"
+			]
+			icon: "minecraft:clock"
+			id: "1000000000000056"
+			rewards: [{
+				id: "1F1BB41B5DD1A2A6"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "World Rites"
+			tasks: [{
+				id: "2000000000000058"
+				title: "Total Eclipse"
+				type: "checkmark"
+			}]
+			title: "&bTotal Eclipse&r"
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1000000000000036"]
+			description: [
+				"&bCasting Curses:&r"
+				"Curses at their core are the same as any other circle magic, however the level of the curse is increased by the skill of the caster. Witches and warlocks with a cat familiar or those who perform the rite with a coven will be more skilled at cursing others."
+				""
+				"&bRemoving Curses:&r"
+				"The only known ways to lift a curse from an afflicted person are to perform the appropriate rite of curse removal or through divine intervention by the Goddess via a statue."
+				""
+				"&bMitigating Curses:&r"
+				"The clothing worn by witch hunters is known to mitigate most of the effects caused by curses, and voodoo protection poppets are also thought to have some effect at blocking low level curses."
+			]
+			icon: "minecraft:wither_rose"
+			id: "1000000000000057"
+			rewards: [{
+				id: "1C619B1C865B1050"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "Curses"
+			tasks: [{
+				id: "2000000000000059"
+				title: "Casting Curses"
+				type: "checkmark"
+			}]
+			title: "&bCasting Curses&r"
+			x: 9.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1000000000000057"]
+			description: [
+				"Curse the afflicated to become prone to occasionally gaining an unfortunate effect such as weakness or mining fatigue."
+				""
+				"&bRite:&r Curse Misfortune"
+			]
+			icon: "minecraft:ender_eye"
+			id: "1000000000000058"
+			rewards: [{
+				id: "4AC3D04EB014B54F"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "Curses"
+			tasks: [{
+				id: "2000000000000060"
+				title: "Curse of Misfortune"
+				type: "checkmark"
+			}]
+			title: "&bCurse of Misfortune&r"
+			x: 9.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1000000000000057"]
+			description: [
+				"Curse the afflicated to periodically overheat and catch fire while in hot biomes."
+				""
+				"&bRite:&r Curse Overheating"
+			]
+			icon: "minecraft:blaze_powder"
+			id: "1000000000000059"
+			rewards: [{
+				id: "004D229D105BD2EC"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "Curses"
+			tasks: [{
+				id: "2000000000000061"
+				title: "Curse of Overheating"
+				type: "checkmark"
+			}]
+			title: "&bCurse of Overheating&r"
+			x: 9.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["1000000000000057"]
+			description: [
+				"Curse the afflicated to become heavier in both water and air."
+				""
+				"Perform during a storm."
+				""
+				"&bRite:&r Curse Sinking"
+			]
+			icon: "minecraft:water_bucket"
+			id: "1000000000000060"
+			rewards: [{
+				id: "03E31B4597DFB4EA"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "Curses"
+			tasks: [{
+				id: "2000000000000062"
+				title: "Curse of Sinking"
+				type: "checkmark"
+			}]
+			title: "&bCurse of Sinking&r"
+			x: 9.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1000000000000057"]
+			description: [
+				"Cause plants within a large area to die, grass and dirt to decay, make animals sick and turn villagers into zombies."
+				""
+				"&bRite:&r Blight"
+			]
+			icon: "minecraft:spider_eye"
+			id: "1000000000000061"
+			rewards: [{
+				id: "09AF456631D49745"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "Curses"
+			tasks: [{
+				id: "2000000000000063"
+				title: "Curse of Blight"
+				type: "checkmark"
+			}]
+			title: "&bCurse of Blight&r"
+			x: 9.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["1000000000000058"]
+			description: [
+				"Cleanse the targeted being of misfortune."
+				""
+				"If the caster is not skilled enough to break the curse there is a chance it may make things worse."
+				""
+				"&bRite:&r Remove Misfortune"
+			]
+			icon: "minecraft:ender_eye"
+			id: "1000000000000062"
+			rewards: [{
+				id: "2D77785CC6708983"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "Curses"
+			tasks: [{
+				id: "2000000000000064"
+				title: "Cleanse Misfortune"
+				type: "checkmark"
+			}]
+			title: "&bCleanse Misfortune&r"
+			x: 11.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1000000000000059"]
+			description: [
+				"Cleanse the targeted being of overheating."
+				""
+				"If the caster is not skilled enough to break the curse there is a chance it may make things worse."
+				""
+				"&bRite:&r Remove Overheating"
+			]
+			icon: "minecraft:blaze_powder"
+			id: "1000000000000063"
+			rewards: [{
+				id: "749C5943810263D9"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "Curses"
+			tasks: [{
+				id: "2000000000000065"
+				title: "Cleanse Overheating"
+				type: "checkmark"
+			}]
+			title: "&bCleanse Overheating&r"
+			x: 11.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["1000000000000060"]
+			description: [
+				"Cleanse the targeted being of sinking."
+				""
+				"If the caster is not skilled enough to break the curse there is a chance it may make things worse."
+				""
+				"&bRite:&r Remove Sinking"
+			]
+			icon: "minecraft:water_bucket"
+			id: "1000000000000064"
+			rewards: [{
+				id: "358CBCE11818AD81"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "Curses"
+			tasks: [{
+				id: "2000000000000066"
+				title: "Cleanse Sinking"
+				type: "checkmark"
+			}]
+			title: "&bCleanse Sinking&r"
+			x: 11.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["52C200F60062E3C2"]
+			description: [
+				"The spinning wheel is a device used to weave materials together, for example in a poppet."
+				""
+				"Place the required items into the spinning wheel and provide sufficient power from an altar to weave items together."
+			]
+			icon: "enchanted:spinning_wheel"
+			id: "1000000000000065"
+			rewards: [
+				{
+					id: "2F9DA6911E8EAA7A"
+					item: "kubejs:copper_coin"
+					type: "item"
+				}
+				{
+					id: "74F08031ED1DF000"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.2d
+			subtitle: "Creating Poppets"
+			tasks: [{
+				id: "2000000000000067"
+				item: "enchanted:spinning_wheel"
+				type: "item"
+			}]
+			title: "&bSpinning Wheel&r"
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1000000000000065"]
+			description: [
+				"A poppet is a doll made to represent another person. This doll can then be woven together with magickal items to gain an effect, before being bound to a player by using the poppet while a taglock kit is in the off-hand."
+				""
+				"&bBasic poppets have a 30% chance to fail.&r"
+			]
+			icon: "enchanted:poppet"
+			id: "1000000000000066"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2AD64F0EDD1188F5"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Creating Poppets"
+			tasks: [{
+				id: "2000000000000068"
+				item: "enchanted:poppet"
+				type: "item"
+			}]
+			title: "&bPoppets&r"
+			x: -5.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1000000000000065"]
+			description: ["The poppet shelf allows a witch to use poppets without being forced to hold them in their own inventory. This works across dimensions and can be extremely powerful."]
+			icon: "enchanted:poppet_shelf"
+			id: "1000000000000067"
+			rewards: [
+				{
+					id: "7FE833EAE410483C"
+					item: "kubejs:copper_coin"
+					type: "item"
+				}
+				{
+					id: "163444581B362F28"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Creating Poppets"
+			tasks: [{
+				id: "2000000000000069"
+				item: "enchanted:poppet_shelf"
+				type: "item"
+			}]
+			title: "&bPoppet Shelf&r"
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1000000000000066"]
+			description: [
+				"The sturdy poppet is an upgraded version of a poppet which will allow the doll to be used twice. They can be used in place of a normal poppet in a spinning wheel."
+				""
+				"Sturdy poppets have no failure chance."
+			]
+			icon: "enchanted:sturdy_poppet"
+			id: "1000000000000068"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0AFC9BF5DD6FA274"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Creating Poppets"
+			tasks: [{
+				id: "2000000000000070"
+				item: "enchanted:sturdy_poppet"
+				type: "item"
+			}]
+			title: "&bSturdy Poppets&r"
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1000000000000066"]
+			description: [
+				"The infused poppet is an upgraded version of a poppet which will strengthen the effects of the doll. They can be used in place of a normal poppet in a spinning wheel."
+				""
+				"Infused poppets have no failure chance."
+			]
+			icon: "enchanted:infused_poppet"
+			id: "1000000000000069"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0A16A471E1C32C47"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Creating Poppets"
+			tasks: [{
+				id: "2000000000000071"
+				item: "enchanted:infused_poppet"
+				type: "item"
+			}]
+			title: "&bInfused Poppets&r"
+			x: -7.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1000000000000066"]
+			description: [
+				"Earth poppets protect the beneficiary from death by falling."
+				""
+				"&bSturdy:&r One extra use."
+				"&bInfused:&r Grants 10 seconds of fall resistance."
+			]
+			icon: {
+				Count: 1
+				id: "enchanted:earth_poppet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000070"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2B317BA7CBACC0D0"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Infusing Poppets"
+			tasks: [{
+				id: "2000000000000072"
+				item: {
+					Count: 1
+					id: "enchanted:earth_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bEarth Poppet&r"
+			x: -7.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1000000000000066"]
+			description: [
+				"Fire poppets protect the beneficiary from death by fire."
+				""
+				"&bSturdy:&r One extra use."
+				"&bInfused:&r Grants 10 seconds of fire resistance."
+			]
+			icon: {
+				Count: 1
+				id: "enchanted:fire_poppet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000071"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "32E12D6A9F1DF047"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Infusing Poppets"
+			tasks: [{
+				id: "2000000000000073"
+				item: {
+					Count: 1
+					id: "enchanted:fire_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bFire Poppet&r"
+			x: -3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1000000000000066"]
+			description: [
+				"Water poppets protect the beneficiary from death by drowning, they will also prevent death by drowning for 5 seconds."
+				""
+				"&bSturdy:&r One extra use."
+				"&bInfused:&r 10 seconds of water breathing."
+			]
+			icon: {
+				Count: 1
+				id: "enchanted:water_poppet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000072"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "115BE15C088874D7"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Infusing Poppets"
+			tasks: [{
+				id: "2000000000000074"
+				item: {
+					Count: 1
+					id: "enchanted:water_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bWater Poppet&r"
+			x: -3.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["1000000000000066"]
+			description: [
+				"Hunger poppets protect the beneficiary from death by starvation."
+				""
+				"&bSturdy:&r One extra use."
+				"&bInfused:&r Grants 5 seconds of saturation."
+			]
+			icon: {
+				Count: 1
+				id: "enchanted:hunger_poppet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000073"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1774EB90B41F418A"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Infusing Poppets"
+			tasks: [{
+				id: "2000000000000075"
+				item: {
+					Count: 1
+					id: "enchanted:hunger_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bHunger Poppet&r"
+			x: -6.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["1000000000000066"]
+			description: [
+				"Void poppets protect the beneficiary from death by void (out of world) damage and teleports them far into the sky."
+				""
+				"&bSturdy:&r One extra use."
+				"&bInfused:&r Grants 7.5 seconds of fall resistance."
+			]
+			icon: {
+				Count: 1
+				id: "enchanted:void_poppet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000074"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "08CAECE65DB2CC5F"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Infusing Poppets"
+			tasks: [{
+				id: "2000000000000076"
+				item: {
+					Count: 1
+					id: "enchanted:void_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bVoid Poppet&r"
+			x: -7.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["1000000000000066"]
+			description: [
+				"Tool poppets protect a tool in the beneficiary's hand when it breaks."
+				""
+				"&bSturdy:&r One extra use."
+				"&bInfused:&r Returns the tool to full durability"
+			]
+			icon: {
+				Count: 1
+				id: "enchanted:tool_poppet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000075"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "37FF63AF51BC0E69"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Infusing Poppets"
+			tasks: [{
+				id: "2000000000000077"
+				item: {
+					Count: 1
+					id: "enchanted:tool_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bTool Poppet&r"
+			x: -7.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["1000000000000066"]
+			description: [
+				"Armour poppets protect a piece of armour equipped by beneficiary when it breaks."
+				""
+				"&bSturdy:&r One extra use."
+				"&bInfused:&r Returns the armour to full durability"
+			]
+			icon: {
+				Count: 1
+				id: "enchanted:armour_poppet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000076"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "45B0A31ACDD8DEF0"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Infusing Poppets"
+			tasks: [{
+				id: "2000000000000078"
+				item: {
+					Count: 1
+					id: "enchanted:armour_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bArmour Poppet&r"
+			x: -4.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["1000000000000066"]
+			description: [
+				"Magic poppets protect the beneficiary from death by magic."
+				""
+				"&bSturdy:&r One extra use."
+				"&bInfused:&r Grants 10 seconds of magic resistance."
+			]
+			icon: {
+				Count: 1
+				id: "enchanted:magic_poppet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000077"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3FC16B8820F328BC"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Infusing Poppets"
+			tasks: [{
+				id: "2000000000000079"
+				item: {
+					Count: 1
+					id: "enchanted:magic_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bMagic Poppet&r"
+			x: -3.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["1000000000000066"]
+			description: ["Voodoo poppets, unlike most other forms of poppets, is an effigy used to transfer damage from the poppet to a target."]
+			icon: {
+				Count: 1
+				id: "enchanted:voodoo_poppet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000078"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2F520EED9C375F69"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Infusing Poppets"
+			tasks: [{
+				id: "2000000000000080"
+				item: {
+					Count: 1
+					id: "enchanted:voodoo_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bVoodoo Poppet&r"
+			x: -5.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["1000000000000078"]
+			description: [
+				"A voodoo protection poppet, as the name suggests, protects the beneficiary from voodoo poppets."
+				""
+				"&bSturdy:&r One extra use."
+				"&bInfused:&r Punishes your attacker."
+			]
+			icon: {
+				Count: 1
+				id: "enchanted:voodoo_protection_poppet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000079"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4E4DF0DBBC328E4C"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Infusing Poppets"
+			tasks: [{
+				id: "2000000000000081"
+				item: {
+					Count: 1
+					id: "enchanted:voodoo_protection_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bVoodoo Protection Poppet&r"
+			x: -5.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["6D4EE91067CEDA8C"]
+			description: [
+				"The witch's oven is a modified furnace used to collect byproducts in a clay jar. Unlike a furnace, this oven cannot process ores."
+				""
+				"Fume funnels and filtered fume funnels may be placed on each side to increase byproduct yield."
+			]
+			icon: "enchanted:witch_oven"
+			id: "1000000000000080"
+			rewards: [
+				{
+					id: "297F8F00B1C11F1B"
+					item: "kubejs:copper_coin"
+					type: "item"
+				}
+				{
+					id: "27E9C71C69A90665"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.2d
+			subtitle: "Collecting Fumes"
+			tasks: [
+				{
+					id: "2000000000000082"
+					item: "enchanted:witch_oven"
+					type: "item"
+				}
+				{
+					id: "2000000000000083"
+					item: "enchanted:clay_jar"
+					type: "item"
+				}
+			]
+			title: "&bWitch's Oven&r"
+			x: -7.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1000000000000080"]
+			description: [
+				"Sulfur dioxide, referred to as Foul Fumes, is a colourless gas with a very pungent odour."
+				""
+				"Can be toxic at high concentrations, witches should avoid opening the jar."
+				""
+				"&bOven Byproduct:&r Smelt Jungle Sapling, Any Log, or Any Food with a Clay Jar."
+				"&bDistillation:&r Breath of the Goddess + Lapis Lazuli, or Diamond Vapour + Ghast Tear."
+			]
+			icon: "enchanted:foul_fume"
+			id: "1000000000000081"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0BB8E784CFF2C006"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Collecting Fumes"
+			tasks: [{
+				id: "2000000000000084"
+				item: "enchanted:foul_fume"
+				type: "item"
+			}]
+			title: "&bFoul Fume&r"
+			x: -9.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1000000000000080"]
+			description: [
+				"Birch is a tree of healing and protection. Due to it's silvery appearance, this tree is sometimes called \"The White Lady Of The Woods\" and is associated with the goddess Brigid."
+				""
+				"&bOven Byproduct:&r Smelt Birch Sapling (-> Wood Ash) with a Clay Jar."
+			]
+			icon: "enchanted:breath_of_the_goddess"
+			id: "1000000000000082"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4DF306719C44AFD9"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Collecting Fumes"
+			tasks: [{
+				id: "2000000000000085"
+				item: "enchanted:breath_of_the_goddess"
+				type: "item"
+			}]
+			title: "&bBreath of the Goddess&r"
+			x: -8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1000000000000080"]
+			description: [
+				"The Horned God, sometimes called The Oak King, is a Wiccan deity based on Cernunnos, symbolising wisdom, youth and strength."
+				""
+				"The fumes produced by oaks are said to be The Horned God's exhale, carrying some of the properties associated with him."
+				""
+				"&bOven Byproduct:&r Smelt Oak Sapling (-> Wood Ash) with a Clay Jar."
+			]
+			icon: "enchanted:exhale_of_the_horned_one"
+			id: "1000000000000083"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "30F144ED67AA70F8"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Collecting Fumes"
+			tasks: [{
+				id: "2000000000000086"
+				item: "enchanted:exhale_of_the_horned_one"
+				type: "item"
+			}]
+			title: "&bExhale of the Horned One&r"
+			x: -7.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1000000000000080"]
+			description: [
+				"In celtic lore, spruce trees are associated with the birth of the divine child and are as such a symbol of rebirth, a common theme within tree mythology."
+				""
+				"Regardless, they make good firewood."
+				""
+				"&bOven Byproduct:&r Smelt Spruce Sapling (-> Wood Ash) with a Clay Jar."
+			]
+			icon: "enchanted:hint_of_rebirth"
+			id: "1000000000000084"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "58AC6CBCAA19EBA4"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Collecting Fumes"
+			tasks: [{
+				id: "2000000000000087"
+				item: "enchanted:hint_of_rebirth"
+				type: "item"
+			}]
+			title: "&bHint of Rebirth&r"
+			x: -9.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1000000000000080"]
+			description: [
+				"The magickal capacity of a Rowan tree is seldom matched, and as such it can be a potent source of energy."
+				""
+				"Whiff of magic is a condensed magickal energy thought to provide some protection against malevolent beings."
+				""
+				"&bOven Byproduct:&r Smelt Rowan Sapling (-> Wood Ash) with a Clay Jar."
+				"&bDistillation:&r Breath of the Goddess + Lapis Lazuli, or Ender Pearl."
+			]
+			icon: "enchanted:whiff_of_magic"
+			id: "1000000000000085"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "51E0D9EA360BFAFD"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Collecting Fumes"
+			tasks: [{
+				id: "2000000000000088"
+				item: "enchanted:whiff_of_magic"
+				type: "item"
+			}]
+			title: "&bWhiff of Magic&r"
+			x: -9.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1000000000000080"]
+			description: [
+				"Hawthorn can be used to collect a powerful purifying agent called Odour of Purity, which is used in the creation of any pure substances."
+				""
+				"This tree is sacred to the Goddesses Aine and Brigid."
+				""
+				"&bOven Byproduct:&r Smelt Hawthorn Sapling (-> Wood Ash) with a Clay Jar."
+				"&bDistillation:&r Diamond + Oil of Vitriol, or Diamond Vapour + Ghast Tear."
+			]
+			icon: "enchanted:odour_of_purity"
+			id: "1000000000000086"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3854E64E0EDD4601"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Collecting Fumes"
+			tasks: [{
+				id: "2000000000000089"
+				item: "enchanted:odour_of_purity"
+				type: "item"
+			}]
+			title: "&bOdour of Purity&r"
+			x: -8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1000000000000080"]
+			description: [
+				"The highly sacred alder tree symbolising nature itself appears to bleed when cut, brings misfortune to all. It is thought that the tree contains the souls of our ancestors."
+				""
+				"The fumes produced from burning it can be collected, keeping this effect."
+				""
+				"&bOven Byproduct:&r Smelt Alder Sapling (-> Wood Ash) with a Clay Jar."
+				"&bDistillation:&r Blaze Powder + Gunpowder, or Diamond Vapour + Ghast Tear."
+			]
+			icon: "enchanted:reek_of_misfortune"
+			id: "1000000000000087"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "32E1E22C06125779"
+				table_id: 8818957978202857136L
+				type: "random"
+			}]
+			subtitle: "Collecting Fumes"
+			tasks: [{
+				id: "2000000000000090"
+				item: "enchanted:reek_of_misfortune"
+				type: "item"
+			}]
+			title: "&bReek of Misfortune&r"
+			x: -7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1000000000000107"]
+			description: [
+				"The distillery allows witches to separate a material into it's components by utilising differences in boiling and condensing points."
+				""
+				"Place near an Altar with sufficient power."
+			]
+			icon: "enchanted:distillery"
+			id: "1000000000000088"
+			rewards: [{
+				id: "6CD95A2E2C207367"
+				item: "kubejs:monster_coin"
+				type: "item"
+			}]
+			size: 1.2d
+			subtitle: "Distillation"
+			tasks: [{
+				id: "2000000000000091"
+				item: "enchanted:distillery"
+				type: "item"
+			}]
+			title: "&bDistillery&r"
+			x: -12.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1000000000000088"]
+			description: ["&bDistillation Recipe:&r Foul Fume + Quicklime"]
+			icon: "enchanted:oil_of_vitriol"
+			id: "1000000000000089"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2CED1D00E05B574A"
+					table_id: 8818957978202857136L
+					type: "random"
+				}
+				{
+					id: "23BDB609F8560F75"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Distillation"
+			tasks: [{
+				id: "2000000000000092"
+				item: "enchanted:oil_of_vitriol"
+				type: "item"
+			}]
+			title: "&bOil of Vitriol&r"
+			x: -12.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1000000000000088"]
+			description: ["&bDistillation Recipe:&r Foul Fume + Quicklime"]
+			icon: "enchanted:gypsum"
+			id: "1000000000000090"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1EA88C191F48DF13"
+					table_id: 8818957978202857136L
+					type: "random"
+				}
+				{
+					id: "07B35F6FCFB17648"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Distillation"
+			tasks: [{
+				id: "2000000000000093"
+				item: "enchanted:gypsum"
+				type: "item"
+			}]
+			title: "&bGypsum&r"
+			x: -15.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1000000000000088"]
+			description: [
+				"&bDistillation Recipe:&r Foul Fume + Quicklime"
+				"&bDistillation Recipe:&r Breath of the Goddess + Lapis Lazuli"
+			]
+			icon: "minecraft:slime_ball"
+			id: "1000000000000091"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2E597C300E22B7A5"
+					table_id: 8818957978202857136L
+					type: "random"
+				}
+				{
+					id: "36D86B1E13C82536"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Distillation"
+			tasks: [{
+				id: "2000000000000094"
+				item: "minecraft:slime_ball"
+				type: "item"
+			}]
+			title: "&bSlimeball&r"
+			x: -15.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1000000000000088"]
+			description: ["&bDistillation Recipe:&r Breath of the Goddess + Lapis Lazuli"]
+			icon: "enchanted:tear_of_the_goddess"
+			id: "1000000000000092"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1921D21DE4483B26"
+					table_id: 8818957978202857136L
+					type: "random"
+				}
+				{
+					id: "63E63AFF915AB813"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Distillation"
+			tasks: [{
+				id: "2000000000000095"
+				item: "enchanted:tear_of_the_goddess"
+				type: "item"
+			}]
+			title: "&bTear of the Goddess&r"
+			x: -15.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1000000000000088"]
+			description: ["&bDistillation Recipe:&r Ender Pearl"]
+			icon: "enchanted:ender_dew"
+			id: "1000000000000093"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7C0D3E8ACB96669F"
+					table_id: 8818957978202857136L
+					type: "random"
+				}
+				{
+					id: "07090CED924C2C7C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Distillation"
+			tasks: [{
+				id: "2000000000000096"
+				item: "enchanted:ender_dew"
+				type: "item"
+			}]
+			title: "&bEnder Dew&r"
+			x: -14.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1000000000000088"]
+			description: ["&bDistillation Recipe:&r Blaze Powder + Gunpowder"]
+			icon: "minecraft:glowstone_dust"
+			id: "1000000000000094"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "53D21BF19C36EE71"
+					table_id: 8818957978202857136L
+					type: "random"
+				}
+				{
+					id: "68931CCE0D085D47"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Distillation"
+			tasks: [{
+				id: "2000000000000097"
+				item: "minecraft:glowstone_dust"
+				type: "item"
+			}]
+			title: "&bGlowstone Dust&r"
+			x: -12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1000000000000089"]
+			description: ["&bDistillation Recipe:&r Diamond + Oil of Vitriol"]
+			icon: "enchanted:diamond_vapour"
+			id: "1000000000000095"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5AB65BB1E0761FBA"
+					table_id: 8818957978202857136L
+					type: "random"
+				}
+				{
+					id: "344A036E8F6E75C0"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Distillation"
+			tasks: [{
+				id: "2000000000000098"
+				item: "enchanted:diamond_vapour"
+				type: "item"
+			}]
+			title: "&bDiamond Vapour&r"
+			x: -13.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1000000000000095"]
+			description: [
+				"&bDistillation Recipe:&r Demon Heart + Diamond Vapour"
+				"&bDistillation Recipe:&r Diamond Vapour + Blaze Rod"
+			]
+			icon: "enchanted:demonic_blood"
+			id: "1000000000000096"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1E3F5E22662ABE6F"
+					table_id: 8818957978202857136L
+					type: "random"
+				}
+				{
+					id: "690CB56CBB5963F1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Distillation"
+			tasks: [{
+				id: "2000000000000099"
+				item: "enchanted:demonic_blood"
+				type: "item"
+			}]
+			title: "&bDemonic Blood&r"
+			x: -14.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1000000000000095"]
+			description: [
+				"&bDistillation Recipe:&r Diamond Vapour + Ghast Tear"
+				"&bDistillation Recipe:&r Demon Heart + Diamond Vapour"
+			]
+			icon: "enchanted:refined_evil"
+			id: "1000000000000097"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6FEF6211A5B148E9"
+					table_id: 8818957978202857136L
+					type: "random"
+				}
+				{
+					id: "6B2C71A051B84E08"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "Distillation"
+			tasks: [{
+				id: "2000000000000100"
+				item: "enchanted:refined_evil"
+				type: "item"
+			}]
+			title: "&bRefined Evil&r"
+			x: -15.0d
+			y: -3.0d
+		}
+	]
 	title: "Witchcraft"
 }

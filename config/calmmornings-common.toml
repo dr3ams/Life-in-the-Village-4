@@ -2,7 +2,7 @@
 #General Settings
 [general]
 	#Use list instead of built-in rules for despawning?
-	enableList = false
+	enableList = true
 	#List of mobs to despawn. [Requires enableList]
 	#Formatting: ["minecraft:zombie", "minecraft:*", "<modId>:<entityId>"]
 	mobs = ["minecraft:zombie", "minecraft:skeleton", "minecraft:spider", "minecraft:creeper"]

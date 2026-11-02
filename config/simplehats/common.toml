@@ -1,7 +1,7 @@
 keepHatOnDeath = true
 seasonalBagChance = 20
-enableMobLoot = true
-enableChestLoot = true
+enableMobLoot = false
+enableChestLoot = false
 allowHatInHelmetSlot = false
 chestNoneWeight = 150
 chestCommonWeight = 20
