@@ -1,0 +1,15 @@
+{
+ "tool": "tconstruct:plate_chestplate",
+ "text": [
+  {
+   "text": "Le plastron en plaques est un plastron défensif, à forte protection, avec peu d'emplacements d'aptitude et beaucoup d'emplacements de défense."
+  }
+ ],
+ "properties": [
+  "Stats de défense complètes",
+  "50% d'attaque à mains nues",
+  "2 emplacements d'amélioration",
+  "3 emplacements de défense",
+  "2 traits de matériau"
+ ]
+}

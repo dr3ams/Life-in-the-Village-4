@@ -1,0 +1,16 @@
+{
+ "name": "Générateur de miel",
+ "icon": "productivebees:honey_generator",
+ "category": "productivebees:blocks",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "productivebees:honey_generator",
+   "text": "Brûle du miel pour produire de l'énergie. Le miel peut arriver par tuyau, ou on peut ajouter des fioles, des blocs et des seaux de miel dans l'interface."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Un générateur de miel accepte deux améliorations : une $(l:items/upgrades#productivity)amélioration de productivité$(/l) réduit la consommation de miel. Une $(l:items/upgrades#speed)amélioration de vitesse$(/l) augmente la... vitesse."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "modifier_id": "tconstruct:dragonborn",
+ "text": [
+  {
+   "text": "Donne +8% de résistance en l'air. Plafonné à 80% sur tout l'ensemble, soit 8 niveaux."
+  },
+  {
+   "text": "Augmente de 5% les dégâts d'attaque en l'air par niveau de la pièce de plus haut niveau.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Les niveaux peuvent être appliqués progressivement",
+  "Nécessite 1 emplacement de défense par niveau"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:brushing",
+ "text": [
+  {
+   "text": "Découvre une civilisation ancienne. Ou du moins un tas de poteries rigolotes."
+  }
+ ],
+ "effects": [
+  "Continue d'utiliser sur des blocs suspects pour trouver du butin",
+  "Un seul niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

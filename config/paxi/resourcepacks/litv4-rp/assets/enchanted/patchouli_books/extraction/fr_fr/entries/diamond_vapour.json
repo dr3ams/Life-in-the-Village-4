@@ -1,0 +1,12 @@
+{
+ "name": "Vapeur de diamant",
+ "icon": "enchanted:diamond_vapour",
+ "category": "enchanted:distillation",
+ "pages": [
+  {
+   "type": "enchanted:distillery_recipe",
+   "recipe": "enchanted:distilling/diamond_oil_of_vitriol"
+  }
+ ],
+ "read_by_default": true
+}

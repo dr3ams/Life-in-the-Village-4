@@ -1,0 +1,17 @@
+{
+ "modifier_id": "tconstruct:multishot",
+ "text": [
+  {
+   "text": "Permet de tirer 2 flèches supplémentaires par niveau. L'emplacement des flèches supplémentaires peut varier selon l'arc."
+  },
+  {
+   "text": "Il faut avoir des flèches supplémentaires dans l'inventaire pour les tirer ; s'il y en a trop peu, l'arc tire moins de flèches.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Pas de niveau max",
+  "Nécessite 1 emplacement d'aptitude par niveau"
+ ]
+}

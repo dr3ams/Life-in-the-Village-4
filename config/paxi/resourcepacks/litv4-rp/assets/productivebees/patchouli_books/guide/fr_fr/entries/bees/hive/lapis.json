@@ -1,0 +1,19 @@
+{
+ "name": "Abeille de lapis-lazuli",
+ "icon": "minecraft:lapis_lazuli",
+ "read_by_default": true,
+ "category": "productivebees:bees_hive",
+ "flag": "productivebees:lapis",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille de lapis-lazuli",
+   "text": "Obtenue en croisant une $(l:bees/hive/redstone)abeille de redstone$(/l) et une $(l:bees/solitary/blue_banded)abeille à bandes bleues$(/l).",
+   "anchor": "lapis"
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:configurable_bee{type:'productivebees:lapis'}"
+  }
+ ]
+}

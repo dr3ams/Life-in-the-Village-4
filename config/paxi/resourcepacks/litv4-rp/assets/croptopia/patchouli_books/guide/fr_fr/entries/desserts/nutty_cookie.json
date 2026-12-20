@@ -1,0 +1,12 @@
+{
+ "name": "Biscuits aux noix",
+ "icon": "croptopia:nutty_cookie",
+ "category": "croptopia:desserts",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:nutty_cookie",
+   "text": "Recette des biscuits aux noix."
+  }
+ ]
+}

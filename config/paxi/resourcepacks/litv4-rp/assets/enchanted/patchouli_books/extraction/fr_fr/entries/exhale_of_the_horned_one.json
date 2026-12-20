@@ -1,0 +1,18 @@
+{
+ "name": "Expiration du Cornu",
+ "icon": "enchanted:exhale_of_the_horned_one",
+ "category": "enchanted:collecting_fumes",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Le Dieu cornu, parfois appelé le Roi-Chêne, est une divinité wiccane inspirée de Cernunnos, symbole de sagesse, de jeunesse et de force. $(br2)Les fumées produites par les chênes seraient l'expiration du Dieu cornu et porteraient certaines des propriétés qui lui sont associées."
+  },
+  {
+   "type": "enchanted:witch_oven_recipe_single",
+   "recipe": "enchanted:byproduct/exhale_of_the_horned_one_oak_sapling",
+   "itemIn": "minecraft:oak_sapling",
+   "resultItem": "enchanted:wood_ash"
+  }
+ ],
+ "read_by_default": true
+}

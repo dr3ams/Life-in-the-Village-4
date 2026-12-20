@@ -1,0 +1,14 @@
+{
+ "tool": "tconstruct:earth_staff",
+ "text": [
+  {
+   "text": "Grâce au pouvoir du slime vert, tu peux fabriquer le plus défensif des bâtons magiques. Offre un plus grand potentiel de blocage et de précision, mais une moindre puissance de projectile."
+  }
+ ],
+ "properties": [
+  "Durabilité moyenne",
+  "2 emplacements d'amélioration",
+  "3 emplacements de défense",
+  "2 emplacements d'aptitude"
+ ]
+}

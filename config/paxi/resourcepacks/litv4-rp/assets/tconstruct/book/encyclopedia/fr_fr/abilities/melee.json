@@ -1,0 +1,16 @@
+{
+ "title": "Aptitudes de mêlée",
+ "text": [
+  {
+   "text": "Les aptitudes de mêlée sont plus efficaces sur les outils conçus pour le combat de mêlée, qu'il s'agisse d'une épée ou d'un outil de récolte détourné."
+  },
+  {
+   "text": "Les modificateurs de mêlée appliqués aux armes à distance n'affectent que l'usage de l'arc en mêlée, sauf indication contraire.",
+   "paragraph": true
+  },
+  {
+   "text": "Certaines aptitudes de mêlée fonctionnent aussi sur les plastrons. Elles n'affectent que les attaques faites à mains nues.",
+   "paragraph": true
+  }
+ ]
+}

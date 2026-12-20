@@ -1,0 +1,17 @@
+{
+ "modifier_id": "tconstruct:trick_quiver",
+ "text": [
+  {
+   "text": "Donne à l'arc 3 emplacements internes par niveau pour des flèches spéciales, chacun contenant 32 flèches."
+  },
+  {
+   "text": "Permet de changer la flèche sélectionnée en attaquant, entre les trois options ou en ignorant le carquois malin. Être accroupi et attaquer ouvre le carquois pour ajouter des flèches.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Pas de niveau max",
+  "Nécessite 1 emplacement d'aptitude par niveau"
+ ]
+}

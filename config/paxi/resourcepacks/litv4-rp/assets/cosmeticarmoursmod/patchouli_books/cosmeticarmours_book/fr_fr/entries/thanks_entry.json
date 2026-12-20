@@ -1,0 +1,61 @@
+{
+ "name": "Remerciements",
+ "icon": "cosmeticarmoursmod:heart_hairpin_helmet",
+ "category": "cosmeticarmoursmod:crown_category",
+ "sortnum": 10,
+ "read_by_default": "true",
+ "pages": [
+  {
+   "type": "patchouli:image",
+   "title": "- Remerciements -",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/jowonny.png"
+   ],
+   "border": "true",
+   "text": "     Merci d'utiliser$(br)       CosmeticArmours !"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "- Remerciements -",
+   "text": "- ☆ Lily of the Flame$(br)- ☆ River$(br)- ☆ SilverVixen$(br)- ☆ Trustee$(br)- ☆ Marcus Aquila$(br)- ☆ Hollow$(br)- ☆ LieOnLion$(br)- ☆ Mystical$(br)- ☆ Maple$(br)- ☆ fr0gg0$(br)- ☆ JennyHeals$(br)- ☆ singhofen$(br)- ☆ zohnson$(br)"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "- Remerciements -",
+   "text": "- ☆ Crimson Starfall$(br)- ☆ Kits$(br)- ☆ Spellingwonder$(br)- ☆ BeatleBoy_$(br2)$(br2)$(br2)$(br2)Et à tous ceux qui nous ont encouragés et soutenus sur notre $(l:https://discord.gg/DEhWrDCnTT)Discord$() !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "- Remerciements -",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/bisectad.png"
+   ],
+   "border": "true",
+   "text": " Clique $(l:https://www.bisecthosting.com/CosmeticArmours)ici$() pour louer un serveur$(br)     chez notre partenaire$(br)      - Bisect Hosting ! -"
+  },
+  {
+   "type": "patchouli:empty",
+   "draw_filler": "false"
+  },
+  {
+   "type": "patchouli:empty",
+   "draw_filler": "false"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/precursor1.png"
+   ],
+   "border": "false"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/precursor2.png"
+   ],
+   "border": "false"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "name": "Barge de Pêche",
+ "icon": "littlelogistics:fishing_barge",
+ "category": "littlelogistics:vessels",
+ "pages": [
+  {
+   "type": "patchouli:entity",
+   "entity": "littlelogistics:fishing_barge",
+   "scale": 0.6,
+   "offset": 0.5,
+   "text": "Pêche de façon passive, avec la table de butin de la canne à pêche vanilla."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:fishing_barge",
+   "text": "Doit être en eau libre pour déployer ses filets. À utiliser sur de longs trajets en pleine mer pour éviter les pénalités d'« eaux peu profondes » et de « surpêche ». Attache une barge de coffre derrière la barge de pêche, car celle-ci n'a pas d'inventaire propre."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "name": "Craie infernale",
+ "icon": "enchanted:nether_chalk",
+ "category": "enchanted:performing_rites",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La craie infernale est une craie rouge sombre qui semble brûler. $(br2)Elle sert à la plupart des rites touchant au Nether, aux démons ou au feu. Elle doit être préparée dans un chaudron."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/nether_chalk"
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,6 @@
+{
+ "name": "Abeilles sauvages",
+ "description": "Les abeilles sauvages, comme les abeilles solitaires, vivent dans des nids répartis dans le monde, mais contrairement à elles, elles emménagent volontiers dans une ruche. Elles vivent principalement dans le Nether et l'End.",
+ "icon": "minecraft:lily_of_the_valley",
+ "parent": "productivebees:bees"
+}

@@ -1,0 +1,18 @@
+{
+ "name": "Abeille teinturière",
+ "icon": "minecraft:red_dye",
+ "read_by_default": true,
+ "sortnum": 6,
+ "category": "productivebees:bees_worker",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille teinturière",
+   "text": "Produit de la teinture selon la fleur qu'elle a pollinisée."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:dye_bee"
+  }
+ ]
+}

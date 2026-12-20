@@ -1,0 +1,12 @@
+{
+ "name": "Détecteur de Bateau",
+ "icon": "littlelogistics:vessel_detector",
+ "category": "littlelogistics:blocks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:vessel_detector",
+   "text": "Émet un signal de redstone quand un bateau se trouve à moins de 3 blocs dans une direction donnée. Nécessite une ligne droite d'eau."
+  }
+ ]
+}

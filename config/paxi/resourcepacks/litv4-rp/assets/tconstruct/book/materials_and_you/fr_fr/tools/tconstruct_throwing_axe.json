@@ -1,0 +1,19 @@
+{
+ "tool": "tconstruct:throwing_axe",
+ "text": [
+  {
+   "text": "Les haches de lancer sont un projectile lançable plus puissant mais à plus courte portée."
+  },
+  {
+   "text": "\n"
+  },
+  {
+   "text": "Les haches de lancer ne peuvent pas non plus recevoir de modificateurs, mais qui en a besoin ?",
+   "paragraph": true
+  }
+ ],
+ "properties": [
+  "Option à distance rapide et jetable",
+  "Ne nécessite pas d'autre outil pour tirer"
+ ]
+}

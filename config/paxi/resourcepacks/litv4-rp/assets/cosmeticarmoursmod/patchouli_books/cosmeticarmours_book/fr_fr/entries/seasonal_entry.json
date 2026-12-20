@@ -1,0 +1,462 @@
+{
+ "name": "Armures saisonnières",
+ "icon": "cosmeticarmoursmod:christmas_pudding_beanie_helmet",
+ "category": "cosmeticarmoursmod:crown_category",
+ "sortnum": 9,
+ "read_by_default": "true",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Saisonnier",
+   "anchor": "seasonal",
+   "text": "Joyeuses fêtes !$(br2)Cette section du guide contient tout ce qui touche à une fête ou à un événement saisonnier précis !$(br2)Clique sur les étiquettes ci-dessous pour accéder aux entrées de la fête voulue !$(br2) > $(l:cosmeticarmoursmod:seasonal_entry#christmas)$(#FF0000)Noël$()$(br) > $(l:cosmeticarmoursmod:seasonal_entry#halloween)$(#FF8C00)Halloween$()"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Saisonnier",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/seasonal.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Noël",
+   "anchor": "christmas",
+   "text": "Noël !$(br2)Ces ensembles festifs te mettront à coup sûr dans l'esprit de Noël !$(br2)Contrairement à ce qu'on croit, tu peux les porter à n'importe quel moment de l'année !$(br2)Joyeux Noël !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Noël",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/christmaspic.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Père Noël",
+   "item": "cosmeticarmoursmod:santa_hat_helmet",
+   "text": "Quoi de plus festif !$(br2)Disponible en version homme et en version femme !$(br2)Le lait et les biscuits ne sont malheureusement pas inclus."
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Père Noël",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/christmas/clausm.png",
+    "cosmeticarmoursmod:textures/gui/entries/christmas/clausf.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Père Noël (homme)",
+   "recipe": "cosmeticarmoursmod:santa_hat_rec",
+   "recipe2": "cosmeticarmoursmod:santa_coat_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Père Noël (homme)",
+   "recipe": "cosmeticarmoursmod:santa_trousers_rec",
+   "recipe2": "cosmeticarmoursmod:santa_boots_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Mère Noël (femme)",
+   "recipe": "cosmeticarmoursmod:santa_hat_rec",
+   "recipe2": "cosmeticarmoursmod:santa_coat_mtf_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Mère Noël (femme)",
+   "recipe": "cosmeticarmoursmod:santa_stockings_rec",
+   "recipe2": "cosmeticarmoursmod:santa_skirt_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Elfe de Noël",
+   "item": "cosmeticarmoursmod:christmas_elf_hat_green_helmet",
+   "text": "Un elfe de Noël travailleur !$(br2)Disponible en deux styles différents, $(#A12723)rouge$() et $(#71B91A)vert clair$() !$(br2)Il existe aussi en version homme et en version femme !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Elfe de Noël",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/christmas/elf1f.png",
+    "cosmeticarmoursmod:textures/gui/entries/christmas/elf2f.png",
+    "cosmeticarmoursmod:textures/gui/entries/christmas/elf1m.png",
+    "cosmeticarmoursmod:textures/gui/entries/christmas/elf2m.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Elfe de Noël (homme)",
+   "recipe": "cosmeticarmoursmod:christmas_elf_hat_red_rec",
+   "recipe2": "cosmeticarmoursmod:christmas_elf_coat_red_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Elfe de Noël (homme)",
+   "recipe": "cosmeticarmoursmod:christmas_elf_trousers_red_rec",
+   "recipe2": "cosmeticarmoursmod:christmas_elf_boots_red_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Elfe de Noël (femme)",
+   "recipe": "cosmeticarmoursmod:christmas_elf_hat_gtr_rec",
+   "recipe2": "cosmeticarmoursmod:christmas_elf_coat_green_mtf_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Elfe de Noël (femme)",
+   "recipe": "cosmeticarmoursmod:christmas_elf_stockings_green",
+   "recipe2": "cosmeticarmoursmod:christmas_elf_skirt_green_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Pulls de Noël",
+   "item": "cosmeticarmoursmod:christmas_sweater_green_chestplate",
+   "text": "Quelques pulls de Noël traditionnels !$(br2)Ils ne sont peut-être pas très à la mode, mais ils te garderont bien au chaud !$(br2)$(o)- Avec les compliments de mamie"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Pulls de Noël",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/christmas/sweater1.png",
+    "cosmeticarmoursmod:textures/gui/entries/christmas/sweater2.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Pulls de Noël",
+   "recipe": "cosmeticarmoursmod:christmas_sweater_green_rec",
+   "recipe2": "cosmeticarmoursmod:christmas_sweater_g_2_r"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Pulls de Noël",
+   "recipe": "cosmeticarmoursmod:christmas_sweater_red_rec",
+   "recipe2": "cosmeticarmoursmod:christmas_sweater_r_2_g"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Tenue de bonhomme de neige",
+   "item": "cosmeticarmoursmod:snowman_costume_helmet",
+   "text": "Une tenue de bonhomme de neige ! Bois une $(thing)potion d'invisibilité$() pour un meilleur effet !$(br2)$(o)Fabriquée avec de la vraie neige !$(br)Très froide."
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Tenue de bonhomme de neige",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/christmas/snowman1.png",
+    "cosmeticarmoursmod:textures/gui/entries/christmas/snowman2.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Tenue de bonhomme de neige",
+   "recipe": "cosmeticarmoursmod:snowman_head_rec",
+   "recipe2": "cosmeticarmoursmod:snowman_head_hat_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Tenue de bonhomme de neige",
+   "recipe": "cosmeticarmoursmod:snowman_body_rec",
+   "recipe2": "cosmeticarmoursmod:snowman_leggings_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Bois de renne",
+   "item": "cosmeticarmoursmod:antlers_brown_helmet",
+   "text": "Des bois de renne !$(br2)Le nez rouge n'est pas fourni !$(br2)Attention en passant les portes !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Bois de renne",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/christmas/antler1.png",
+    "cosmeticarmoursmod:textures/gui/entries/christmas/antler2.png",
+    "cosmeticarmoursmod:textures/gui/entries/christmas/antler3.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Bois de renne",
+   "recipe": "cosmeticarmoursmod:regular_antlers_rec"
+  },
+  {
+   "type": "patchouli:smithing",
+   "title": "Bois de renne",
+   "recipe": "cosmeticarmoursmod:white_antlers_rec",
+   "recipe2": "cosmeticarmoursmod:black_anter_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Gui au bout d'un bâton",
+   "item": "cosmeticarmoursmod:mistletoe_on_a_stick_r_helmet",
+   "text": "Du gui au bout d'un bâton,$(br)Attaché sur ta tête,$(br)Pour pouvoir courir après tes amis !$(br2)Disponible en rouge et en blanc !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Gui au bout d'un bâton",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/christmas/mistletoe1.png",
+    "cosmeticarmoursmod:textures/gui/entries/christmas/mistletoe2.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Gui au bout d'un bâton",
+   "recipe": "cosmeticarmoursmod:mistletoeona_stick_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Gui au bout d'un bâton",
+   "recipe": "cosmeticarmoursmod:mistletoe_on_a_stick_r_2_w",
+   "recipe2": "cosmeticarmoursmod:mistletoe_on_a_stick_w_2_r"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Pudding de Noël",
+   "item": "cosmeticarmoursmod:christmas_pudding_beanie_helmet",
+   "text": "Un pudding de Noël, pas pour le manger, mais pour le porter !$(br2)Appétissant quand même !$(br2)$(o)~ Fait avec des ingrédients 100 % naturels ! ~$()"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Pudding de Noël",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/christmas/pudding.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Pudding de Noël",
+   "recipe": "cosmeticarmoursmod:christmas_pudding_food_rec"
+  },
+  {
+   "type": "patchouli:empty"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Halloween",
+   "anchor": "halloween",
+   "text": "La saison des frissons !$(br2)Toutes ces armures ont une touche effrayante !$(br2)Joyeux Halloween !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Halloween",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/halloweenpic.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Masques d'Halloween",
+   "anchor": "halloween_masks",
+   "item": "cosmeticarmoursmod:mask_axolotl_helmet",
+   "text": "Des masques d'Halloween !$(br2)Crée ton masque en papier, puis utilise de la teinture pour obtenir celui que tu veux !$(br2)Les modèles comprennent citrouilles, Herobrine, creepers, wardens, gardiens et axolotls !$(br2)Parfait pour faire peur à tes amis !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Masques d'Halloween",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/halloween/mask2.png",
+    "cosmeticarmoursmod:textures/gui/entries/halloween/mask3.png",
+    "cosmeticarmoursmod:textures/gui/entries/halloween/mask4.png",
+    "cosmeticarmoursmod:textures/gui/entries/halloween/mask5.png",
+    "cosmeticarmoursmod:textures/gui/entries/halloween/mask6.png",
+    "cosmeticarmoursmod:textures/gui/entries/halloween/mask7.png",
+    "cosmeticarmoursmod:textures/gui/entries/halloween/mask1.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Masques d'Halloween",
+   "recipe": "cosmeticarmoursmod:plain_mask_rec",
+   "recipe2": "cosmeticarmoursmod:pumpkin_mask_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Masques d'Halloween",
+   "recipe": "cosmeticarmoursmod:herobrine_mask_rec",
+   "recipe2": "cosmeticarmoursmod:creeper_mask_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Masques d'Halloween",
+   "recipe": "cosmeticarmoursmod:warden_mask_rec",
+   "recipe2": "cosmeticarmoursmod:guardian_mask_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Masques d'Halloween",
+   "recipe": "cosmeticarmoursmod:axolotl_mask_rec",
+   "text": "Un masque de kitsune se trouve $(l:cosmeticarmoursmod:aesthetic_entry#kitsune)ici$() !"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Feux follets",
+   "item": "cosmeticarmoursmod:wisp_blue_helmet",
+   "text": "De gentils petits feux follets !$(br2)Les feux follets sont des ancêtres antiques de l'allay, en $(#47E6FC)bleu$(), $(#FFE13F)jaune$() et $(#D889F6)violet$() !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Feux follets",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/halloween/wisps1.png",
+    "cosmeticarmoursmod:textures/gui/entries/halloween/wisps2.png",
+    "cosmeticarmoursmod:textures/gui/entries/halloween/wisps3.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Feux follets",
+   "recipe": "cosmeticarmoursmod:wisp_blue_rec",
+   "recipe2": "cosmeticarmoursmod:wisp_golden_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Feux follets",
+   "recipe": "cosmeticarmoursmod:wisp_purple_rec"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Chapeaux de sorcière",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/halloween/witch.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Chapeaux de sorcière",
+   "recipe": "cosmeticarmoursmod:witch_hat_rec",
+   "text": "Le chapeau d'une sorcière !$(br2)Peut être fabriqué ou, plus rarement, lâché par une sorcière.$(br2)$(o)Que le feu brûle et que le chaudron bouillonne !$()"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Slimes de tête",
+   "item": "cosmeticarmoursmod:headslime_two_helmet",
+   "text": "Des slimes ! Pour ta tête !$(br2)Ces gentils petits gars peuvent s'empiler les uns sur les autres.$(br2)Ils peuvent aussi porter des $(l:cosmeticarmoursmod:crown_entry#slime_crown)couronnes de slime$() et des $(l:cosmeticarmoursmod:crown_entry#flower_crown)couronnes de fleurs$() !$(br2)$(o)+ 1 en rebond$()"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Slimes de tête",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/halloween/slime1.png",
+    "cosmeticarmoursmod:textures/gui/entries/halloween/slime2.png",
+    "cosmeticarmoursmod:textures/gui/entries/halloween/slime3.png",
+    "cosmeticarmoursmod:textures/gui/entries/halloween/slime4.png",
+    "cosmeticarmoursmod:textures/gui/entries/halloween/slime5.png",
+    "cosmeticarmoursmod:textures/gui/entries/halloween/slime6.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Slimes de tête",
+   "recipe": "cosmeticarmoursmod:headslime_one_rec",
+   "recipe2": "cosmeticarmoursmod:headslime_one_flowers_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Slimes de tête",
+   "recipe": "cosmeticarmoursmod:headslime_one_crown_rec",
+   "recipe2": "cosmeticarmoursmod:headslime_two_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Slimes de tête",
+   "recipe": "cosmeticarmoursmod:headslime_two_flowers_rec",
+   "recipe2": "cosmeticarmoursmod:headslime_two_crown_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Slimes de tête",
+   "recipe": "cosmeticarmoursmod:headslime_two_add_flowers_rec",
+   "recipe2": "cosmeticarmoursmod:headslime_two_added_crown_rec"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Cornes de diable",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/halloween/devilhorns.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Cornes de diable",
+   "recipe": "cosmeticarmoursmod:devil_horns_rec",
+   "text": "Absolument démoniaque !$(br2)Très pointu aussi !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Accident de scie",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/halloween/saw.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Accident de scie",
+   "recipe": "cosmeticarmoursmod:saw_blade_rec",
+   "text": "Le résultat d'un terrible accident !$(br2)Étonnamment, ça ne fait pas si mal que ça ?"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Boulons effrayants",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/halloween/bolts.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Boulons effrayants",
+   "recipe": "cosmeticarmoursmod:spooky_bolts_rec",
+   "text": "Des boulons métalliques qui te traversent la tête !$(br2)Tellement effrayant !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Chaînes",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/halloween/shackles.png"
+   ],
+   "border": "true",
+   "text": "Rend les déplacements très difficiles, si les chaînes n'étaient pas brisées.."
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Chaînes",
+   "recipe": "cosmeticarmoursmod:wrist_shackles_rec",
+   "recipe2": "cosmeticarmoursmod:ankle_shackles_rec"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Bandeaux",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/halloween/blindfold1.png",
+    "cosmeticarmoursmod:textures/gui/entries/halloween/blindfold2.png"
+   ],
+   "border": "true",
+   "text": "Des bandeaux pour te boucher la vue ! Pas de triche !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Bandeaux",
+   "recipe": "cosmeticarmoursmod:blindfold_white_rec",
+   "recipe2": "cosmeticarmoursmod:blindfold_black_rec"
+  }
+ ]
+}

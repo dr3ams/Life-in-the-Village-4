@@ -1,0 +1,12 @@
+{
+ "name": "Pizza ananas et pepperoni",
+ "icon": "croptopia:pineapple_pepperoni_pizza",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:pineapple_pepperoni_pizza",
+   "text": "Recette d'une pizza ananas et pepperoni. L'ananas a sa place sur la pizza."
+  }
+ ]
+}

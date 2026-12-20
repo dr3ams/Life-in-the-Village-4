@@ -1,0 +1,12 @@
+{
+ "name": "Centrifugeuse",
+ "icon": "productivebees:centrifuge",
+ "category": "productivebees:blocks",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "productivebees:centrifuge",
+   "text": "Transforme les rayons de ressources en ressources et en miel. Contient 10 seaux de liquide, que l'on peut pomper. La centrifugeuse envoie aussi automatiquement le liquide vers tout bloc de stockage de liquide placé à côté. La centrifugeuse électrique consomme des FE pour tourner plus vite. La centrifugeuse sert aussi à séparer le matériel génétique des bouteilles de matière d'abeille en $(l:genetics/transferring)gènes$(/l)."
+  }
+ ]
+}

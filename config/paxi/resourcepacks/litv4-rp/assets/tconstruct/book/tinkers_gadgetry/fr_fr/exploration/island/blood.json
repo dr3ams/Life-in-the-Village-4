@@ -1,0 +1,13 @@
+{
+ "title": "Îles de sang",
+ "image": {
+  "file": "tconstruct:book/images/islands/blood.png",
+  "width": 180,
+  "height": 87
+ },
+ "text": [
+  {
+   "text": "Ces îles rouge sang se trouvent parfois dans les océans de lave du Nether. Elles abritent plus de cubes de magma que le reste du Nether, et incluent une étrange variante de champignon qui semble être une source d'ichor."
+  }
+ ]
+}

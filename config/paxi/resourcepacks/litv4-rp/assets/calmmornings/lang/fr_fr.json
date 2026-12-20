@@ -1,0 +1,22 @@
+{
+ "calmmornings.config.AMBIENT_CHECK": "Vérification des ambiants",
+ "calmmornings.config.BOSS_CHECK": "Vérification des boss",
+ "calmmornings.config.CATEGORY_CHECKS": "Vérifications conditionnelles",
+ "calmmornings.config.CATEGORY_GENERAL": "Paramètres généraux",
+ "calmmornings.config.CATEGORY_MOB_GROUP_CHECKS": "Vérifications des groupes de créatures",
+ "calmmornings.config.CATEGORY_RANGE": "Réglages de portée",
+ "calmmornings.config.CONSTRUCT_CHECK": "Vérification des golems",
+ "calmmornings.config.CREATURE_CHECK": "Vérification des créatures",
+ "calmmornings.config.ENABLED_SCALING": "Activer la mise à l'échelle",
+ "calmmornings.config.ENABLE_LIST": "Liste d'activation",
+ "calmmornings.config.HORIZONTAL_RANGE": "Portée horizontale",
+ "calmmornings.config.LATE_CHECK": "Vérification tardive",
+ "calmmornings.config.MISC_CHECK": "Vérification des divers",
+ "calmmornings.config.MOB_GROUP_LIST": "Groupes",
+ "calmmornings.config.MOB_LIST": "Créatures",
+ "calmmornings.config.MONSTER_CHECK": "Vérification des monstres",
+ "calmmornings.config.MORNING_CHECK": "Vérification du matin",
+ "calmmornings.config.PLAYER_CHECK": "Vérification du joueur",
+ "calmmornings.config.VERTICAL_RANGE": "Portée verticale",
+ "calmmornings.config.VILLAGER_CHECK": "Vérification des villageois"
+}

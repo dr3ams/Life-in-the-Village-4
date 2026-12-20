@@ -1,0 +1,21 @@
+{
+ "tool": "tconstruct:slime_wings",
+ "text": [
+  {
+   "text": "La slimelytre est le dernier cri de la technologie du vol."
+  },
+  {
+   "text": " Fabriquées en versant du slime sur des élytres, ces ailes peuvent aussi être réparées avec des membranes de phantom en plus de leur type de slime."
+  }
+ ],
+ "properties": [
+  "Faible défense",
+  "50% d'attaque à mains nues",
+  "+222 de durabilité",
+  "4 emplacements d'amélioration",
+  "0 emplacement de défense",
+  "1 emplacement d'aptitude",
+  "Trait du slime",
+  "Ailes"
+ ]
+}

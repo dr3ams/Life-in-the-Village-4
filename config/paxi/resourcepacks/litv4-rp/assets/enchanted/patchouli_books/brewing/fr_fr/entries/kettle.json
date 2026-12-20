@@ -1,0 +1,37 @@
+{
+ "name": "Bouilloire",
+ "icon": "enchanted:kettle",
+ "category": "enchanted:kettle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La bouilloire, semblable au chaudron de sorcière, est un appareil de brassage servant surtout à préparer des infusions, mais pas seulement. $(br2)Elle a besoin de puissance d'autel et d'une source de chaleur suffisante pour fonctionner.$(br2)Si la puissance ou la chaleur est insuffisante, le breuvage tourne et doit être retiré avant de réutiliser la bouilloire."
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:kettle[type=2,facing=east]",
+     "1": "minecraft:campfire[lit=true]",
+     "f": "minecraft:cobblestone_wall"
+    },
+    "pattern": [
+     [
+      "f0f"
+     ],
+     [
+      "f1f"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:kettle",
+   "text": "Pour préparer un breuvage ou une infusion, remplis la bouilloire d'eau et jettes-y les bons objets dans le bon ordre. Une fois prêts, les breuvages se récupèrent avec des fioles vides."
+  }
+ ],
+ "read_by_default": false,
+ "priority": true
+}

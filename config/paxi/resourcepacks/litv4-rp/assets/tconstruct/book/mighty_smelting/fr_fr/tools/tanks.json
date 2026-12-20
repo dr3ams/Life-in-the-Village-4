@@ -1,0 +1,13 @@
+{
+ "title": "Réservoirs d'outil",
+ "image": {
+  "file": "tconstruct:book/images/smeltergui.png",
+  "width": 179,
+  "height": 82
+ },
+ "text": [
+  {
+   "text": "Des modificateurs comme Crachat, Fonte et Fracas donnent un réservoir à l'outil. On peut y insérer ou en extraire du fluide en interagissant avec un réservoir en tenant l'outil. Tu peux aussi le remplir et le vider dans l'interface de la fonderie avec l'emplacement de seau (4) ou en cliquant sur un fluide du réservoir (2) avec l'outil."
+  }
+ ]
+}

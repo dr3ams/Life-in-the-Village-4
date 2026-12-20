@@ -1,0 +1,12 @@
+{
+ "name": "Porc aux haricots",
+ "icon": "croptopia:pork_and_beans",
+ "category": "croptopia:snacks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:pork_and_beans",
+   "text": "Recette du porc aux haricots."
+  }
+ ]
+}

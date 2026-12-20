@@ -1,0 +1,18 @@
+{
+ "name": "Puanteur du malheur",
+ "icon": "enchanted:reek_of_misfortune",
+ "category": "enchanted:collecting_fumes",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "L'aulne, arbre très sacré symbolisant la nature elle-même, semble saigner quand on le coupe et porte malheur à tous. On pense qu'il renferme les âmes de nos ancêtres.$(br2)Les fumées de sa combustion peuvent être recueillies et gardent cet effet."
+  },
+  {
+   "type": "enchanted:witch_oven_recipe_single",
+   "recipe": "enchanted:byproduct/reek_of_misfortune_alder_sapling",
+   "itemIn": "enchanted:alder_sapling",
+   "resultItem": "enchanted:wood_ash"
+  }
+ ],
+ "read_by_default": true
+}

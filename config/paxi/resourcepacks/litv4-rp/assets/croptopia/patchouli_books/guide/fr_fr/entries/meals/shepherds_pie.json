@@ -1,0 +1,12 @@
+{
+ "name": "Tourte du berger",
+ "icon": "croptopia:shepherds_pie",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:shaped_shepherds_pie",
+   "text": "Recette d'une tourte du berger."
+  }
+ ]
+}

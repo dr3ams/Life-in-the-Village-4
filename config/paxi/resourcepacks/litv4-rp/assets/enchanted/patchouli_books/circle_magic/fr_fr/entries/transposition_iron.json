@@ -1,0 +1,17 @@
+{
+ "name": "Transposition du fer",
+ "icon": "minecraft:raw_iron",
+ "category": "enchanted:transposition",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Transposition du fer",
+   "text": "Fait remonter tout le fer utile situé sous le cercle jusqu'à la surface, en laissant la pierre derrière."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:transpose_iron"
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,11 @@
+{
+ "name": "Arbres",
+ "icon": "croptopia:apple_sapling",
+ "category": "croptopia:crops",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Dans le monde, tu trouveras divers arbres sur lesquels poussent des cultures spéciales. Pour les récolter, fais un clic droit dessus quand ils sont arrivés à maturité."
+  }
+ ]
+}

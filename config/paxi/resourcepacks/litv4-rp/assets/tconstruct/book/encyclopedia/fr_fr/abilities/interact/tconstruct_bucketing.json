@@ -1,0 +1,17 @@
+{
+ "modifier_id": "tconstruct:bucketing",
+ "text": [
+  {
+   "text": "Permet à l'outil de ramasser des fluides à l'usage et d'en poser en étant accroupi. Augmente aussi la capacité du réservoir de l'outil de 1000 mb."
+  },
+  {
+   "text": "Les outils avec Seau peuvent être remplis et vidés en interagissant avec des blocs réservoirs de fluide.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

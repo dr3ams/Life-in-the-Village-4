@@ -1,0 +1,136 @@
+{
+ "name": "Matériaux",
+ "icon": "cosmeticarmoursmod:cloth_red",
+ "category": "cosmeticarmoursmod:crown_category",
+ "sortnum": 1,
+ "read_by_default": "true",
+ "extra_recipe_mappings": {
+  "cosmeticarmoursmod:cloth_orange": 3,
+  "cosmeticarmoursmod:cloth_yellow": 3,
+  "cosmeticarmoursmod:cloth_lime": 3,
+  "cosmeticarmoursmod:cloth_green": 3,
+  "cosmeticarmoursmod:cloth_cyan": 3,
+  "cosmeticarmoursmod:cloth_light_blue": 3,
+  "cosmeticarmoursmod:cloth_blue": 3,
+  "cosmeticarmoursmod:cloth_purple": 3,
+  "cosmeticarmoursmod:cloth_magenta": 3,
+  "cosmeticarmoursmod:cloth_pink": 3,
+  "cosmeticarmoursmod:cloth_brown": 3,
+  "cosmeticarmoursmod:cloth_black": 3,
+  "cosmeticarmoursmod:cloth_grey": 3,
+  "cosmeticarmoursmod:cloth_light_grey": 3,
+  "cosmeticarmoursmod:cloth_white": 3,
+  "cosmeticarmoursmod:thread_orange": 7,
+  "cosmeticarmoursmod:thread_yellow": 7,
+  "cosmeticarmoursmod:thread_lime": 7,
+  "cosmeticarmoursmod:thread_green": 7,
+  "cosmeticarmoursmod:thread_cyan": 7,
+  "cosmeticarmoursmod:thread_light_blue": 7,
+  "cosmeticarmoursmod:thread_blue": 7,
+  "cosmeticarmoursmod:thread_purple": 7,
+  "cosmeticarmoursmod:thread_magenta": 7,
+  "cosmeticarmoursmod:thread_pink": 7,
+  "cosmeticarmoursmod:thread_brown": 7,
+  "cosmeticarmoursmod:thread_black": 7,
+  "cosmeticarmoursmod:thread_grey": 7,
+  "cosmeticarmoursmod:thread_light_grey": 7,
+  "cosmeticarmoursmod:thread_white": 7,
+  "cosmeticarmoursmod:blue_toadstool": 12,
+  "cosmeticarmoursmod:lime_toadstool": 12,
+  "cosmeticarmoursmod:orange_toadstool": 12,
+  "cosmeticarmoursmod:magenta_toadstool": 12,
+  "cosmeticarmoursmod:purple_toadstool": 12
+ },
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "anchor": "materials",
+   "title": "Matériaux",
+   "text": "Pour fabriquer tes CosmeticArmours, tu auras besoin de matériaux !$(br2)Heureusement, de nombreux objets peuvent être fabriqués avec des objets vanilla comme la laine, le cuir, la ficelle, les métaux, etc.$(br2)Le reste de cette section présente quelques matériaux personnalisés introduits par le mod."
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Matériaux",
+   "text": "Je te recommande d'en trouver quelques-uns ! (Mouton)",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/asheep.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "anchor": "cloth",
+   "title": "Tissu",
+   "item": "cosmeticarmoursmod:cloth_red",
+   "text": "Le tissu est l'un des matériaux les plus importants ajoutés par le mod.$(br2)Le tissu blanc peut être teint dans les $(thing)16 couleurs$() ! "
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Tissu",
+   "recipe": "cosmeticarmoursmod:cloth_red_rec",
+   "text": "Si tu veux une autre couleur, utilise simplement une autre laine !$(br2)Tu as déjà fabriqué une autre couleur mais tu as changé d'avis ?$(br2)Consulte $(l:cosmeticarmoursmod:materials_entry#dye_washing)Lavage des teintures$() sur la page suivante !"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "anchor": "dye_washing",
+   "title": "Lavage des teintures",
+   "item": "minecraft:cauldron",
+   "text": "Tu n'es pas satisfait de la couleur de ton armure ? Le tissu et certaines CosmeticArmours peuvent être débarrassés de leur teinture !$(br2)Fais simplement un clic droit sur un chaudron rempli en tenant ton objet ; si tu le fais bien, il devrait redevenir blanc !$(br2)Tu peux maintenant le reteindre !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Lavage des teintures",
+   "text": "Repère l'infobulle « Lavable » pour savoir si ton objet peut être lavé !",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/clothwash.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "anchor": "thread",
+   "title": "Fil",
+   "item": "cosmeticarmoursmod:thread_red",
+   "text": "Le fil est un autre des matériaux du mod.$(br2)Le fil blanc peut aussi être teint dans les $(thing)16 couleurs$() !$(br2)Comme le $(l:cosmeticarmoursmod:materials_entry#cloth)tissu$(), il peut aussi être $(l:cosmeticarmoursmod:materials_entry#dye_washing)lavé$() de sa teinture."
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Fil",
+   "recipe": "cosmeticarmoursmod:thread_white_rec",
+   "recipe2": "cosmeticarmoursmod:thread_red_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "anchor": "rose_gold",
+   "title": "Or rose",
+   "recipe": "cosmeticarmoursmod:rose_gold_crafting_rec",
+   "text": "L'or rose est une alternative élégante à l'or !$(br2)Mêmes caractéristiques, deux fois plus joli !$(br2)Il peut aussi être compacté en bloc !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Or rose",
+   "recipe": "cosmeticarmoursmod:rose_gold_ingot_to_nug",
+   "recipe2": "cosmeticarmoursmod:rose_gold_nug_to_ingot"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Fragments de diamant",
+   "item": "cosmeticarmoursmod:diamond_shard",
+   "text": "Les diamants peuvent aussi être divisés en fragments !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "anchor": "diamond_frags",
+   "title": "Fragments de diamant",
+   "recipe": "cosmeticarmoursmod:diamond_to_shard_rec",
+   "recipe2": "cosmeticarmoursmod:diamond_from_shard"
+  },
+  {
+   "type": "patchouli:crafting",
+   "anchor": "diamond_frags",
+   "title": "Champignons",
+   "recipe": "cosmeticarmoursmod:toadstool_blue_rec",
+   "text": "Les champignons existent maintenant en $(#2ACACC)bleu$(), $(#94CC2A)vert clair$(), $(#CC702A)orange$(), $(#C52774)magenta$() et $(#7D2ACC)violet$() !$(br2)Ils servent surtout à fabriquer l'$(l:cosmeticarmoursmod:styles_entry#myceliated)armure mycélisée$(), mais ils sont aussi très beaux en décoration !"
+  }
+ ]
+}

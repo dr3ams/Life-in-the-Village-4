@@ -1,0 +1,16 @@
+{
+ "name": "Fagot d'osier",
+ "icon": "enchanted:wicker_bundle",
+ "category": "enchanted:crafting_materials",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Des pousses peuvent être assemblées en fagot pour créer un fagot d'osier."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:wicker_bundle"
+  }
+ ],
+ "read_by_default": true
+}

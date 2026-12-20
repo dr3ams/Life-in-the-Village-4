@@ -1,0 +1,29 @@
+{
+ "name": "Styrax",
+ "icon": "minecraft:textures/item/snowball.png",
+ "category": "enchanted:common_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Le styrax (Styrax) est un genre de grands arbustes de la famille des Styracacées. Malgré son nom anglais qui évoque la neige, il est originaire des climats chauds d'Asie.$(br2)Sa résine sert à purifier, à dissiper la colère ou à apaiser les tensions.$(br2)$(bold)Obtention :$()$(br)Peut être lâché par les hautes herbes"
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:snowbell[age=4]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:pathing",
+ "text": [
+  {
+   "text": "Aplatit l'herbe sous tes pas, laissant un chemin derrière toi. Étendu augmente la zone d'effet."
+  }
+ ],
+ "more_text_space": true,
+ "tool_filter": "tconstruct:modifiable/armor/boots",
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

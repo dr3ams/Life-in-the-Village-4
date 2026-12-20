@@ -1,0 +1,34 @@
+{
+ "name": "Mandragores",
+ "icon": "enchanted:textures/item/mandrake_root.png",
+ "category": "enchanted:common_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les mandragores sont un groupe de plantes herbacées vivaces aux longues racines en forme de panais.$(br2)Les cris de cette plante peuvent blesser ou tuer. Porte des cache-oreilles et récolte-la de nuit pour réduire le risque.$(br2)$(bold)Obtention :$()$(br)Peut être lâchée par les hautes herbes"
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:mandrake[age=4]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:earmuffs",
+   "text": "Porter des cache-oreilles protège des cris de la mandragore."
+  }
+ ],
+ "read_by_default": true
+}

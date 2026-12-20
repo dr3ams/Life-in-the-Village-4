@@ -1,0 +1,20 @@
+{
+ "tool": "tconstruct:slimy_chestplate",
+ "text": [
+  {
+   "text": "La cage-slime est l'arme ultime du combat à mains nues, ses traits de cage thoracique renforçant les attaques à mains nues."
+  },
+  {
+   "text": " Fabriquée en versant du slime sur une cage thoracique."
+  }
+ ],
+ "properties": [
+  "Faible défense",
+  "75% d'attaque à mains nues",
+  "3 emplacements d'amélioration",
+  "0 emplacement de défense",
+  "2 emplacements d'aptitude",
+  "Traits du slime et de 2 cages thoraciques",
+  "Allonge"
+ ]
+}

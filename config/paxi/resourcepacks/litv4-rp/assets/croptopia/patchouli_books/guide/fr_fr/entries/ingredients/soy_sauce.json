@@ -1,0 +1,12 @@
+{
+ "name": "Sauce soja",
+ "icon": "croptopia:soy_sauce",
+ "category": "croptopia:ingredients",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:soy_sauce",
+   "text": "Recette de la sauce soja."
+  }
+ ]
+}

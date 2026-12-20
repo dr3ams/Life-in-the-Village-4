@@ -1,0 +1,16 @@
+{
+ "modifier_id": "tconstruct:throwing",
+ "text": [
+  {
+   "text": "À quel point lancer ton épée est-il efficace ? Bien plus que lancer ton arc !"
+  }
+ ],
+ "effects": [
+  "Permet de lancer des outils",
+  "Frappe les monstres pour infliger des dégâts !",
+  "Frapper des blocs adaptés peut les casser !",
+  "À récupérer à la main",
+  "Un seul niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

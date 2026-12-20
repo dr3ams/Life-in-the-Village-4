@@ -1,0 +1,19 @@
+{
+ "tool": "tconstruct:slime_boots",
+ "text": [
+  {
+   "text": "Les bottes à slime sont des bottes très mobiles avec une protection minimale."
+  },
+  {
+   "text": " Elles se fabriquent en versant du slime sur des lacets."
+  }
+ ],
+ "properties": [
+  "Faible défense",
+  "3 emplacements d'amélioration",
+  "0 emplacement de défense",
+  "2 emplacements d'aptitude",
+  "Traits du slime et des lacets",
+  "Bondissant"
+ ]
+}

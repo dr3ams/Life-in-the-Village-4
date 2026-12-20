@@ -1,0 +1,12 @@
+{
+ "name": "Tostade",
+ "icon": "croptopia:tostada",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:tostada",
+   "text": "Recette d'une tostade."
+  }
+ ]
+}

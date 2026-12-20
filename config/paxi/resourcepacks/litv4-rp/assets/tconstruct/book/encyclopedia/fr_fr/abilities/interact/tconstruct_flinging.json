@@ -1,0 +1,17 @@
+{
+ "modifier_id": "tconstruct:flinging",
+ "text": [
+  {
+   "text": "Charge puis relâche pour te propulser loin du bloc ciblé pour 1 de durabilité."
+  },
+  {
+   "text": "La force de l'effet dépend de la moitié de la puissance fois la vélocité. Augmentée de 25% par niveau de recul, multipliée par le recul de l'armure comme le ricochet et la résistance au recul. L'effet total est divisé par deux par Rembourré. Recharge rapide réduit le temps de charge.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

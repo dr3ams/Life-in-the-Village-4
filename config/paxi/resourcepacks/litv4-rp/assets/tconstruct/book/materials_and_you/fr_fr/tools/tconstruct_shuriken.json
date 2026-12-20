@@ -1,0 +1,19 @@
+{
+ "tool": "tconstruct:shuriken",
+ "text": [
+  {
+   "text": "Les shurikens sont des munitions rapides et jetables pour tenir les monstres à distance."
+  },
+  {
+   "text": "\n"
+  },
+  {
+   "text": "Ils ne peuvent pas recevoir beaucoup de modificateurs, mais infligent tout de même de bons dégâts.",
+   "paragraph": true
+  }
+ ],
+ "properties": [
+  "Option à distance rapide et jetable",
+  "Ne nécessite pas d'autre outil pour tirer"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:exchanging",
+ "text": [
+  {
+   "text": "Remplace les blocs minés par le bloc tenu dans la seconde main."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

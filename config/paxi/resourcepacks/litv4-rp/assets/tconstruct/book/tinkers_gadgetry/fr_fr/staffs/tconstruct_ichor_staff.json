@@ -1,0 +1,13 @@
+{
+ "tool": "tconstruct:ichor_staff",
+ "text": [
+  {
+   "text": "L'ichor est une matière rare, mais permet de fabriquer certains des bâtons les plus puissants. Donne une plus grande vélocité au prix de la vitesse de tir."
+  }
+ ],
+ "properties": [
+  "Durabilité élevée",
+  "2 emplacements d'amélioration",
+  "3 emplacements d'aptitude"
+ ]
+}

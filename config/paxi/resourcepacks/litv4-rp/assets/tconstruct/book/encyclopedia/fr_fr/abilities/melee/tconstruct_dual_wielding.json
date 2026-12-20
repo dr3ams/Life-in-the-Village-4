@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:dual_wielding",
+ "text": [
+  {
+   "text": "Permet d'utiliser l'outil depuis la main principale comme depuis la seconde main. Les outils ambidextres ont 80% de vitesse d'attaque et de dégâts, ou 90% de vitesse d'attaque et 70% de dégâts pour un outil à deux mains."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

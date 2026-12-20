@@ -1,0 +1,7 @@
+{
+ "block.tradingpost.trading_post": "Comptoir d'échange",
+ "container.trading_post": "Comptoir d'échange",
+ "trading_post.no_trader_found": "Aucun marchand disponible à proximité",
+ "trading_post.search": "Rechercher...",
+ "trading_post.trader_gone": "Le marchand n'est plus disponible."
+}

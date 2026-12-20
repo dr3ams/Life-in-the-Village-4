@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:sliver",
+ "text": [
+  {
+   "text": "Surprends tes adversaires avec des types de dégâts inattendus !"
+  }
+ ],
+ "effects": [
+  "Chaque niveau ajoute 3 emplacements de boules de slime commutables",
+  "Change d'emplacement à l'interaction, configure à l'établi",
+  "Nécessite 1 emplacement d'aptitude par niveau",
+  "Nécessite Boule de slime"
+ ]
+}

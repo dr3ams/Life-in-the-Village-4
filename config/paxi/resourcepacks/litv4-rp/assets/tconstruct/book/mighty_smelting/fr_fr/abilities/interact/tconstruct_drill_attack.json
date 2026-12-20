@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:drill_attack",
+ "text": [
+  {
+   "text": "Ça me donne le tournis."
+  }
+ ],
+ "effects": [
+  "Nécessite Propulsion, Catapulte ou Grappin",
+  "Frapper un monstre pendant le mouvement effectue une attaque de mêlée",
+  "Un seul niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

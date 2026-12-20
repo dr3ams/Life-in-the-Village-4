@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:banner",
+ "text": [
+  {
+   "text": "Permet de fabriquer des boucliers sinistres."
+  }
+ ],
+ "effects": [
+  "Décore les boucliers avec des bannières",
+  "Applique à nouveau pour changer de motif",
+  "Le céletslime rend l'arrière-plan transparent",
+  "Sans emplacement"
+ ]
+}

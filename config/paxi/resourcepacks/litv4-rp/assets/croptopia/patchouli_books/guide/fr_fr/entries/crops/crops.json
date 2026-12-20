@@ -1,0 +1,11 @@
+{
+ "name": "Plantes",
+ "icon": "croptopia:eggplant_seed",
+ "category": "croptopia:crops",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les cultures se trouvent un peu partout dans le monde, chacune dans des biomes précis. Depuis la 2.0.0, leur apparition dépend de packs de données plutôt que de la « catégorie » du biome : elle est désormais déterminée par le nom du biome. Si tu veux que certaines cultures apparaissent dans des biomes de mods, ouvre un ticket sur ma page GitHub."
+  }
+ ]
+}

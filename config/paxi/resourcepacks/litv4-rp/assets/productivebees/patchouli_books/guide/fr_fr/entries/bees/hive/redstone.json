@@ -1,0 +1,19 @@
+{
+ "name": "Abeille de redstone",
+ "icon": "minecraft:redstone",
+ "read_by_default": true,
+ "category": "productivebees:bees_hive",
+ "flag": "productivebees:redstone",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille de redstone",
+   "text": "Obtenue en croisant une $(l:bees/wild/glowing)abeille lumineuse$(/l) et une $(l:bees/solitary/chocolate_mining)abeille minière chocolat$(/l).",
+   "anchor": "redstone"
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:configurable_bee{type:'productivebees:redstone'}"
+  }
+ ]
+}

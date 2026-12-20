@@ -1,0 +1,12 @@
+{
+ "name": "Chargeur de Bateau",
+ "icon": "littlelogistics:vessel_charger",
+ "category": "littlelogistics:blocks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:vessel_charger",
+   "text": "Un chargeur pour $(l:energy_tug)remorqueur électrique$() et $(l:energy_locomotive)locomotive électrique$() ; relie-le à n'importe quel câble d'énergie Forge pour l'alimenter. Place-le au-dessus d'un quai pour charger le bateau à l'accostage, ou à côté de la voie de quai pour les trains."
+  }
+ ]
+}

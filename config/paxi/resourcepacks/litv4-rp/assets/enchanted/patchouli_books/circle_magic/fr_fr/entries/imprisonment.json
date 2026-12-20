@@ -1,0 +1,17 @@
+{
+ "name": "Emprisonnement",
+ "icon": "minecraft:iron_bars",
+ "category": "enchanted:creature",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Emprisonnement",
+   "text": "Empêche les monstres de quitter le cercle. $(br2)Efficace, cette barrière n'est pourtant pas infranchissable. Une grande vitesse ou une téléportation peut permettre à un monstre de s'échapper. $(br2)Demande 3 de puissance supplémentaire par tick"
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:imprisonment"
+  }
+ ],
+ "read_by_default": true
+}

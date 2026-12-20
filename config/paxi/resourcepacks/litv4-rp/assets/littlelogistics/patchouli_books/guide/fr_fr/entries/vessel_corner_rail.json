@@ -1,0 +1,16 @@
+{
+ "name": "Guide d'angle du remorqueur",
+ "icon": "littlelogistics:guide_rail_corner",
+ "category": "littlelogistics:blocks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:guide_rail_corner",
+   "text": "Aide les bateaux dans les virages serrés ; à utiliser toujours dans les virages serrés ou près des entrées de voies d'eau étroites (comme celles des quais). Affecte les remorqueurs comme les barges. Maj + clic droit pour inverser la direction."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Ne doit pas avoir de bloc plein directement au-dessus (pas de pierre, de planches, etc. ; poteaux de barrière, panneaux, etc. acceptés)."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "Friandise au miel",
+ "icon": "productivebees:honey_treat",
+ "category": "productivebees:items",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "productivebees:honey_treat",
+   "text": "Les friandises au miel peuvent être données aux abeilles en colère pour les calmer. Les donner aux bébés abeilles les fait grandir plus vite.$(br2)Les friandises au miel peuvent aussi être combinées avec des gènes pour transférer la génétique d'une abeille à une autre. Plus d'infos sur la $(l:genetics/transferring)page de génétique$(/l)"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "Entonnoir Rapide",
+ "icon": "littlelogistics:rapid_hopper",
+ "category": "littlelogistics:blocks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:rapid_hopper",
+   "text": "Comme l'entonnoir vanilla, mais bien plus rapide !"
+  }
+ ]
+}

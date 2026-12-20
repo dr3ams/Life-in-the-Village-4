@@ -1,0 +1,19 @@
+{
+ "name": "Remorqueur à Vapeur",
+ "icon": "littlelogistics:tug",
+ "category": "littlelogistics:vessels",
+ "pages": [
+  {
+   "type": "patchouli:entity",
+   "entity": "littlelogistics:tug",
+   "scale": 0.4,
+   "offset": 0.5,
+   "text": "Un remorqueur de base qui fonctionne avec n'importe quel combustible de fourneau."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:tug",
+   "text": "Le combustible peut être chargé avec des entonnoirs placés au-dessus des quais de remorqueur."
+  }
+ ]
+}

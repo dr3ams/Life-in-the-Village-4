@@ -1,0 +1,12 @@
+{
+ "name": "Nouilles",
+ "icon": "croptopia:noodle",
+ "category": "croptopia:ingredients",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:noodle",
+   "text": "Recette des nouilles."
+  }
+ ]
+}

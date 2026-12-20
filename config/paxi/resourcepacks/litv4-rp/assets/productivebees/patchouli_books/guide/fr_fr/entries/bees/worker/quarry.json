@@ -1,0 +1,18 @@
+{
+ "name": "Abeille de carrière",
+ "icon": "minecraft:wooden_pickaxe",
+ "read_by_default": true,
+ "sortnum": 4,
+ "category": "productivebees:bees_worker",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille de carrière",
+   "text": "Grignote la pierre, le sable ou le gravier à proximité et rapporte des éclats de pierre dans sa ruche. Les éclats de pierre se fabriquent en bloc correspondant."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:quarry_bee"
+  }
+ ]
+}

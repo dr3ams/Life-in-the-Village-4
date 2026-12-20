@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:strength",
+ "text": [
+  {
+   "text": "Donne +10% de dégâts de mêlée par niveau à toutes les armes de mêlée."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Les niveaux peuvent être appliqués progressivement",
+  "Maximum de 2 niveaux",
+  "Nécessite 1 emplacement d'aptitude par niveau"
+ ]
+}

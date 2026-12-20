@@ -1,0 +1,6 @@
+{
+ "blockui.container_gui.client_side_only": "Le contenu du conteneur n'est visible qu'en jeu sur serveur intégré (solo, sans partage en LAN).",
+ "blockui.container_gui.empty": "Ce conteneur est vide.",
+ "blockui.tooltip.item_additional_info": "Maintiens %s pour afficher plus d'informations",
+ "blockui.tooltip.properties": "Propriétés de l'état du bloc :"
+}

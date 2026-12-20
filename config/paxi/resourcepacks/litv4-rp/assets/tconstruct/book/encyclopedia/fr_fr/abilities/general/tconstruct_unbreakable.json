@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:unbreakable",
+ "text": [
+  {
+   "text": "Empêche l'outil de subir des dégâts, sauf de sources spéciales comme Savoureux."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite Renforcé V et Netherite",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

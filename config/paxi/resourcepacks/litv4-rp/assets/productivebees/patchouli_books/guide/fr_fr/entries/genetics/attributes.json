@@ -1,0 +1,49 @@
+{
+ "name": "Attributs des abeilles",
+ "icon": "productivebees:gene",
+ "category": "productivebees:genetics",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les attributs des abeilles se transfèrent d'une abeille à une autre en posant le gène isolé sur une friandise au miel et en la donnant à l'abeille. $(br)Voir la page sur la $(l:genetics/collecting#crystalline)collecte de gènes$(/l)."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Productivité",
+   "text": "Les abeilles à plus haut niveau de productivité produisent plus de rayons par trajet.$(br2)Les niveaux sont :$(br)Normale$(br)Moyenne$(br)Élevée$(br)Très élevée"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Tolérance météo",
+   "text": "Normalement, les abeilles se réfugient dans leur ruche pendant la pluie et les orages. Elles peuvent devenir tolérantes aux conditions difficiles si on les laisse attachées dehors par mauvais temps. Attention, elles risquent de subir des dégâts et de mourir tant qu'elles ne sont pas habituées : garde-les à l'œil et aie des friandises au miel à portée de main."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Les niveaux sont :$(br)Aucune : ne travaille que par temps clair$(br)Pluie : peut travailler sous la pluie$(br)Toutes : peut travailler par tous les temps"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Comportement",
+   "text": "La plupart des abeilles ne travaillent que le jour, mais cela peut changer. Attache une abeille diurne à quelque chose pendant la nuit : elle a une chance de devenir nocturne.$(br)Attache une abeille nocturne pendant le jour : elle a une chance de devenir métaturne.$(br)Attention, elles peuvent subir des dégâts quand elles sont attachées dans un environnement auquel elles ne sont pas habituées."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Les niveaux sont :$(br)Diurne : ne travaille que de jour$(br)Nocturne : ne travaille que de nuit$(br)Métaturne : travaille de jour comme de nuit"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Endurance",
+   "text": "Influe sur la santé maximale de l'abeille.$(br)Avec une endurance élevée, l'abeille a une chance de ne pas perdre son dard en attaquant.$(br)Les niveaux sont :$(br)Faible$(br)Normale$(br)Moyenne$(br)Forte"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Tempérament",
+   "text": "Les abeilles ont des tempéraments différents : certaines attaquent à vue, d'autres évitent toute interaction nuisible. Une abeille qui a reçu beaucoup de friandises au miel améliore son tempérament.$(br)Les niveaux sont :$(br)Passif$(br)Normal$(br)Agressif$(br)Hostile"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Effets",
+   "text": "Certaines abeilles peuvent appliquer des effets aux joueurs proches, positifs comme négatifs."
+  }
+ ]
+}

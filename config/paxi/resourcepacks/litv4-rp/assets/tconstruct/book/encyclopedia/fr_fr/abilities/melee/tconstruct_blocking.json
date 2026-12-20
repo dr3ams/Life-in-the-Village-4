@@ -1,0 +1,16 @@
+{
+ "modifier_id": "tconstruct:blocking",
+ "text": [
+  {
+   "text": "Permet d'utiliser l'outil comme bouclier, bloquant de nombreuses attaques. Souvent possible de bloquer pendant la charge de l'outil. "
+  },
+  {
+   "text": "La plupart des outils bloquent jusqu'à 5 de dégâts, mais certains (comme les bâtons) peuvent bloquer de 15 à 20 de dégâts."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Un seul niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

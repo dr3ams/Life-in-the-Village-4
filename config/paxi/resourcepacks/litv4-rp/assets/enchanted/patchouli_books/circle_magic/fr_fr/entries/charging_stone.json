@@ -1,0 +1,17 @@
+{
+ "name": "Pierre accordée",
+ "icon": "enchanted:attuned_stone_charged",
+ "category": "enchanted:charging",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Pierre accordée",
+   "text": "Rassemble de la puissance pour imprégner une pierre accordée d'énergie magique. Cette pierre sert à divers usages, par exemple remplacer un autel ou créer des objets magiques."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:charging_stone"
+  }
+ ],
+ "read_by_default": true
+}

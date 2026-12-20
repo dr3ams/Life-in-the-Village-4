@@ -1,0 +1,9 @@
+{
+ "_comment": "Onglets créatifs",
+ "block.uppers.upper": "Aspirateur",
+ "container.upper": "Aspirateur d'objets",
+ "item.uppers.upper_item": "Aspirateur",
+ "itemGroup.uppers": "Aspirateurs",
+ "tooltip.upper_1": "Fonctionne comme un entonnoir à l'envers.",
+ "tooltip.upper_2": "Aspire les objets du bloc situé en dessous."
+}

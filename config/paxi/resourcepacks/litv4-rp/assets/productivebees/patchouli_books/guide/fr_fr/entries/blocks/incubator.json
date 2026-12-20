@@ -1,0 +1,16 @@
+{
+ "name": "Incubateur",
+ "icon": "productivebees:incubator",
+ "category": "productivebees:blocks",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "productivebees:incubator",
+   "text": "Tu en as marre d'attendre que ces minuscules et fragiles babées grandissent ? Utilise l'incubateur pour accélérer le processus. Mets simplement le bébé abeille dans une cage et insère-la dans l'incubateur avec un tas de friandises au miel."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "L'incubateur sert aussi à imprégner un œuf d'un $(l:genetics/collecting#crystalline)gène$(/l) de type d'abeille précis pour obtenir un œuf d'apparition de ce type d'abeille. Le gène de type s'obtient grâce au dispositif de génétique.$(br)Seul le gène de type est utilisé pour fabriquer un œuf d'apparition. Tous les autres gènes présents sur la friandise au miel seront perdus"
+  }
+ ]
+}

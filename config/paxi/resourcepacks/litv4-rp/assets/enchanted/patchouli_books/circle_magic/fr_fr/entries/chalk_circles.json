@@ -1,0 +1,17 @@
+{
+ "name": "Accomplir un rite",
+ "icon": "enchanted:textures/block/glyph_gold.png",
+ "category": "enchanted:performing_rites",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Pour accomplir un rite, il faut d'abord tracer les bons cercles de craie. Les rites utilisent trois types de craie, rituelle, infernale et de l'Ailleurs, placés autour d'un glyphe central tracé à la craie dorée.$(br2)Chaque rite exige une quantité suffisante de puissance venant d'un autel et d'objets focaux, indiquée sur un schéma."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:charging_stone"
+  }
+ ],
+ "read_by_default": false,
+ "priority": true
+}

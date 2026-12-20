@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:revitalizing",
+ "text": [
+  {
+   "text": "Augmente la santé max de 1 cœur par niveau."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Les niveaux peuvent être appliqués progressivement",
+  "Nécessite 1 emplacement de défense par niveau"
+ ]
+}

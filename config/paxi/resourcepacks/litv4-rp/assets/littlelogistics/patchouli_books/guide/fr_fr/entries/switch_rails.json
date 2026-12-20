@@ -1,0 +1,23 @@
+{
+ "name": "Rails d'aiguillage",
+ "icon": "littlelogistics:switch_rail",
+ "category": "littlelogistics:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ces rails d'aiguillage ont besoin d'un signal de redstone pour changer de direction. Fonctionnent bien avec des rails détecteurs."
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Rail d'aiguillage",
+   "recipe": "littlelogistics:switch_rail",
+   "text": "Alterne entre tout droit et gauche/droite."
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Rail d'aiguillage en T",
+   "recipe": "littlelogistics:tee_junction_rail",
+   "text": "Alterne entre gauche/droite."
+  }
+ ]
+}

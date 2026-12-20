@@ -1,0 +1,3 @@
+{
+ "framework.gui.process_config_fail": "Échec du traitement de la configuration du serveur : %s"
+}

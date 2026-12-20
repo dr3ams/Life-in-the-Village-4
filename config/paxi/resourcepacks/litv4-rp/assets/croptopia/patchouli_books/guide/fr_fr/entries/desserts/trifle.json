@@ -1,0 +1,12 @@
+{
+ "name": "Bagatelle",
+ "icon": "croptopia:trifle",
+ "category": "croptopia:desserts",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:shaped_trifle",
+   "text": "Recette de la bagatelle."
+  }
+ ]
+}

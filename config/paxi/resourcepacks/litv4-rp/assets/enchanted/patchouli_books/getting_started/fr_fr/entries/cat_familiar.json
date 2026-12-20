@@ -1,0 +1,18 @@
+{
+ "name": "Chat",
+ "icon": "enchanted:textures/patchouli/black_cat.png",
+ "category": "enchanted:familiars",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les chats sont les familiers les plus courants auprès des sorcières. Avoir un chat pour familier augmente la puissance des malédictions et de leur levée.$(br2)On peut trouver et apprivoiser des chats dans les villages et les cabanes de marais."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "enchanted:textures/patchouli/black_cat.png"
+   ]
+  }
+ ],
+ "read_by_default": true
+}

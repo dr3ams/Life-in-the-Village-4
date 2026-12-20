@@ -1,0 +1,29 @@
+{
+ "name": "Artichaut d'eau",
+ "icon": "enchanted:textures/item/water_artichoke.png",
+ "category": "enchanted:common_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Cette sous-espèce de l'artichaut commun ne pousse que sur l'eau calme. Contrairement à son cousin vert, elle n'est pas considérée comme comestible.$(br2)En consommer calme la faim mais vide l'estomac.$(br2)$(br)$(bold)Obtention :$()$(br)Peut être lâché par les hautes herbes"
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:water_artichoke[age=4]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

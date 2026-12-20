@@ -1,0 +1,12 @@
+{
+ "name": "Pain à la banane et aux noix",
+ "icon": "croptopia:banana_nut_bread",
+ "category": "croptopia:desserts",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:banana_nut_bread",
+   "text": "Recette du pain à la banane et aux noix (en cours de développement)."
+  }
+ ]
+}

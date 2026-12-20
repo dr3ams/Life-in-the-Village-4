@@ -1,0 +1,19 @@
+{
+ "name": "Performances",
+ "icon": "productivebees:upgrade_time",
+ "category": "productivebees:misc",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Certaines choses de ce mod peuvent être gourmandes en ressources si elles sont mal configurées. Cette section donne quelques conseils pour tirer le meilleur de tes abeilles sans mettre ton ordinateur à genoux."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Les abeilles étant des entités du monde et pas seulement un bloc ou un objet, elles consomment forcément plus de ressources. Ce qui coûte le plus cher, ce sont la recherche de chemin et l'IA, domaines où les abeilles ne brillent pas. Pour éviter des calculs d'IA inutiles, assure-toi que toutes les abeilles ont un endroit où vivre et leur bloc de fleur. Garde aussi les abeilles dans un enclos pas trop grand, sinon elles se mettront à vagabonder. Sinon, tu peux utiliser une amélioration de simulateur dans la ruche pour que les abeilles n'existent pas dans le monde."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Un autre gros consommateur est l'affichage des rayons dans les centrifugeuses. Si tu as beaucoup de centrifugeuses en marche, pense à désactiver cet affichage. L'option se trouve dans config/productivebees-client.toml"
+  }
+ ]
+}

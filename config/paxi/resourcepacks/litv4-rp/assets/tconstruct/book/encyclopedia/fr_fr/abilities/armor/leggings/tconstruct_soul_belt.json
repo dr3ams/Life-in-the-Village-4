@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:soul_belt",
+ "text": [
+  {
+   "text": "Les objets de la barre d'action restent dans l'inventaire à la mort et à la réapparition."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude",
+  "Nécessite Lié à l'âme"
+ ]
+}

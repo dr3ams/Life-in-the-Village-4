@@ -1,0 +1,17 @@
+{
+ "modifier_id": "tconstruct:trim",
+ "text": [
+  {
+   "text": "Combine des modèles d'ornement d'armure avec un matériau d'ornement pour ajouter +1 emplacement de défense et une variante colorée d'une texture unique à l'armure."
+  },
+  {
+   "text": "Sur la combinaison de slime, donne une copie supplémentaire du trait de pièce de monstre à la place d'un emplacement de défense.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Échangeable",
+  "Sans emplacement"
+ ]
+}

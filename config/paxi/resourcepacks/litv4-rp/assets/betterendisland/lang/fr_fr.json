@@ -1,0 +1,7 @@
+{
+ "text.autoconfig.betterendisland-fabric-1_20.option.general.resummonedDragonDropsEgg": "Le dragon réinvoqué lâche un œuf",
+ "text.autoconfig.betterendisland-fabric-1_20.option.general.resummonedDragonDropsEgg.@Tooltip": "Indique si le dragon de l'Ender lâche un œuf à chaque fois qu'il est vaincu",
+ "text.autoconfig.betterendisland-fabric-1_20.option.general.useVanillaSpawnPlatform": "Faire apparaître la plateforme d'obsidienne classique",
+ "text.autoconfig.betterendisland-fabric-1_20.option.general.useVanillaSpawnPlatform.@Tooltip": "Indique si la plateforme d'obsidienne classique apparaît dans l'End à la place de la plateforme remaniée",
+ "text.autoconfig.betterendisland-fabric-1_20.title": "YUNG's Better End Island"
+}

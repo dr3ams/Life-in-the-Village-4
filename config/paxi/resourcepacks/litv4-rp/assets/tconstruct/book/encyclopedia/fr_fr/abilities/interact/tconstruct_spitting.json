@@ -1,0 +1,17 @@
+{
+ "modifier_id": "tconstruct:spitting",
+ "text": [
+  {
+   "text": "Charge puis relâche pour lancer un fluide infligeant des effets à la cible, en consommant 1 de durabilité. Les niveaux supérieurs tirent plusieurs coups et consomment plus de durabilité et de fluide."
+  },
+  {
+   "text": "Puissance augmente l'effet et la consommation de fluide de 25% par niveau. Recharge rapide réduit le temps de charge.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 3 niveaux",
+  "Nécessite 1 emplacement d'aptitude par niveau"
+ ]
+}

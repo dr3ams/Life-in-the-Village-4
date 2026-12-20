@@ -1,0 +1,6 @@
+{
+ "name": "Abeilles de ruche",
+ "description": "Les abeilles de ruche, comme l'abeille vanilla, vivent dans des ruches et produisent du miel et des ressources. Elles doivent vivre dans des $(l:hives/advanced_hives)ruches avancées$(/l) pour produire des rayons de ressources. La plupart des abeilles de ruche s'obtiennent en croisant des abeilles solitaires et d'autres abeilles de ruche, mais certaines s'obtiennent en donnant un objet précis à une abeille ou en fabriquant des œufs d'apparition. Toutes les recettes d'abeilles et les besoins en fleurs se trouvent dans JEI.",
+ "icon": "productivebees:adv_breed_bee",
+ "parent": "productivebees:bees"
+}

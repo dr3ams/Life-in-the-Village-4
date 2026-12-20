@@ -1,0 +1,34 @@
+{
+ "name": "Distillateur",
+ "icon": "enchanted:distillery",
+ "category": "enchanted:distillation",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Le distillateur permet aux sorcières de séparer une matière en ses composants en exploitant les différences de points d'ébullition et de condensation. $(br2)À placer près d'un autel disposant d'assez de puissance."
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:distillery[facing=north,lit=true]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:distillery"
+  }
+ ],
+ "read_by_default": false,
+ "priority": true
+}

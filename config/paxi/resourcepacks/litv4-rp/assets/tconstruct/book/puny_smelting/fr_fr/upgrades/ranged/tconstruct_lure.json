@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:lure",
+ "text": [
+  {
+   "text": "Savais-tu que le fromage est l'un des appâts les plus utilisés pour la pêche ?"
+  }
+ ],
+ "effects": [
+  "Réduit le temps nécessaire pour attraper du poisson",
+  "Les niveaux supérieurs réduisent encore le temps",
+  "Nécessite 1 emplacement d'amélioration par niveau"
+ ]
+}

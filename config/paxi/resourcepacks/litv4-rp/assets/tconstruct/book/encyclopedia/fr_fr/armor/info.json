@@ -1,0 +1,16 @@
+{
+ "title": "Informations sur l'armure",
+ "text": [
+  {
+   "text": "L'armure peut être fabriquée de diverses façons. Certaines se font au poste d'artisanat, d'autres à l'atelier de bricoleur, et d'autres par coulée."
+  },
+  {
+   "text": "Les armures ont un nombre variable d'emplacements d'amélioration, de défense et d'aptitude selon leur type ; certains types ont même des traits de matériau.",
+   "paragraph": true
+  },
+  {
+   "text": "Contrairement aux outils, tenir l'armure ne donne généralement aucun effet ; la plupart des modificateurs nécessitent de la porter.",
+   "paragraph": true
+  }
+ ]
+}

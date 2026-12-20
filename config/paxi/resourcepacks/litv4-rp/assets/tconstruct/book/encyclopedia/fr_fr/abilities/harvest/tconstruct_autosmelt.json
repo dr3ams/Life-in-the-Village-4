@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:autosmelt",
+ "text": [
+  {
+   "text": "Fait fondre les objets lâchés par les blocs minés, comme dans un fourneau."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

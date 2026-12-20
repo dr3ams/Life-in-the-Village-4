@@ -1,0 +1,19 @@
+{
+ "config.visuality.general": "Général",
+ "config.visuality.option.charge": "Particule de charge activée",
+ "config.visuality.option.hitParticles": "Particules de coup activées",
+ "config.visuality.option.hitParticles.entries": "Entrées des particules de coup",
+ "config.visuality.option.shinyArmor": "Armure brillante activée",
+ "config.visuality.option.shinyArmor.entries": "Entrées de l'armure brillante",
+ "config.visuality.option.shinyBlocks": "Blocs brillants activés",
+ "config.visuality.option.shinyBlocks.entries": "Entrées des blocs brillants",
+ "config.visuality.option.slime": "Gouttes de gelée activées",
+ "config.visuality.option.soul": "Particule d'âme activée",
+ "config.visuality.option.sparkle": "Particule d'étincelle activée",
+ "config.visuality.option.waterCircle": "Cercles dans l'eau activés",
+ "config.visuality.option.waterCircle.colored": "Cercles dans l'eau colorés",
+ "config.visuality.option.waterCircle.density": "Densité des cercles dans l'eau",
+ "config.visuality.option.waterCircle.radius": "Rayon des cercles dans l'eau",
+ "config.visuality.title": "Configuration de Visuality",
+ "modmenu.descriptionTranslation.visuality": "Améliorations visuelles grâce à une foule de nouvelles particules."
+}

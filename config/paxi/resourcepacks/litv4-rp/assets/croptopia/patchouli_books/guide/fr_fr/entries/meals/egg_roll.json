@@ -1,0 +1,12 @@
+{
+ "name": "Rouleau aux œufs",
+ "icon": "croptopia:egg_roll",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:egg_roll",
+   "text": "Recette d'un rouleau aux œufs."
+  }
+ ]
+}

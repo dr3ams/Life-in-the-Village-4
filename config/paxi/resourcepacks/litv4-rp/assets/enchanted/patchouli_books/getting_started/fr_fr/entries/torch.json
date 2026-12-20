@@ -1,0 +1,16 @@
+{
+ "name": "Améliorations de torche",
+ "icon": "enchanted:candelabra",
+ "category": "enchanted:altars",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Une amélioration de la catégorie torche peut être posée sur un autel ; les avantages de chacune sont les suivants :$(br2)$(bold)Torche$() +0,5x vitesse de recharge$(br)$(bold)Bougie$() +1x vitesse de recharge$(br)$(bold)Candélabre$() +2x vitesse de recharge"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:candelabra"
+  }
+ ],
+ "read_by_default": true
+}

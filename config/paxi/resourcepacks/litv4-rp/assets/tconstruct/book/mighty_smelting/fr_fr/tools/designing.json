@@ -1,0 +1,16 @@
+{
+ "title": "Concevoir des outils",
+ "text": [
+  {
+   "text": "Bloqué sur la conception ? Laisse-moi t'enseigner la méthode Thruul ! Commence par un objectif : une arme de mêlée puissante ? un mineur de minerai ? un tueur de Wither ? Plus ton objectif est précis, plus l'outil sera fort."
+  },
+  {
+   "text": "Ensuite, identifie les stats et modificateurs les plus importants pour cet objectif. En mêlée, ce peut être les dégâts ou les dégâts par seconde. Pour miner des minerais, la chance ou la vitesse de minage. N'oublie pas les « critères rédhibitoires », comme le besoin d'une réparation bon marché.",
+   "paragraph": true
+  },
+  {
+   "text": "Enfin, associe le type d'outil, les matériaux et les modificateurs à ce qui compte. Pour les matériaux, regarde l'icône d'infobulle dans le coin supérieur. Souviens-toi aussi que les modificateurs conditionnels comme Châtiment peuvent être plus forts que de simples bonus de stats si tu remplis leurs conditions.",
+   "paragraph": true
+  }
+ ]
+}

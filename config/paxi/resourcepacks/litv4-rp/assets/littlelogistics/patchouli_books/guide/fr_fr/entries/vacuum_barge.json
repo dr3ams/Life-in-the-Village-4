@@ -1,0 +1,19 @@
+{
+ "name": "Barge Collectrice",
+ "icon": "littlelogistics:vacuum_barge",
+ "category": "littlelogistics:vessels",
+ "pages": [
+  {
+   "type": "patchouli:entity",
+   "entity": "littlelogistics:vacuum_barge",
+   "scale": 0.6,
+   "offset": 0.5,
+   "text": "Collecte automatiquement les objets dans un rayon"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:vacuum_barge",
+   "text": "Attache une barge de coffre derrière la barge collectrice, car celle-ci n'a pas d'inventaire propre."
+  }
+ ]
+}

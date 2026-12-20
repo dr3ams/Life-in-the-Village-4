@@ -1,0 +1,17 @@
+{
+ "tool": "tconstruct:javelin",
+ "text": [
+  {
+   "text": "Le javelot est une arme hybride mêlée/distance, offrant de fortes attaques rapprochées et à distance."
+  },
+  {
+   "text": "Fais juste attention en le lançant, tu te retrouves sans arme !",
+   "paragraph": true
+  }
+ ],
+ "properties": [
+  "Dégâts moyens",
+  "Vitesse moyenne",
+  "Lançable"
+ ]
+}

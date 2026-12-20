@@ -1,0 +1,18 @@
+{
+ "name": "Abeille éleveuse",
+ "icon": "minecraft:milk_bucket",
+ "read_by_default": true,
+ "sortnum": 2,
+ "category": "productivebees:bees_worker",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille éleveuse",
+   "text": "Trait les vaches, moutons ou lamas à proximité pour produire des rayons laiteux dans sa ruche. Les moutons sont aussi tondus.$(br2)Beaucoup de vaches ont souffert pour fabriquer cette abeille."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:rancher_bee"
+  }
+ ]
+}

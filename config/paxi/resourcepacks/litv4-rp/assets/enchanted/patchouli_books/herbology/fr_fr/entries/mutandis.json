@@ -1,0 +1,17 @@
+{
+ "name": "Mutandis",
+ "icon": "enchanted:mutandis",
+ "category": "enchanted:mutated_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Le mutandis est un mutagène qui transforme les plantes en d'autres espèces que tu ne pourrais pas obtenir normalement. Appliqué sur une petite plante comme l'herbe, une pousse ou une fleur, il la fait muter en une autre.$(br2)$(br2)$(br)$(bold)Obtention :$()$(br)Se prépare dans un chaudron."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/mutandis"
+  }
+ ],
+ "read_by_default": false,
+ "priority": true
+}

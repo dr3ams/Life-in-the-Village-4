@@ -1,0 +1,36 @@
+{
+ "name": "Chaudron de sorcière",
+ "icon": "enchanted:witch_cauldron",
+ "category": "enchanted:cauldron",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Le chaudron de sorcière est un chaudron amélioré servant à créer des substances magiques et des breuvages sur mesure (en développement). $(br2)Le chaudron doit être placé sur une source de chaleur pour bouillir et peut nécessiter de la puissance d'autel.$(br2)Si le chaudron manque de chaleur ou de puissance, le breuvage devient brun et tourne ; il faut alors le retirer."
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:witch_cauldron",
+     "1": "minecraft:campfire[lit=true]"
+    },
+    "pattern": [
+     [
+      " 0 "
+     ],
+     [
+      " 1 "
+     ]
+    ]
+   }
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:anointing_paste",
+   "text": "Utilise de la pâte d'onction sur un chaudron ordinaire pour le transformer en chaudron de sorcière.$(br2)Pour préparer un breuvage, remplis le chaudron d'eau et jettes-y les bons objets dans le bon ordre."
+  }
+ ],
+ "read_by_default": false,
+ "priority": true
+}

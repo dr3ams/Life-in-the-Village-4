@@ -1,0 +1,16 @@
+{
+ "title": "Ichor",
+ "item": [
+  "tconstruct:ichor_slime_ball",
+  "tconstruct:ichor_congealed_slime",
+  "tconstruct:ichor_slime",
+  "tconstruct:ichor_slime_crystal",
+  "tconstruct:ichor_slime_crystal_block"
+ ],
+ "text": [
+  {
+   "text": "Tu peux obtenir du sang flamboyant en faisant fondre de l'ichor, mais c'est moins idéal car il faut déjà un combustible plus chaud pour le fondre. C'est tout de même un gain net, donc cela peut servir à augmenter ta réserve une fois que tu as du sang flamboyant d'une autre source.",
+   "paragraph": true
+  }
+ ]
+}

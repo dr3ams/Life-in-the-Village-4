@@ -1,0 +1,24 @@
+{
+ "name": "Jeter des malédictions",
+ "icon": "minecraft:wither_rose",
+ "category": "enchanted:curses",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Jeter des malédictions",
+   "text": "Au fond, les malédictions sont de la magie des cercles comme une autre, mais leur niveau augmente avec l'habileté du lanceur. Les sorcières et sorciers qui ont un chat pour familier, ou qui accomplissent le rite en cercle de sorciers, maudissent avec plus de talent."
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Lever les malédictions",
+   "text": "Les seuls moyens connus de lever une malédiction sur une personne affligée sont d'accomplir le rite de levée de malédiction adapté ou de bénéficier de l'intervention divine de la Déesse via une statue."
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Atténuer les malédictions",
+   "text": "Les vêtements portés par les chasseurs de sorcières atténuent la plupart des effets des malédictions, et les poupées vaudou de protection auraient aussi un certain effet contre les malédictions de bas niveau."
+  }
+ ],
+ "read_by_default": false,
+ "sortnum": 1
+}

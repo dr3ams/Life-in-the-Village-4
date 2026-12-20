@@ -1,0 +1,17 @@
+{
+ "name": "Infusion de balai",
+ "icon": "enchanted:enchanted_broomstick",
+ "category": "enchanted:infusion",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Infusion de balai",
+   "text": "Imprègne un balai ordinaire du pouvoir de voler, ce qui permet à la sorcière ou au sorcier de le chevaucher.$(br2)Les commandes par défaut sont ZQSD, Espace/Ctrl gauche et C/V."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:infusion_broom"
+  }
+ ],
+ "read_by_default": true
+}

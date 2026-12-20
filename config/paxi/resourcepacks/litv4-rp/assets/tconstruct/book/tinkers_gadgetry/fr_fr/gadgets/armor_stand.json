@@ -1,0 +1,13 @@
+{
+ "title": "Porte-armures élégants",
+ "image": {
+  "file": "tconstruct:book/images/armor_stand.png",
+  "width": 140,
+  "height": 82
+ },
+ "text": [
+  {
+   "text": "En exploitant d'autres types de bois et d'os, j'ai inventé de nouveaux types de porte-armures."
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "Use /locate structure betterwitchhuts:witch_hut instead!": "Utilise plutôt /locate structure betterwitchhuts:witch_hut !",
+ "text.autoconfig.betterwitchhuts-fabric-1_20.option.general.disableVanillaWitchHuts": "Désactiver les huttes de sorcière classiques",
+ "text.autoconfig.betterwitchhuts-fabric-1_20.option.general.disableVanillaWitchHuts.@Tooltip": "Indique si les huttes de sorcière classiques doivent être désactivées.",
+ "text.autoconfig.betterwitchhuts-fabric-1_20.title": "YUNG's Better Witch Huts"
+}

@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:gilded",
+ "text": [
+  {
+   "text": "Échange 1 emplacement d'aptitude contre 2 emplacements d'amélioration."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Pas de niveau max",
+  "Nécessite 1 emplacement d'aptitude par niveau"
+ ]
+}

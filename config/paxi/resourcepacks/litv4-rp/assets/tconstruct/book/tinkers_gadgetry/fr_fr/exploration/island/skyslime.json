@@ -1,0 +1,13 @@
+{
+ "title": "Îles de céletslime",
+ "image": {
+  "file": "tconstruct:book/images/islands/skyslime.png",
+  "width": 180,
+  "height": 91
+ },
+ "text": [
+  {
+   "text": "Les îles de céletslime se trouvent autour de la surface, flottant au-dessus du terrain ou sur l'océan. La légende raconte que les céletslimes étaient des envahisseurs venus d'un autre royaume, même si aujourd'hui on les trouve surtout près de l'herbe de céletslime. Ce sont des experts de la forge de l'acier."
+  }
+ ]
+}

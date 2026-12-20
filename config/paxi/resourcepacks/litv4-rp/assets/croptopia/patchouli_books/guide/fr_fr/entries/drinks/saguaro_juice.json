@@ -1,0 +1,12 @@
+{
+ "name": "Jus de saguaro",
+ "icon": "croptopia:saguaro_juice",
+ "category": "croptopia:drinks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:saguaro_juice",
+   "text": "Recette du jus de saguaro."
+  }
+ ]
+}

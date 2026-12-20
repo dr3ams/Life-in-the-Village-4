@@ -1,0 +1,16 @@
+{
+ "name": "Indexeur de gènes",
+ "icon": "productivebees:gene_indexer",
+ "category": "productivebees:blocks",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "productivebees:gene_indexer",
+   "text": "Tu croules sous les échantillons de gènes ? Tu as des crampes à force de combiner des gènes ? Alors ce bloc est fait pour toi !"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Remplis ce très gros conteneur de tous les gènes qui traînent chez toi, actionne un interrupteur et regarde le petit indexeur de gènes automatique les combiner à ta place. Ce n'est peut-être pas la méthode la plus efficace... mais c'est automatique !$(br2)Nécessite un signal de redstone."
+  }
+ ]
+}

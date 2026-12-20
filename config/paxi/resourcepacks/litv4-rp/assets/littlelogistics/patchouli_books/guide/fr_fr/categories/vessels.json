@@ -1,0 +1,5 @@
+{
+ "name": "Bateaux",
+ "description": "Il existe deux types de bateaux : les barges (qui font toutes sortes de choses utiles) et les remorqueurs (qui tirent les barges). Si des bateaux se coincent, on peut les tirer avec des laisses ou à la canne à pêche. Pense à utiliser des $(l:vessel_corner_rail)guides d'angle$() dans les virages serrés pour éviter que les bateaux ne se coincent.",
+ "icon": "littlelogistics:tug"
+}

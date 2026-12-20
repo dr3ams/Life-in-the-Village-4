@@ -1,0 +1,17 @@
+{
+ "modifier_id": "tconstruct:blast_protection",
+ "text": [
+  {
+   "text": "Donne +10% de résistance contre les dégâts d'explosion, comme ceux des creepers ou du TNT. Plafonné à 80% sur tout l'ensemble, soit 8 niveaux."
+  },
+  {
+   "text": "Réduit de 15% le recul des explosions par niveau de la pièce de plus haut niveau.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Les niveaux peuvent être appliqués progressivement",
+  "Nécessite 1 emplacement de défense par niveau"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "name": "Chemin de Halage",
+ "icon": "littlelogistics:tug_route",
+ "category": "littlelogistics:items",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:tug_route",
+   "text": "Cet objet stocke un itinéraire pour le remorqueur. Quand il est placé dans l'emplacement d'itinéraire du remorqueur, celui-ci suit l'itinéraire dans l'ordre à partir du nœud 0."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Clic droit à n'importe quelle coordonnée pour ajouter un nœud à la fin de l'itinéraire du remorqueur (impossible d'en ajouter au milieu). Clic droit sur un nœud existant pour le retirer. Les nœuds sont indiqués par des faisceaux quand l'objet est tenu en main principale."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "name": "Goutte de chance",
+ "icon": "enchanted:drop_of_luck",
+ "category": "enchanted:cauldron",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La goutte de chance est un liquide qui augmente la chance de quiconque la boit, et qui peut servir dans les rites ou pour fabriquer des objets magiques. Elle sert surtout aux poupées et aux breuvages."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/drop_of_luck"
+  }
+ ],
+ "read_by_default": true
+}

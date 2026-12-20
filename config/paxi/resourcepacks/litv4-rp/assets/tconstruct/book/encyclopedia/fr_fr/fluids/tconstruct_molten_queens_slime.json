@@ -1,0 +1,11 @@
+{
+ "text": "Parfois, on veut juste faire exploser ses ennemis sans faire exploser son monde.",
+ "entity": [
+  "Explosion de puissance 1, +1 de puissance par niveau",
+  "Jusqu'à 3 de dégâts d'explosion par niveau"
+ ],
+ "block": [
+  "L'explosion ignore les blocs",
+  "L'explosion provoque des incendies"
+ ]
+}

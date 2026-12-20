@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:wings",
+ "text": [
+  {
+   "text": "Permet de planer en sautant en l'air. Abîme lentement le plastron pendant le vol plané."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 2 emplacements d'aptitude"
+ ]
+}

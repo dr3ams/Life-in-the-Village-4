@@ -1,0 +1,17 @@
+{
+ "modifier_id": "tconstruct:splashing",
+ "text": [
+  {
+   "text": "Draine un peu de fluide (généralement entre 10 mb et 50 mb) à l'interaction pour appliquer les effets spéciaux, comme le feu, des dégâts bonus ou des effets de potion, au bloc ou à l'entité ciblée. "
+  },
+  {
+   "text": "L'outil peut être rempli de fluide en interagissant avec un réservoir ou un drain en le tenant."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Pas de niveau max",
+  "Nécessite 1 emplacement d'aptitude",
+  "Se remplit en utilisant l'outil sur un réservoir de fluide"
+ ]
+}

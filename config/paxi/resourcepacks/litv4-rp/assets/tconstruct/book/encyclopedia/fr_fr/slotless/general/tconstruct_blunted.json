@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:blunted",
+ "text": [
+  {
+   "text": "Empêche l'outil d'effectuer des attaques de mêlée et effectue des interactions générales à la place."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Sans emplacement"
+ ]
+}

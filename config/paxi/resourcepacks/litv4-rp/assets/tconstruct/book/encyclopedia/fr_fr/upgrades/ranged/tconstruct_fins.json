@@ -1,0 +1,17 @@
+{
+ "modifier_id": "tconstruct:fins",
+ "text": [
+  {
+   "text": "Permet à l'outil lancé ou tiré par baliste, ainsi qu'au fluide craché par l'outil, de se déplacer à pleine vitesse sous l'eau au lieu de 60% de la vitesse."
+  },
+  {
+   "text": "Sur les arcs, n'affecte pas les flèches tirées. Les arcs n'en profitent que s'ils sont eux-mêmes le projectile."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'amélioration",
+  "Nécessite Lancer ou un arc à baliste"
+ ]
+}

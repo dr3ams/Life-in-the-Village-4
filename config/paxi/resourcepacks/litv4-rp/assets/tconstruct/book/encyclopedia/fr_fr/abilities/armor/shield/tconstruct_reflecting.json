@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:reflecting",
+ "text": [
+  {
+   "text": "Les projectiles sont renvoyés dans la direction de ton regard s'ils sont bloqués dans les 2 secondes suivant le déploiement du bouclier. Chaque niveau supplémentaire ajoute 2 secondes de renvoi."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Le premier niveau nécessite 1 emplacement d'aptitude",
+  "Les niveaux consécutifs nécessitent 1 emplacement d'aptitude",
+  "Maximum de 3 niveaux"
+ ]
+}

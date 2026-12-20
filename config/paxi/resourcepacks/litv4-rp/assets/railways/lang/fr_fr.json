@@ -1,0 +1,10 @@
+{
+ "block.create.railway_casing.tooltip": "BOÎTIER DE TRAIN",
+ "block.create.railway_casing.tooltip.behaviour1": "Te permet de choisir le _style de bogie_ que tu souhaites poser.",
+ "block.create.railway_casing.tooltip.condition1": "En maintenant Alt",
+ "block.create.railway_casing.tooltip.summary": "Avec la présence de _Steam n' Rails_, les bogies de train posés peuvent désormais être personnalisés.",
+ "block.create.track_station.tooltip": "GARE",
+ "block.create.track_station.tooltip.behaviour1": "_Assemble_ et _désassemble_ automatiquement les trains. Cependant, pour _donner_ une _clé_ au déployeur, on peut utiliser un entonnoir ou une trémie.",
+ "block.create.track_station.tooltip.condition1": "Au contact d'un déployeur tenant une clé",
+ "block.create.track_station.tooltip.summary": "Avec la présence de _Steam n' Rails_, des fonctionnalités supplémentaires ont été ajoutées."
+}

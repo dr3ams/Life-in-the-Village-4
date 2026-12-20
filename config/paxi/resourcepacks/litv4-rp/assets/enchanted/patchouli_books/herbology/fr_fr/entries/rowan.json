@@ -1,0 +1,29 @@
+{
+ "name": "Sorbier",
+ "icon": "enchanted:textures/block/rowan_sapling.png",
+ "category": "enchanted:mutated_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Le sorbier, ou sorbier des oiseleurs, petit arbre à feuilles caduques originaire d'Europe, a de nombreux usages en sorcellerie et en occultisme.$(br2)L'affinité magique du sorbier est rarement égalée par d'autres arbres, et on lui prête un pouvoir de protection contre les êtres malveillants.$(br2)$(bold)Obtention :$()$(br)Mutation de petites plantes."
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:rowan_sapling"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

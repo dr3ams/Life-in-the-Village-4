@@ -1,0 +1,12 @@
+{
+ "name": "Smoothie à la banane",
+ "icon": "croptopia:banana_smoothie",
+ "category": "croptopia:drinks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:banana_smoothie",
+   "text": "Recette des smoothies à la banane."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "name": "Craie rituelle",
+ "icon": "enchanted:ritual_chalk",
+ "category": "enchanted:performing_rites",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La craie rituelle est la forme de craie la plus simple de la magie des cercles ; elle est assez facile à obtenir et sert à de nombreux usages simples comme à des rites plus complexes."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:ritual_chalk"
+  }
+ ],
+ "read_by_default": true
+}

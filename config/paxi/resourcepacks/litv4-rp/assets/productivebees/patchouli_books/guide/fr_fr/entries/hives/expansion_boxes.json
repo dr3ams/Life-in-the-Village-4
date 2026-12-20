@@ -1,0 +1,71 @@
+{
+ "name": "Boîtes d'extension",
+ "icon": "productivebees:expansion_box_oak",
+ "category": "productivebees:hives",
+ "sortnum": 3,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les boîtes d'extension se fixent aux ruches avancées pour faire passer leur capacité de 3 à 5 abeilles. Elles se posent au-dessus ou à côté de la ruche. Chaque ruche ne peut avoir qu'une seule boîte d'extension."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "productivebees:boxes/expansion_box_oak"
+  },
+  {
+   "type": "multiblock",
+   "name": "Extension verticale",
+   "multiblock": {
+    "mapping": {
+     "H": "productivebees:advanced_oak_beehive[expanded=up]",
+     "E": "productivebees:expansion_box_oak[expanded=up]"
+    },
+    "pattern": [
+     [
+      "E"
+     ],
+     [
+      "H"
+     ],
+     [
+      "0"
+     ]
+    ],
+    "symmetrical": true,
+    "offset": [
+     0,
+     1,
+     0
+    ]
+   },
+   "enable_visualize": false
+  },
+  {
+   "type": "multiblock",
+   "name": "Extension horizontale",
+   "multiblock": {
+    "mapping": {
+     "H": "productivebees:advanced_oak_beehive[expanded=left]",
+     "E": "productivebees:expansion_box_oak[expanded=left]"
+    },
+    "pattern": [
+     [
+      "H",
+      "E"
+     ],
+     [
+      "0",
+      " "
+     ]
+    ],
+    "symmetrical": true,
+    "offset": [
+     0,
+     1,
+     0
+    ]
+   },
+   "enable_visualize": false
+  }
+ ]
+}

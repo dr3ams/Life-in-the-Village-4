@@ -1,0 +1,19 @@
+{
+ "tool": "tconstruct:shuriken",
+ "text": [
+  {
+   "text": "Les shurikens sont des munitions rapides à usage unique, qui se lancent sans autre outil."
+  },
+  {
+   "text": "Ils sont faciles à utiliser, mais leur potentiel est limité.",
+   "paragraph": true
+  }
+ ],
+ "properties": [
+  "1,5 de vélocité",
+  "1,5 de dégâts de projectile",
+  "200% de multiplicateur de dégâts",
+  "0,75 de précision",
+  "2 traits de tête"
+ ]
+}

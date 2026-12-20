@@ -1,0 +1,17 @@
+{
+ "name": "Mutandis extrême",
+ "icon": "enchanted:mutandis_extremis",
+ "category": "enchanted:mutated_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Le mutandis extrême, une forme renforcée du mutandis, peut faire muter les plantes à plusieurs stades comme le cactus, la canne à sucre et le blé. Il fait aussi tout ce que fait le mutandis normal.$(br2)$(br2)$(br)$(bold)Obtention :$()$(br)Se prépare dans un chaudron."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/mutandis_extremis"
+  }
+ ],
+ "read_by_default": false,
+ "priority": true
+}

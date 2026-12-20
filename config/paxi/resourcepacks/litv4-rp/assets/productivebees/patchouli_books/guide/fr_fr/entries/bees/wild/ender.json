@@ -1,0 +1,19 @@
+{
+ "name": "Abeille de l'Ender",
+ "icon": "minecraft:ender_pearl",
+ "read_by_default": true,
+ "category": "productivebees:bees_wild",
+ "flag": "productivebees:ender",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille de l'Ender",
+   "text": "Vit dans les nids en pierre de l'End sur les îles de l'End. Les abeilles de l'Ender préfèrent polliniser la flore locale, les plantes de chorus.",
+   "anchor": "ender"
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:configurable_bee{type:'productivebees:ender'}"
+  }
+ ]
+}

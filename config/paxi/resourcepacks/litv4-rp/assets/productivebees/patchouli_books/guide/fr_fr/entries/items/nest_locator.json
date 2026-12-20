@@ -1,0 +1,16 @@
+{
+ "name": "Localisateur de nids",
+ "icon": "productivebees:nest_locator",
+ "category": "productivebees:items",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "productivebees:nest_locator",
+   "text": "Capte le faible bourdonnement des nids proches. Fais un clic droit accroupi avec le localisateur sur un nid, ou sur un bloc du type de nid que tu veux trouver. Si tu cherches un nid en sable, tu peux faire un clic droit sur un nid en sable ou sur un bloc de sable. Un nouveau clic droit localisera les nids de ce type à proximité."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "productivebees:nest_locator"
+  }
+ ]
+}

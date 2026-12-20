@@ -1,0 +1,17 @@
+{
+ "name": "Protection vaudou",
+ "icon": "enchanted:voodoo_protection_poppet",
+ "category": "enchanted:infusing_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Une poupée de protection vaudou, comme son nom l'indique, protège le bénéficiaire des poupées vaudou.$(br2)$(bold)Robuste$() Une utilisation supplémentaire.$(br)$(bold)Imprégnée$() Punit ton agresseur."
+  },
+  {
+   "type": "enchanted:spinning_wheel_recipe",
+   "recipe": "enchanted:spinning/voodoo_protection_poppet"
+  }
+ ],
+ "read_by_default": true,
+ "priority": false
+}

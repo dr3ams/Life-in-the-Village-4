@@ -1,0 +1,16 @@
+{
+ "name": "Huile du hasard",
+ "icon": "enchanted:happenstance_oil",
+ "category": "enchanted:kettle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "On dit que l'huile du hasard permet aux sorcières de scruter l'avenir ; c'est pourquoi elle sert à imprégner les boules de cristal.$(br2)La boire donne brièvement la vision nocturne."
+  },
+  {
+   "type": "enchanted:kettle_recipe",
+   "recipe": "enchanted:kettle/happenstance_oil"
+  }
+ ],
+ "read_by_default": true
+}

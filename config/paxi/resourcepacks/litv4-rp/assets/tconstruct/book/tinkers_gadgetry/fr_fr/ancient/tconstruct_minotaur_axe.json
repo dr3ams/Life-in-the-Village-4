@@ -1,0 +1,15 @@
+{
+ "tool": "tconstruct:minotaur_axe",
+ "text": [
+  {
+   "text": "La hache du minotaure est une arme spéciale qui augmente les dégâts en attaquant en sprintant. On la trouve dans les mains des minotaures des labyrinthes."
+  }
+ ],
+ "properties": [
+  "Dégâts élevés",
+  "Faible vitesse d'attaque",
+  "Dégâts de charge bonus",
+  "3 emplacements d'amélioration",
+  "1 emplacement d'aptitude"
+ ]
+}

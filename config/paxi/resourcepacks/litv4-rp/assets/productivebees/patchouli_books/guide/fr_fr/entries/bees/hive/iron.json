@@ -1,0 +1,19 @@
+{
+ "name": "Abeille de fer",
+ "icon": "minecraft:iron_ingot",
+ "read_by_default": true,
+ "category": "productivebees:bees_hive",
+ "flag": "productivebees:iron",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille de fer",
+   "text": "Obtenue en croisant une $(l:bees/wild/crystalline)abeille cristalline$(/l) et une $(l:bees/solitary/ashy_mining)abeille minière cendrée$(/l).",
+   "anchor": "iron"
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:configurable_bee{type:'productivebees:iron'}"
+  }
+ ]
+}

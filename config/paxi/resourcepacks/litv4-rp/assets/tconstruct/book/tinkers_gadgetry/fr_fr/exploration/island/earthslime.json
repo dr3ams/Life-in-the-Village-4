@@ -1,0 +1,13 @@
+{
+ "title": "Îles de mondeslime",
+ "image": {
+  "file": "tconstruct:book/images/islands/earthslime.png",
+  "width": 180,
+  "height": 84
+ },
+ "text": [
+  {
+   "text": "Les îles de mondeslime se trouvent parfois dans les océans de la surface, et paraissent moins étranges que leurs cousines de céletslime. Elles ne sont pas le seul moyen de trouver la variante verte courante du slime, mais l'herbe les fait apparaître bien plus souvent."
+  }
+ ]
+}

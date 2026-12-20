@@ -1,0 +1,17 @@
+{
+ "name": "Vide",
+ "icon": "enchanted:void_poppet",
+ "category": "enchanted:infusing_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les poupées du vide protègent le bénéficiaire de la mort par les dégâts du vide (hors du monde) et le téléportent très haut dans le ciel.$(br2)$(bold)Robuste$() Une utilisation supplémentaire.$(br)$(bold)Imprégnée$() Accorde 7,5 secondes de résistance aux chutes."
+  },
+  {
+   "type": "enchanted:spinning_wheel_recipe",
+   "recipe": "enchanted:spinning/void_poppet"
+  }
+ ],
+ "read_by_default": true,
+ "priority": false
+}

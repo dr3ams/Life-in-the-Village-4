@@ -1,0 +1,12 @@
+{
+ "name": "Tarte aux pommes",
+ "icon": "croptopia:apple_pie",
+ "category": "croptopia:desserts",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:apple_pie",
+   "text": "Recette de la tarte aux pommes."
+  }
+ ]
+}

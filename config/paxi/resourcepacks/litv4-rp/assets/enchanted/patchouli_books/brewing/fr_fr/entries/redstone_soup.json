@@ -1,0 +1,16 @@
+{
+ "name": "Soupe de redstone",
+ "icon": "enchanted:redstone_soup",
+ "category": "enchanted:kettle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La soupe de redstone sert de base à d'autres infusions et breuvages et semble n'avoir presque aucun autre effet. $(br2)En boire peut augmenter ta santé pendant un court moment."
+  },
+  {
+   "type": "enchanted:kettle_recipe",
+   "recipe": "enchanted:kettle/redstone_soup"
+  }
+ ],
+ "read_by_default": true
+}

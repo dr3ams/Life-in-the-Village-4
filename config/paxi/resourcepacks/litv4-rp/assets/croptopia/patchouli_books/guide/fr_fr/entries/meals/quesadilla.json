@@ -1,0 +1,12 @@
+{
+ "name": "Quesadille",
+ "icon": "croptopia:quesadilla",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:quesadilla",
+   "text": "Guide de la recette."
+  }
+ ]
+}

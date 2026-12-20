@@ -1,0 +1,5 @@
+{
+ "subtitle.cucumber.watering_can": "Arrosoir",
+ "tooltip.cucumber.failed_to_load_nbt": "Échec du chargement du NBT",
+ "tooltip.cucumber.fluid_tags": "Tags de fluide :"
+}

@@ -1,0 +1,10 @@
+{
+ "components": [
+  {
+   "type": "patchouli:text",
+   "text": "Bonjour, ceci est un test du système de modèles !",
+   "x": 20,
+   "y": 30
+  }
+ ]
+}

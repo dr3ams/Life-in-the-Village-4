@@ -1,0 +1,17 @@
+{
+ "name": "Poupées robustes",
+ "icon": "enchanted:sturdy_poppet",
+ "category": "enchanted:creating_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La poupée robuste est une version améliorée de la poupée qui permet d'utiliser la figurine deux fois. Elle peut remplacer une poupée normale dans un rouet.$(br2)Les poupées robustes n'ont aucun risque d'échec."
+  },
+  {
+   "type": "enchanted:spinning_wheel_recipe",
+   "recipe": "enchanted:spinning/sturdy_poppet"
+  }
+ ],
+ "read_by_default": false,
+ "priority": false
+}

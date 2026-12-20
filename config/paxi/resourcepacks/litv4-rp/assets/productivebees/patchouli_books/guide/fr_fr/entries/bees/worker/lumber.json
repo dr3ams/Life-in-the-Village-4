@@ -1,0 +1,18 @@
+{
+ "name": "Abeille bûcheronne",
+ "icon": "minecraft:wooden_axe",
+ "read_by_default": true,
+ "sortnum": 3,
+ "category": "productivebees:bees_worker",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille bûcheronne",
+   "text": "Grignote le bois à proximité et rapporte des copeaux de bois dans sa ruche. Les copeaux de bois se fabriquent en bûches."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:lumber_bee"
+  }
+ ]
+}

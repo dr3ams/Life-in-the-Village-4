@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:frost_walker",
+ "text": [
+  {
+   "text": "Gèle l'eau sur laquelle tu marches. Zone d'effet augmentée par Étendu."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "name": "Ail",
+ "icon": "enchanted:textures/item/garlic.png",
+ "category": "enchanted:common_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "L'ail, espèce de plante à bulbe à fleurs du genre Allium, est surtout connu pour son usage comme assaisonnement dans de nombreuses cuisines. $(br2)Un usage moins connu de cette plante est d'être un puissant répulsif contre les êtres vampiriques.$(br2)$(bold)Obtention :$()$(br)Peut être lâché par les hautes herbes"
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:garlic[age=4]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

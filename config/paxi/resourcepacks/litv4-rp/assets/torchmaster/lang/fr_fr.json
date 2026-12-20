@@ -1,0 +1,4 @@
+{
+ "torchmaster.torch_volume.on_hide": "Affichage de la portée de Torchmaster désactivé",
+ "torchmaster.torch_volume.on_show": "Affichage de la portée de Torchmaster activé - Maj + clic droit à mains nues pour le désactiver"
+}

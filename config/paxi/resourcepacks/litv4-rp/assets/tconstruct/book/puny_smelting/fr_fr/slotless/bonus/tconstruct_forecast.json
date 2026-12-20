@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:forecast",
+ "text": [
+  {
+   "text": "Le rêve des mineurs : transformer tes blocs de minerai en emplacements d'amélioration."
+  }
+ ],
+ "effects": [
+  "Ajoute un emplacement d'amélioration",
+  "Un seul niveau",
+  "Sans emplacement"
+ ]
+}

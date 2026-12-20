@@ -1,0 +1,19 @@
+{
+ "name": "Abeille de prismarine",
+ "icon": "minecraft:prismarine_shard",
+ "read_by_default": true,
+ "category": "productivebees:bees_hive",
+ "flag": "productivebees:prismarine",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille de prismarine",
+   "text": "S'obtient en pêchant dans un biome océanique.",
+   "anchor": "prismarine"
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:configurable_bee{type:'productivebees:prismarine'}"
+  }
+ ]
+}

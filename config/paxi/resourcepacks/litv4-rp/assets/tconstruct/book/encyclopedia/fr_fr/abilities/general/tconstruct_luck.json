@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:luck",
+ "text": [
+  {
+   "text": "Augmente les taux de butin des blocs (sur les outils de récolte), des monstres (sur les armes de mêlée) et de la pêche (sur les cannes à pêche). La chance nécessite une recette différente à chaque niveau, appliquée dans l'ordre."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 3 niveaux",
+  "Le premier niveau nécessite 1 emplacement d'aptitude",
+  "Les deuxième et troisième niveaux n'utilisent aucun emplacement"
+ ]
+}

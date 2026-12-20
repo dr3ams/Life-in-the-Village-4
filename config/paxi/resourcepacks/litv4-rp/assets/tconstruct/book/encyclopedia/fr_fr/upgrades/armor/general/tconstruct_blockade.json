@@ -1,0 +1,15 @@
+{
+ "modifier_id": "tconstruct:blockade",
+ "text": [
+  {
+   "text": "Augmente de +100% par niveau la quantité de blocage de base de l'outil, jusqu'à un maximum de +300% au niveau 3."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Les niveaux peuvent être appliqués progressivement",
+  "Maximum de 3 niveaux",
+  "Nécessite 1 emplacement d'amélioration par niveau",
+  "Nécessite le blocage ou la parade"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "flightlib.subtitle.whoosh": "Le jetpack siffle",
+ "key.jetpack.toggle_active.description": "Activer/désactiver le moteur du jetpack",
+ "key.jetpack.toggle_hover.description": "Activer/désactiver le vol stationnaire",
+ "message.flightlib.control.off": "désactivé",
+ "message.flightlib.control.on": "activé",
+ "message.flightlib.control.toggle_active": "Moteur du jetpack : %s",
+ "message.flightlib.control.toggle_hover": "Mode vol stationnaire du jetpack : %s",
+ "overlay.flightlib.control.toggle_active": "Actif",
+ "overlay.flightlib.control.toggle_hover": "Stationnaire"
+}

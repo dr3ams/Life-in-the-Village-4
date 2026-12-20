@@ -1,0 +1,18 @@
+{
+ "name": "Souffle de la Déesse",
+ "icon": "enchanted:breath_of_the_goddess",
+ "category": "enchanted:collecting_fumes",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Le bouleau est un arbre de guérison et de protection. À cause de son apparence argentée, on l'appelle parfois « la Dame blanche des bois » et on l'associe à la déesse Brigid."
+  },
+  {
+   "type": "enchanted:witch_oven_recipe_single",
+   "recipe": "enchanted:byproduct/breath_of_the_goddess_birch_sapling",
+   "itemIn": "minecraft:birch_sapling",
+   "resultItem": "enchanted:wood_ash"
+  }
+ ],
+ "read_by_default": true
+}

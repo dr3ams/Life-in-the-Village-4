@@ -1,0 +1,11 @@
+{
+ "text": "Le scorieslime coule dans le mauvais sens, et son explosion va dans le mauvais sens.",
+ "entity": [
+  "Explosion de puissance 1, +1 de puissance par niveau",
+  "Jusqu'à 3 de dégâts d'explosion par niveau",
+  "Recul d'explosion inversé"
+ ],
+ "block": [
+  "L'explosion casse les blocs"
+ ]
+}

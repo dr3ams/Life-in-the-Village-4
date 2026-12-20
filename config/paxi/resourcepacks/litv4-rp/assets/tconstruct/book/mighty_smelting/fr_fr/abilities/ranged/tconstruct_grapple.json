@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:grapple",
+ "text": [
+  {
+   "text": "GRAPPIN !"
+  }
+ ],
+ "effects": [
+  "Permet de te tirer vers les blocs accrochés",
+  "L'hameçon peut aussi se planter dans les murs",
+  "Un seul niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

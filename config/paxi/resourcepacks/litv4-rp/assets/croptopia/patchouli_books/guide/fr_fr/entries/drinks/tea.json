@@ -1,0 +1,12 @@
+{
+ "name": "Thé",
+ "icon": "croptopia:tea",
+ "category": "croptopia:drinks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:shaped_tea",
+   "text": "Recette du thé."
+  }
+ ]
+}

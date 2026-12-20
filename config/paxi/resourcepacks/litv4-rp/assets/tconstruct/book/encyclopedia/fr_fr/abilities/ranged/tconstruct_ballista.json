@@ -1,0 +1,17 @@
+{
+ "modifier_id": "tconstruct:ballista",
+ "text": [
+  {
+   "text": "Permet à l'arc de tirer des armes de mêlée depuis l'autre main ou le carquois. Tirer une arme de mêlée cause 3 de dégâts."
+  },
+  {
+   "text": "Les armes de mêlée tirées ignorent la puissance du projectile au profit de leurs dégâts de mêlée. La vélocité de l'arc augmente les dégâts, et la vitesse d'attaque de l'outil réduit la vitesse de déplacement.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Un seul niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

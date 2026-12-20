@@ -1,0 +1,16 @@
+{
+ "tool": "tconstruct:slime_helmet",
+ "text": [
+  {
+   "text": "Le casque-slime est un casque qui copie les aptitudes des monstres. Il se fabrique en versant du slime sur une tête de monstre, le type de tête déterminant les effets."
+  }
+ ],
+ "properties": [
+  "Faible défense",
+  "3 emplacements d'amélioration",
+  "0 emplacement de défense",
+  "2 emplacements d'aptitude",
+  "Traits du slime et du crâne",
+  "Déguisement de monstre"
+ ]
+}

@@ -1,0 +1,5 @@
+{
+ "command.flib.help.config": "Les configurations se trouvent dans ",
+ "command.flib.help.info": "Voici la commande du coremod FutureLibrary. Ce mod apporte de nombreuses fonctions Java pour soutenir d'autres mods, ainsi que des sous-commandes pour des projets comme les modpacks",
+ "command.flib.help.perms": "Il faut les permissions d'opérateur pour utiliser les autres sous-commandes"
+}

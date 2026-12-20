@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:channeling",
+ "text": [
+  {
+   "text": "Comme Mjölnir !"
+  }
+ ],
+ "effects": [
+  "Ajoute une chance que la foudre frappe les projectiles selon la météo",
+  "Un seul niveau",
+  "Nécessite 1 emplacement d'aptitude",
+  "Nécessite Lancer, Pêche ou un arc à baliste"
+ ]
+}

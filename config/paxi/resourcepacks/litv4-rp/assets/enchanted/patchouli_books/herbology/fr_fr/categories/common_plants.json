@@ -1,0 +1,6 @@
+{
+ "name": "Plantes magiques courantes",
+ "description": "Cette section détaille les plantes courantes qui n'exigent ni mutation ni magie pour être obtenues.",
+ "icon": "enchanted:textures/item/belladonna_flower.png",
+ "sortnum": 0
+}

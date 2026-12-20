@@ -1,0 +1,15 @@
+{
+ "block.iron_ender_chests.copper_ender_chest": "Coffre de l'Ender en cuivre",
+ "block.iron_ender_chests.diamond_ender_chest": "Coffre de l'Ender en diamant",
+ "block.iron_ender_chests.emerald_ender_chest": "Coffre de l'Ender en émeraude",
+ "block.iron_ender_chests.gold_ender_chest": "Coffre de l'Ender en or",
+ "block.iron_ender_chests.iron_ender_chest": "Coffre de l'Ender en fer",
+ "block.iron_ender_chests.lapis_ender_chest": "Coffre de l'Ender en lapis-lazuli",
+ "block.iron_ender_chests.netherite_ender_chest": "Coffre de l'Ender en netherite",
+ "block.iron_ender_chests.redstone_ender_chest": "Coffre de l'Ender en redstone",
+ "itemGroup.iron_ender_chests.iron_ender_chests": "Coffres de l'Ender en fer",
+ "tooltip.iron_ender_chests.fire_resistant": "Résistant au feu",
+ "tooltip.iron_ender_chests.five_rows": "Cinq rangées",
+ "tooltip.iron_ender_chests.four_rows": "Quatre rangées",
+ "tooltip.iron_ender_chests.six_rows": "Six rangées"
+}

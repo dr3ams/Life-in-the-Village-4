@@ -1,0 +1,104 @@
+{
+ "name": "Accessoires d'animaux",
+ "icon": "cosmeticarmoursmod:bunny_ears_grey_helmet",
+ "category": "cosmeticarmoursmod:crown_category",
+ "sortnum": 4,
+ "read_by_default": "true",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Accessoires d'animaux",
+   "text": "Les accessoires d'animaux te permettent de donner à ton personnage des traits plus animaux !$(br2)Tous les accessoires existent en $(#E58F30)orange$(), $(#F2ACA5)rose$(), $(#AAAAAA)blanc$(), $(#7B7E80)gris$(), $(#241F33)noir$() et $(#5E422D)marron$() ! Il suffit de changer la couleur de la laine utilisée !$(br2)(Les accessoires $(#7B7E80)gris$() utilisent de la laine $(#7B7E80)gris clair$() dans leurs recettes !)"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Accessoires d'animaux",
+   "anchor": "animal_accessories",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/foxpic.png"
+   ],
+   "border": "true",
+   "text": "Certaines apparences de joueur s'accordent très bien avec ceux-ci !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Accessoires de chat",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/animals/cataccessory1.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/cataccessory2.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/cataccessory3.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/cataccessory4.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/cataccessory5.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/cataccessory6.png"
+   ],
+   "border": "true",
+   "text": "Prends l'air d'un chat !$(br)Disponible en $(l:cosmeticarmoursmod:animal_entry#animal_accessories)6 couleurs$() !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Accessoires de chat",
+   "recipe": "cosmeticarmoursmod:orange_cat_ears_rec",
+   "recipe2": "cosmeticarmoursmod:orange_cat_tail_rec"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Accessoires de chiot",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/animals/puppyaccessory1.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/puppyaccessory2.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/puppyaccessory3.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/puppyaccessory4.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/puppyaccessory5.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/puppyaccessory6.png"
+   ],
+   "border": "true",
+   "text": "Prends l'air d'un chiot !$(br)Disponible en $(l:cosmeticarmoursmod:animal_entry#animal_accessories)6 couleurs$() !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Accessoires de chiot",
+   "recipe": "cosmeticarmoursmod:dog_ears_orange_rec",
+   "recipe2": "cosmeticarmoursmod:orange_dog_tail_rec"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Accessoires de lapin",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/animals/bunnyaccessory1.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/bunnyaccessory2.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/bunnyaccessory3.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/bunnyaccessory4.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/bunnyaccessory5.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/bunnyaccessory6.png"
+   ],
+   "border": "true",
+   "text": "Prends l'air d'un lapin !$(br)Disponible en $(l:cosmeticarmoursmod:animal_entry#animal_accessories)6 couleurs$() !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Accessoires de lapin",
+   "recipe": "cosmeticarmoursmod:orange_bunny_ears_rec",
+   "recipe2": "cosmeticarmoursmod:orange_bunny_tail_rec"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Accessoires de renard",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/animals/foxaccessory1.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/foxaccessory2.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/foxaccessory3.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/foxaccessory4.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/foxaccessory5.png",
+    "cosmeticarmoursmod:textures/gui/entries/animals/foxaccessory6.png"
+   ],
+   "border": "true",
+   "text": "Prends l'air d'un renard !$(br)Disponible en $(l:cosmeticarmoursmod:animal_entry#animal_accessories)6 couleurs$() !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Accessoires de renard",
+   "recipe": "cosmeticarmoursmod:orange_fox_ears_rec",
+   "recipe2": "cosmeticarmoursmod:orange_fox_tail_rec"
+  }
+ ]
+}

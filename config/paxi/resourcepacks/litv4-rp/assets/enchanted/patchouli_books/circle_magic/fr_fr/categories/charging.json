@@ -1,0 +1,6 @@
+{
+ "name": "Rites de charge",
+ "description": "Alimenter un objet imprégné grâce à la magie s'appelle la charge. Cela fonctionne sur les joueurs, les créatures et les objets inanimés.",
+ "icon": "enchanted:attuned_stone_charged",
+ "sortnum": 0
+}

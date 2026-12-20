@@ -1,0 +1,35 @@
+{
+ "name": "Protection",
+ "icon": "minecraft:shield",
+ "category": "enchanted:creature",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Protection",
+   "text": "Invoque un dôme infranchissable que seuls les joueurs qui s'accroupissent peuvent traverser. $(br2)Une waystone liée ou sanglante peut servir à viser un autre endroit. $(br2)Demande 4 de puissance supplémentaire par tick."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:protection"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Protection (grande)",
+   "text": "Invoque un dôme infranchissable que seuls les joueurs qui s'accroupissent peuvent traverser. $(br2)Une waystone liée ou sanglante peut servir à viser un autre endroit.  $(br2)Demande 6 de puissance supplémentaire par tick."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:protection_large"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Protection (temporaire)",
+   "text": "Invoque un dôme que rien ne peut traverser pendant 60 secondes. $(br2)Une waystone liée ou sanglante peut servir à viser un autre endroit. "
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:protection_temporary"
+  }
+ ],
+ "read_by_default": true
+}

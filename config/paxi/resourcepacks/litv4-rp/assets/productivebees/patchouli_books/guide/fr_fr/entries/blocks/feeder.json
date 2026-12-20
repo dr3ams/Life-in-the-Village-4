@@ -1,0 +1,20 @@
+{
+ "name": "Dalle d'alimentation",
+ "icon": "productivebees:feeder",
+ "category": "productivebees:blocks",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "productivebees:feeder",
+   "text": "Peut servir de point de collecte pour nourrir les abeilles. Contient 3 blocs. Quand des abeilles bûcheronnes ou de carrière s'y nourrissent, elle produit à partir d'un objet au hasard parmi ceux qu'elle contient."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Les dalles d'alimentation peuvent être gorgées de miel, offrant aux abeilles un excellent endroit pour se tremper les pattes et récupérer d'une longue journée de travail, c'est-à-dire qu'elles leur donnent de la régénération."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Comme une $(l:items/upgrades#simulator)ruche simulée$(/l) n'a qu'une position de bloc de fleur, les dalles d'alimentation s'y marient très bien et permettent d'avoir jusqu'à 3 abeilles différentes qui travaillent dans la ruche."
+  }
+ ]
+}

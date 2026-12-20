@@ -1,0 +1,18 @@
+{
+ "name": "Poupées",
+ "icon": "enchanted:poppet",
+ "category": "enchanted:creating_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Une poupée est une figurine faite pour représenter une autre personne. On peut ensuite l'entrelacer avec des objets magiques pour lui donner un effet, avant de la lier à un joueur en l'utilisant avec un kit de prélèvement dans l'autre main.$(br2)$(bold)Les poupées de base ont 30 % de chances d'échouer.$()"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:poppet"
+  }
+ ],
+ "read_by_default": false,
+ "priority": false,
+ "sortnum": -1
+}

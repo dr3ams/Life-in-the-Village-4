@@ -1,0 +1,15 @@
+{
+ "modifier_id": "tconstruct:returning",
+ "text": [
+  {
+   "text": "Comme Mjölnir !"
+  }
+ ],
+ "effects": [
+  "Fait revenir l'outil lancé après un court instant",
+  "Les niveaux supérieurs reviennent plus vite",
+  "Nécessite 1 emplacement d'aptitude pour le premier niveau",
+  "Les niveaux supérieurs nécessitent 1 emplacement d'amélioration",
+  "Nécessite Lancer ou un arc à baliste"
+ ]
+}

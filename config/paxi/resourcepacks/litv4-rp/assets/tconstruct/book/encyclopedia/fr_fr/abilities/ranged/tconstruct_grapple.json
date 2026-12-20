@@ -1,0 +1,17 @@
+{
+ "modifier_id": "tconstruct:grapple",
+ "text": [
+  {
+   "text": "Transforme la canne à pêche en grappin, te permettant de te tirer vers le bloc où atterrit ton hameçon. Permet à l'hameçon de se planter sur le côté des blocs."
+  },
+  {
+   "text": "La vitesse du grappin est plus grande quand tu es loin de l'hameçon au moment de le remonter.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Un seul niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "name": "Abeille d'or",
+ "icon": "minecraft:gold_ingot",
+ "read_by_default": true,
+ "category": "productivebees:bees_hive",
+ "flag": "productivebees:gold",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille d'or",
+   "text": "Obtenue en croisant une $(l:bees/wild/crystalline)abeille cristalline$(/l) et une $(l:bees/solitary/mason)abeille maçonne$(/l).",
+   "anchor": "gold"
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:configurable_bee{type:'productivebees:gold'}"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "name": "Quais de bateaux",
+ "icon": "littlelogistics:tug_dock",
+ "category": "littlelogistics:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Il existe deux blocs de quai : barge et remorqueur. Le bloc de remorqueur doit toujours être présent pour que les quais de barge fonctionnent. La texture du dessus du quai de remorqueur doit être alignée avec les quais de barge, formant une ligne continue de quais. Les quais ne transfèrent rien eux-mêmes, mais indiquent au remorqueur s'il y a des choses à transférer et s'il doit attendre. Sinon, on peut forcer le remorqueur à attendre avec un signal de redstone."
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Quai de Remorqueur",
+   "recipe": "littlelogistics:tug_dock",
+   "text": "Le quai de remorqueur ne peut qu'insérer dans le remorqueur (mode orange/sortie) ; place un entonnoir au-dessus du quai pour insérer. Maj + clic droit sur le quai de remorqueur pour inverser sa direction. Voir la page suivante pour le quai de barge >>>"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Quai de Barge",
+   "recipe": "littlelogistics:barge_dock",
+   "text": "Les quais de barge peuvent gérer à la fois la sortie (mode orange) et l'entrée (mode bleu) depuis/vers les barges ; Maj + clic droit pour changer de mode. Place un entonnoir sous le passage de la barge pour extraire les ressources."
+  }
+ ]
+}

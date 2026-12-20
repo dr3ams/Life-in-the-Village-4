@@ -1,0 +1,12 @@
+{
+ "name": "Chambre de reproduction",
+ "icon": "productivebees:breeding_chamber",
+ "category": "productivebees:blocks",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "productivebees:breeding_chamber",
+   "text": "Cette machine te permet de faire se reproduire des abeilles dans un environnement sûr. Fournis-lui les deux abeilles parentes, leurs objets de reproduction respectifs, de l'énergie et des cages vides pour la descendance. Tu peux accélérer le processus avec des améliorations de vitesse."
+  }
+ ]
+}

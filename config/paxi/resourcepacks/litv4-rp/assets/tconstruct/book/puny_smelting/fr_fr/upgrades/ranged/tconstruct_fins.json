@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:fins",
+ "text": [
+  {
+   "text": "Transforme ton épée en poisson. Un espadon ?"
+  }
+ ],
+ "effects": [
+  "Permet à l'outil lancé ou au fluide craché de se déplacer librement sous l'eau",
+  "Un seul niveau",
+  "Nécessite 1 emplacement d'amélioration",
+  "Nécessite Lancer ou un arc à baliste"
+ ]
+}

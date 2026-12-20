@@ -1,0 +1,26 @@
+{
+ "name": "Ruches avancées",
+ "icon": "productivebees:advanced_oak_beehive",
+ "category": "productivebees:hives",
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "productivebees:advanced_oak_beehive",
+   "text": "Productive Bees étend la ruche vanilla avec la ruche avancée. Contrairement à la ruche vanilla, la ruche avancée n'a pas besoin d'un feu de camp à proximité pour être récoltée : on peut la casser et la déplacer avec les abeilles dedans, sans Toucher de soie."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "productivebees:hives/advanced_oak_beehive",
+   "text": "Il existe de nombreuses variantes de ruches avancées, selon les autres bois disponibles dans ton pack."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Les ruches avancées ont une interface qui montre les abeilles actuellement à l'intérieur et permet de retirer les ressources produites. Elles peuvent être améliorées avec une $(l:hives/expansion_boxes)boîte d'extension$(/l). Ajouter une $(l:hives/expansion_boxes)boîte d'extension$(/l) fait passer la capacité de 3 à 5 abeilles et permet d'installer des $(l:items/upgrades)améliorations$(/l)."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Si tu en as assez d'attendre que les abeilles finissent leur travail et sortent de la ruche, tu peux taper la ruche ou le nid avec un bâton pour les faire sortir, en perdant toute la progression de production. Cela ne marche que si les abeilles peuvent sortir sans danger."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "modifier_id": "tconstruct:sleeves",
+ "text": [
+  {
+   "text": "Des shurikens cachés, le classique de l'astuce ninja."
+  }
+ ],
+ "effects": [
+  "Lance des objets à main vide en interagissant",
+  "Accroupis-toi pour changer l'objet sélectionné",
+  "Clic droit sur le plastron dans l'inventaire pour y accéder",
+  "Plusieurs niveaux, chacun ajoutant des emplacements",
+  "Nécessite 1 emplacement d'amélioration par niveau"
+ ]
+}

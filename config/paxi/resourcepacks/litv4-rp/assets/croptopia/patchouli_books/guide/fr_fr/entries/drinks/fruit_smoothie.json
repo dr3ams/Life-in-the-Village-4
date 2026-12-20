@@ -1,0 +1,12 @@
+{
+ "name": "Smoothie aux fruits",
+ "icon": "croptopia:fruit_smoothie",
+ "category": "croptopia:drinks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:fruit_smoothie",
+   "text": "Recette d'un smoothie aux fruits."
+  }
+ ]
+}

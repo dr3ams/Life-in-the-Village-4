@@ -1,0 +1,16 @@
+{
+ "name": "Pierre accordée",
+ "icon": "enchanted:attuned_stone",
+ "category": "enchanted:crafting_materials",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La pierre accordée est un diamant modifié pour avoir une plus grande affinité magique. Elle peut être chargée pour servir de réservoir portable de puissance d'autel, ce qui permet de lancer de la magie des cercles sans autel à proximité ; elle entre aussi dans la fabrication de nombreux outils magiques."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:attuned_stone"
+  }
+ ],
+ "read_by_default": true
+}

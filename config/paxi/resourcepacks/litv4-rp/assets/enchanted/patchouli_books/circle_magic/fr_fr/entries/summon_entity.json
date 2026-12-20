@@ -1,0 +1,17 @@
+{
+ "name": "Convocation d'entité",
+ "icon": "minecraft:ender_eye",
+ "category": "enchanted:transposition",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Convocation d'entité",
+   "text": "Convoque l'être marqué d'un échantillon, qui se téléporte jusqu'au cercle d'incantation. Fort risque d'échec contre les chasseurs de sorcières. $(br2)Les entités non chargées ou disparues ne peuvent pas être convoquées."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:summon_entity"
+  }
+ ],
+ "read_by_default": true
+}

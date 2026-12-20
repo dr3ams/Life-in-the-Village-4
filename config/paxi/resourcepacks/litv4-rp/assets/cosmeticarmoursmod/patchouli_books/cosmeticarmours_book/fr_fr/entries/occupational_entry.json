@@ -1,0 +1,432 @@
+{
+ "name": "Armures de métier",
+ "icon": "cosmeticarmoursmod:straw_hat_helmet",
+ "category": "cosmeticarmoursmod:crown_category",
+ "sortnum": 5,
+ "read_by_default": "true",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Armures de métier",
+   "text": "Ces armures sont parfaites pour le jeu de rôle !$(br2)Chacune est conçue sur le thème d'une activité ou d'un métier, et elles sont jolies en plus !$(br2)Les recettes sont affichées sur les pages suivantes !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Armures de métier",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/occupational/fishpic.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Agricole",
+   "anchor": "agricultural",
+   "item": "cosmeticarmoursmod:straw_hat_helmet",
+   "text": "Parfait pour cultiver !$(br2)Livré avec un grand chapeau de paille pour garder le soleil hors de tes yeux !$(br2)Tu n'aimes pas la chemise ?$(br2)Retire-la pour un autre style ! "
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Agricole",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/occupational/farmer2.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/farmer1.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Agricole",
+   "recipe": "cosmeticarmoursmod:straw_hat_rec",
+   "recipe2": "cosmeticarmoursmod:farmers_overalls_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Agricole",
+   "recipe": "cosmeticarmoursmod:farmers_trousers_rec",
+   "recipe2": "cosmeticarmoursmod:farmers_boots_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Ensemble du pêcheur",
+   "item": "cosmeticarmoursmod:fishermans_bucket_hat_helmet",
+   "text": "Parfait pour celui qui prend la pêche au sérieux !$(br2)Étanche aussi ! (Peut-être)"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Ensemble du pêcheur",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/occupational/fishermanpic.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Ensemble du pêcheur",
+   "recipe": "cosmeticarmoursmod:fishermans_bucket_hat_rec",
+   "recipe2": "cosmeticarmoursmod:fishermans_tunic_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Ensemble du pêcheur",
+   "recipe": "cosmeticarmoursmod:fishermans_trousers_rec",
+   "recipe2": "cosmeticarmoursmod:fishermans_boots"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Ensemble du mineur",
+   "item": "cosmeticarmoursmod:miners_headlamp_helmet",
+   "text": "La tenue idéale pour qui prend le minage au sérieux !$(br2)Couverte de poussière de charbon, elle aurait sans doute besoin d'un lavage..."
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Ensemble du mineur",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/occupational/miner.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Ensemble du mineur",
+   "text": "$(o)(Cet ensemble n'a pas de plastron !)",
+   "recipe": "cosmeticarmoursmod:miners_headlamp_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Ensemble du mineur",
+   "recipe": "cosmeticarmoursmod:miners_overalls_rec",
+   "recipe2": "cosmeticarmoursmod:miners_workboots_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Mafia",
+   "item": "cosmeticarmoursmod:mobster_hat_helmet",
+   "text": "Deviens un boss de la mafia de niveau 100 !$(br2)Parfait pour les environnements urbains."
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Mafia",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/occupational/mafiapic.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Mafia",
+   "recipe": "cosmeticarmoursmod:bolwer_hat_rec",
+   "recipe2": "cosmeticarmoursmod:mobster_blazer_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Mafia",
+   "recipe": "cosmeticarmoursmod:mobster_trousers_rec",
+   "recipe2": "cosmeticarmoursmod:mobster_boots_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Détective",
+   "item": "cosmeticarmoursmod:detective_hat_helmet",
+   "text": "Une tenue de détective !$(br2)Parfaite pour découvrir qui t'a volé toutes tes affaires !$(br2)Va maintenant chercher des indices !$(br2)Prends-les sur le fait !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Détective",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/occupational/detective.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Détective",
+   "recipe": "cosmeticarmoursmod:detective_hat_rec",
+   "recipe2": "cosmeticarmoursmod:detective_trenchcoat_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Détective",
+   "recipe": "cosmeticarmoursmod:detective_trousers_rec",
+   "recipe2": "cosmeticarmoursmod:detective_boots_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Laboratoire",
+   "item": "cosmeticarmoursmod:laboratory_chestplate",
+   "text": "Un uniforme de laboratoire avec une blouse de protection et des lunettes.$(br2)Protège-toi des éclaboussures et des brûlures pendant tes expériences !$(br2)Indispensable pour les scientifiques fous comme pour les autres !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Laboratoire",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/occupational/lab.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Laboratoire",
+   "recipe": "cosmeticarmoursmod:lab_goggles_rec",
+   "recipe2": "cosmeticarmoursmod:lab_coat_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Laboratoire",
+   "recipe": "cosmeticarmoursmod:lab_trousers_rec",
+   "recipe2": "cosmeticarmoursmod:lab_boots_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Cadre",
+   "anchor": "suit",
+   "item": "cosmeticarmoursmod:black_suit_chestplate",
+   "text": "Un costume et une cravate élégants et professionnels.$(br2)Parfait pour les affaires, les mariages, les espions, les gardes du corps, les assassins, les avocats, ou quiconque veut avoir l'air d'un dur à cuire.$(br2)Très professionnel, bien sûr."
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Cadre",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/occupational/suit1.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/suit2.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/suit3.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/suit4.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/suit5.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Cadre",
+   "recipe": "cosmeticarmoursmod:suit_jacket_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Cadre",
+   "recipe": "cosmeticarmoursmod:suit_trousers_rec",
+   "recipe2": "cosmeticarmoursmod:suit_shoes_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Ensemble de la mariée",
+   "item": "cosmeticarmoursmod:wedding_veil_helmet",
+   "text": "Une élégante robe de mariée !$(br2)Disponible en blanc traditionnel, rose mignon, noir gothique, carmin éclatant ou cyan élégant : change simplement la couleur du $(l:cosmeticarmoursmod:materials_entry#cloth)tissu$() !$(br2)Mariage ! Youpiii !!!"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Ensemble de la mariée",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/occupational/weddingdress1.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/weddingdress2.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/weddingdress3.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/weddingdress4.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/weddingdress5.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Ensemble de la mariée",
+   "recipe": "cosmeticarmoursmod:bride_veil_rec",
+   "recipe2": "cosmeticarmoursmod:bride_dress_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Ensemble de la mariée",
+   "recipe": "cosmeticarmoursmod:bride_underskirt_rec",
+   "recipe2": "cosmeticarmoursmod:bride_shoes_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Tenues de servante",
+   "item": "cosmeticarmoursmod:maid_bonnet_black_helmet",
+   "text": "Une mignonne tenue de servante disponible en $(#241F33)noir$(), $(#F2ACA5)rose$(), $(#3BB0D9)bleu clair$(), $(#AFE0B7)menthe$(), $(#C8AEDB)lilas$() et $(#EBDF9E)jaune$() !$(br2)Remplace simplement les $(l:cosmeticarmoursmod:materials_entry#materials)matériaux$() par une autre couleur !$(br)($(#80C71F)Vert clair$() = $(#AFE0B7)Menthe$(), $(#C74EBD)Magenta$() = $(#C8AEDB)Lilas$())$(br2)Parfait pour les maid cafés !$(br2)$(o) Moe Moe Kyun !~♡"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Tenues de servante",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/occupational/maid1.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/maid2.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/maid3.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/maid4.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/maid5.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/maid6.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Tenues de servante",
+   "recipe": "cosmeticarmoursmod:maid_bonnet_black_rec",
+   "recipe2": "cosmeticarmoursmod:maid_dress_black_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Tenues de servante",
+   "recipe": "cosmeticarmoursmod:maid_stockings_black_rec",
+   "recipe2": "cosmeticarmoursmod:maid_skirt_black_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Chef",
+   "item": "cosmeticarmoursmod:chefs_hat_helmet",
+   "text": "Une tenue de chef professionnelle, pour préparer de bons petits plats.$(br2)Traditionnellement, le grand chapeau servait à ranger des légumes frais à portée de main ; aujourd'hui, on l'utilise plutôt pour y cacher de petits rongeurs.$(br2)$(o)- Source : fais-moi confiance -"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Chef",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/occupational/chef.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Chef",
+   "recipe": "cosmeticarmoursmod:chef_hat_rec",
+   "recipe2": "cosmeticarmoursmod:chef_jacket_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Chef",
+   "recipe": "cosmeticarmoursmod:chef_trousers_rec",
+   "recipe2": "cosmeticarmoursmod:chef_boots_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Famille royale",
+   "item": "cosmeticarmoursmod:crown_helmet",
+   "text": "Sens-toi comme un véritable monarque !$(br2)Disponible dans les $(thing)16 couleurs$() et s'accorde parfaitement avec les $(l:cosmeticarmoursmod:crown_entry#crowns)couronnes$() !$(br2)La tunique de cet ensemble peut être $(l:cosmeticarmoursmod:materials_entry#dye_washing)lavée$() !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Famille royale",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/occupational/royal1.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/royal2.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/royal3.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Famille royale",
+   "recipe": "cosmeticarmoursmod:crown_rec",
+   "recipe2": "cosmeticarmoursmod:royal_tunic_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Famille royale",
+   "recipe": "cosmeticarmoursmod:royal_leggings_rec",
+   "recipe2": "cosmeticarmoursmod:royal_boots_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "anchor": "emperor_set",
+   "title": "Ensemble de l'empereur",
+   "item": "cosmeticarmoursmod:imperial_crown_red_helmet",
+   "text": "Comme l'ensemble royal, mais deux fois plus glorieux !$(br2)L'ensemble complet peut être teint dans les $(thing)16 couleurs$() !$(br2)Tout sauf la couronne peut aussi être $(l:cosmeticarmoursmod:materials_entry#dye_washing)lavé$() !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Ensemble de l'empereur",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/occupational/emperor1.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/emperor2.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/emperor3.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Ensemble de l'empereur",
+   "recipe": "cosmeticarmoursmod:imperial_crown_base_rec",
+   "recipe2": "cosmeticarmoursmod:red_imperial_crown_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Ensemble de l'empereur",
+   "recipe": "cosmeticarmoursmod:white_emperors_coat_rec",
+   "recipe2": "cosmeticarmoursmod:red_emperors_coat_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Ensemble de l'empereur",
+   "recipe": "cosmeticarmoursmod:white_emperors_trousers_rec",
+   "recipe2": "cosmeticarmoursmod:red_emperors_trousers_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Ensemble de l'empereur",
+   "recipe": "cosmeticarmoursmod:white_emperors_boots_rec",
+   "recipe2": "cosmeticarmoursmod:red_emperors_boots_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Ensemble du sorcier",
+   "item": "cosmeticarmoursmod:wizard_hat_red_helmet",
+   "text": "Un mage ! Un homme magique ! Un sorcier !$(br2)Parfait pour les futurs lanceurs de sorts !$(br2)Peut être teint dans les $(thing)16 couleurs$() !$(br2)Peut aussi être $(l:cosmeticarmoursmod:materials_entry#dye_washing)lavé$() !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Ensemble du sorcier",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/occupational/wizard1.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/wizard2.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/wizard3.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Ensemble du sorcier",
+   "recipe": "cosmeticarmoursmod:wizard_hat_white_rec",
+   "recipe2": "cosmeticarmoursmod:wizard_hat_white_2_red_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Ensemble du sorcier",
+   "recipe": "cosmeticarmoursmod:wizard_robe_white_rec",
+   "recipe2": "cosmeticarmoursmod:wizard_robe_white_2_red_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Ensemble du sorcier",
+   "recipe": "cosmeticarmoursmod:wizard_trousers_white_rec",
+   "recipe2": "cosmeticarmoursmod:wizard_trousers_white_2_red_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Ensemble du sorcier",
+   "recipe": "cosmeticarmoursmod:wizard_shoes_white_rec",
+   "recipe2": "cosmeticarmoursmod:wizard_shoes_white_2_red_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Astronautique",
+   "item": "cosmeticarmoursmod:astronaut_helmet",
+   "text": "Te garde en sécurité quand tu es loin de chez toi !$(br2)Parfait pour explorer la dernière frontière !$(br2)$(o)Bon voyage !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Astronautique",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/occupational/astronautpic.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Astronautique",
+   "recipe": "cosmeticarmoursmod:astronauts_helmet_rec",
+   "recipe2": "cosmeticarmoursmod:astronauts_chestpiece_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Astronautique",
+   "recipe": "cosmeticarmoursmod:astronauts_leggings_rec",
+   "recipe2": "cosmeticarmoursmod:astronauts_boots_rec"
+  }
+ ]
+}

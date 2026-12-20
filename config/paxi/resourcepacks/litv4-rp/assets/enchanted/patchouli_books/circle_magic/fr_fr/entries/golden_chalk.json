@@ -1,0 +1,16 @@
+{
+ "name": "Craie dorée",
+ "icon": "enchanted:golden_chalk",
+ "category": "enchanted:performing_rites",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La craie dorée sert à tracer le glyphe central d'un cercle magique, sur lequel il faut faire un clic droit pour l'activer. Aucun rite ne fonctionne sans glyphe central."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/golden_chalk"
+  }
+ ],
+ "read_by_default": true
+}

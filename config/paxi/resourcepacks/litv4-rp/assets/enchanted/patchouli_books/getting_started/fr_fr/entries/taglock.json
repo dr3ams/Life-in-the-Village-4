@@ -1,0 +1,16 @@
+{
+ "name": "Échantillons",
+ "icon": "enchanted:taglock",
+ "category": "enchanted:crafting_materials",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Un kit de prélèvement sert à recueillir une forme de lien avec une autre créature, du sang aux cheveux. Utilisable sur des entités ou des lits occupés."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:taglock_kit"
+  }
+ ],
+ "read_by_default": true
+}

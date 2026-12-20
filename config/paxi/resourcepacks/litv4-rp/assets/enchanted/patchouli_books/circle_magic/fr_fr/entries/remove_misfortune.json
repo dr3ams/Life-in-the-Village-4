@@ -1,0 +1,18 @@
+{
+ "name": "Purger l'infortune",
+ "icon": "minecraft:ender_eye",
+ "category": "enchanted:curses",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Purger l'infortune",
+   "text": "Purge l'infortune de l'être ciblé. $(br2)Si le lanceur n'est pas assez habile pour briser la malédiction, elle risque d'empirer."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:remove_misfortune"
+  }
+ ],
+ "read_by_default": true,
+ "sortnum": 3
+}

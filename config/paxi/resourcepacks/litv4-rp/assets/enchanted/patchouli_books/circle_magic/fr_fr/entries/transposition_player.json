@@ -1,0 +1,26 @@
+{
+ "name": "Transposition du joueur",
+ "icon": "minecraft:ender_pearl",
+ "category": "enchanted:transposition",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Transposition du joueur",
+   "text": "Téléporte le lanceur à l'endroit contenu dans une waystone liée. $(br2)Il arrive, rarement, qu'une mauvaise incantation laisse derrière quelques morceaux du lanceur."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:transpose_caster_waystone"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Transposition du joueur",
+   "text": "Téléporte le lanceur à l'endroit contenu dans une waystone sanglante. $(br2)Il arrive, rarement, qu'une mauvaise incantation laisse derrière quelques morceaux du lanceur."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:transpose_caster_blooded"
+  }
+ ],
+ "read_by_default": true
+}

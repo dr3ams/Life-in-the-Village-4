@@ -1,0 +1,123 @@
+{
+ "name": "Couronnes",
+ "icon": "cosmeticarmoursmod:crown_helmet",
+ "category": "cosmeticarmoursmod:crown_category",
+ "sortnum": 2,
+ "read_by_default": "true",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "anchor": "crowns",
+   "title": "Couronnes",
+   "text": "Les couronnes ont exactement les mêmes caractéristiques que les casques vanilla correspondants, avec en plus une touche royale : une excellente alternative aux casques vanilla !$(br2)Des variantes en $(l:cosmeticarmoursmod:materials_entry#rose_gold)or rose$() existent aussi, équivalentes à l'or !$(br2)Je pense qu'une t'irait très bien, $(playername) !$(br2)Clique $(l:cosmeticarmoursmod:crown_entry#tiara)ici$() pour les diadèmes !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "cosmeticarmoursmod:crown_rec",
+   "recipe2": "cosmeticarmoursmod:rose_gold_crown_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Couronnes ornées",
+   "recipe": "cosmeticarmoursmod:amethyst_crown_rec",
+   "text": "Les couronnes en or peuvent être ornées de pierres précieuses ! Ajoute simplement de l'$(#AA00AA)améthyste$(), du $(#55FFFF)diamant$(), de la $(#FF5555)redstone$() ou de l'$(#55FF55)émeraude$() !$(br2)Leurs caractéristiques sont identiques à celles des couronnes classiques."
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Couronnes ornées",
+   "recipe": "cosmeticarmoursmod:diamond_crown_rec",
+   "recipe2": "cosmeticarmoursmod:redstone_crown_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "anchor": "flower_crown",
+   "title": "Couronnes de fleurs",
+   "recipe": "cosmeticarmoursmod:flower_crown_rec",
+   "text": "Pas tout à fait une « couronne », mais elle est quand même très jolie !$(br2)Naturellement, elle n'offre aucune protection."
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Couronnes de fleurs",
+   "recipe": "cosmeticarmoursmod:blossom_crown_rec",
+   "text": "Des couronnes de fleurs de cerisier existent aussi !$(br2)Super jolies ! Et elles sentent bon~"
+  },
+  {
+   "type": "patchouli:crafting",
+   "anchor": "imperial_crown",
+   "title": "Couronne impériale",
+   "recipe": "cosmeticarmoursmod:imperial_crown_base_rec",
+   "text": "Les couronnes impériales protègent autant que les couronnes classiques, mais avec une magnificence en plus !$(br2)Tu dois d'abord fabriquer une base de couronne impériale !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Couronne impériale",
+   "recipe": "cosmeticarmoursmod:red_imperial_crown_rec",
+   "text": "Une fois la base obtenue, ajoute simplement du $(l:cosmeticarmoursmod:materials_entry#cloth)tissu$() de la couleur de ton choix pour pouvoir la porter !$(br2)Disponible dans les $(thing)16 couleurs$() !$(br2)$(o)Retrouve le reste de l'ensemble de l'empereur $(l:cosmeticarmoursmod:occupational_entry#emperor_set)ici$()$(o) !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "anchor": "slime_crown",
+   "title": "Couronne de slime",
+   "recipe": "cosmeticarmoursmod:slime_crown_rec",
+   "text": "Une couronne faite de slime.$(br2)Elle offre très peu de défense, mais elle semble parfois bouger toute seule..."
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Couronne en cuivre",
+   "recipe": "cosmeticarmoursmod:copper_crown_rec",
+   "text": "Une couronne en cuivre, des temps anciens..$(br2)Règne par la lance et le char !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Couronne en fer",
+   "recipe": "cosmeticarmoursmod:iron_crown_rec",
+   "text": "Une puissante couronne forgée dans le fer !$(br2)Règne d'une main de fer !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Couronne de prismarine",
+   "recipe": "cosmeticarmoursmod:prismarine_plated_crown_rec",
+   "text": "Une couronne venue des profondeurs de la mer !$(br2)Elle protège aussi bien qu'une couronne en fer !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Couronne en améthyste",
+   "recipe": "cosmeticarmoursmod:amythyst_plated_crown_rec",
+   "text": "Une magnifique couronne étincelante !$(br2)Elle protège aussi bien qu'une couronne classique.$(br2)$(o)Très brillante !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Couronne en diamant",
+   "recipe": "cosmeticarmoursmod:true_diamond_crown_rec",
+   "text": "Un véritable signe de richesse !$(br2)Et très solide aussi !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Couronnes en netherite",
+   "anchor": "gilded_crown",
+   "text": "Forgée dans les profondeurs de l'enfer !$(br)Elle est aussi solide que possible !",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/netheritecrown.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:smithing",
+   "title": "Couronnes en netherite",
+   "recipe": "cosmeticarmoursmod:netherite_plated_crown_rec",
+   "recipe2": "cosmeticarmoursmod:gilded_netherite_crown_rec",
+   "text": "N'oublie pas d'utiliser aussi un modèle de forge d'amélioration en netherite !$(br2)Le netherite doré incite aussi les piglins à te respecter !"
+  },
+  {
+   "type": "patchouli:text",
+   "anchor": "tiara",
+   "title": "Diadèmes",
+   "text": "Tu veux quelque chose de plus délicat ? Un peu plus faibles qu'une couronne moyenne, les diadèmes sont deux fois plus jolis !$(br2)Presque tous les types de couronne ont une version diadème !$(br2)Pour les fabriquer, utilise simplement trois unités de la ressource voulue au lieu de cinq.$(br2)Très mignon !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "cosmeticarmoursmod:tiara_rec",
+   "recipe2": "cosmeticarmoursmod:amethyst_tiara_rec"
+  }
+ ]
+}

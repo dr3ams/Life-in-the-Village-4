@@ -1,0 +1,4 @@
+{
+ "config.calio.debug.debug_mode": "Mode débogage",
+ "config.calio.debug.registry_logging": "Journalisation du registre dynamique"
+}

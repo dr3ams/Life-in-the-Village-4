@@ -1,0 +1,15 @@
+{
+ "modifier_id": "tconstruct:slimeball",
+ "text": [
+  {
+   "text": "L'arme classique d'un magicien. Enfin, c'est assez proche."
+  }
+ ],
+ "effects": [
+  "Interagis pour tirer des boules de slime comme projectiles",
+  "Puise les munitions dans l'inventaire",
+  "Effets différents selon les boules de slime",
+  "Un seul niveau",
+  "Nécessite 1 aptitude"
+ ]
+}

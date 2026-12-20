@@ -1,0 +1,19 @@
+{
+ "name": "Abeille squelettique",
+ "icon": "minecraft:bone_meal",
+ "read_by_default": true,
+ "category": "productivebees:bees_hive",
+ "flag": "productivebees:skeletal",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille squelettique",
+   "text": "Emménage dans une ruche avancée si celle-ci reste vide dans le noir.",
+   "anchor": "skeletal"
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:configurable_bee{type:'productivebees:skeletal'}"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "name": "Abeille d'émeraude",
+ "icon": "minecraft:emerald",
+ "read_by_default": true,
+ "category": "productivebees:bees_hive",
+ "flag": "productivebees:emerald",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille d'émeraude",
+   "text": "Obtenue en croisant une $(l:bees/wild/slimy)abeille gluante$(/l) et une $(l:bees/hive/diamond)abeille de diamant$(/l).",
+   "anchor": "emerald"
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:configurable_bee{type:'productivebees:emerald'}"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "name": "Malédiction de l'infortune",
+ "icon": "minecraft:ender_eye",
+ "category": "enchanted:curses",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Malédiction de l'infortune",
+   "text": "Maudit la victime pour qu'elle subisse de temps à autre un effet fâcheux comme la faiblesse ou la fatigue de minage."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:curse_misfortune"
+  }
+ ],
+ "read_by_default": true,
+ "sortnum": 2
+}

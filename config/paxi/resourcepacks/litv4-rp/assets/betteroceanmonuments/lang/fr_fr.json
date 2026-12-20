@@ -1,0 +1,6 @@
+{
+ "Use /locate structure betteroceanmonuments:ocean_monument instead!": "Utilise plutôt /locate structure betteroceanmonuments:ocean_monument !",
+ "text.autoconfig.betteroceanmonuments-fabric-1_20.option.general.disableVanillaMonuments": "Désactiver les monuments océaniques classiques",
+ "text.autoconfig.betteroceanmonuments-fabric-1_20.option.general.disableVanillaMonuments.@Tooltip": "Indique si les monuments océaniques classiques doivent être désactivés.",
+ "text.autoconfig.betteroceanmonuments-fabric-1_20.title": "YUNG's Better Ocean Monuments"
+}

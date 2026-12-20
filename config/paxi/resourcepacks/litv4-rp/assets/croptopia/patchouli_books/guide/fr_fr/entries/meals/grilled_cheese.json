@@ -1,0 +1,12 @@
+{
+ "name": "Sandwich au fromage",
+ "icon": "croptopia:grilled_cheese",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:grilled_cheese",
+   "text": "Recette d'un sandwich au fromage grillé."
+  }
+ ]
+}

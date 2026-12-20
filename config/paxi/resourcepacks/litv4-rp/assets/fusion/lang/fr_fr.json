@@ -1,0 +1,10 @@
+{
+ "fusion.resource_packs.requires_newer_version": "(Conçu pour une version plus récente de Fusion)",
+ "fusion.resource_packs.warning_screen.cancel": "Non",
+ "fusion.resource_packs.warning_screen.confirm": "Oui",
+ "fusion.resource_packs.warning_screen.confirmation": "Veux-tu quand même activer le pack de ressources ?",
+ "fusion.resource_packs.warning_screen.current_version": "Version installée :",
+ "fusion.resource_packs.warning_screen.message": "Ce pack de ressources est conçu pour une version plus récente de Fusion et peut mal fonctionner avec la version installée.",
+ "fusion.resource_packs.warning_screen.required_version": "Version requise :",
+ "fusion.resource_packs.warning_screen.title": "Avertissement de version de Fusion"
+}

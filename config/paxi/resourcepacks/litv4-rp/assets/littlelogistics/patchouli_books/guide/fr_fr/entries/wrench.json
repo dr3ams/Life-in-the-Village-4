@@ -1,0 +1,16 @@
+{
+ "name": "Clé du Conducteur",
+ "icon": "littlelogistics:conductors_wrench",
+ "category": "littlelogistics:items",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:conductors_wrench",
+   "text": "Tenue en main, la clé du conducteur affiche l'emplacement des locomotives et des remorqueurs actuellement enregistrés."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Un clic droit sur des rails les fait passer par différentes formes de rails."
+  }
+ ]
+}

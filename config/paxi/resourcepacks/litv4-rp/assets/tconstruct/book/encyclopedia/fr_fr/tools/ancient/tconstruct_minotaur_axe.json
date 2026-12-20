@@ -1,0 +1,16 @@
+{
+ "tool": "tconstruct:minotaur_axe",
+ "text": [
+  {
+   "text": "La hache du minotaure est une hache spéciale obtenue sur les minotaures de la Forêt du Crépuscule. Elle inflige des dégâts bonus en frappant une cible en sprintant, souvent plus que les coups critiques. Elle casse aussi le bois en colonne."
+  }
+ ],
+ "properties": [
+  "+3 de dégâts d'attaque",
+  "+7 de dégâts de charge",
+  "0,9 de vitesse d'attaque",
+  "Stats complètes des deux têtes",
+  "3 emplacements d'amélioration",
+  "1 emplacement d'aptitude"
+ ]
+}

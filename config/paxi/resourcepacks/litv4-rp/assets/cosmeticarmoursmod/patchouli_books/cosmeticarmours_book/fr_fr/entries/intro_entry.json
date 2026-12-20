@@ -1,0 +1,59 @@
+{
+ "name": "Introduction",
+ "icon": "cosmeticarmoursmod:cosmetic_armours_guidebook_item",
+ "category": "cosmeticarmoursmod:crown_category",
+ "priority": "true",
+ "read_by_default": "true",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Introduction",
+   "text": "Ce mod a été créé parce que je trouvais qu'il manquait des options cosmétiques dans Minecraft.$(br2)Je n'ai pas trouvé beaucoup d'autres mods qui avaient un style assez « fidèle au vanilla », alors j'ai décidé de faire le mien !$(br2)Merci de l'avoir installé, j'espère qu'il te plaira ! (^_^)$(br2)$(o)- Jowonny"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Guide",
+   "item": "cosmeticarmoursmod:cosmetic_armours_guidebook_item",
+   "text": "Ce guide contient toutes les pièces d'armure, tous les accessoires et tous les matériaux ajoutés par le mod, avec leurs recettes de fabrication et quelques autres mécaniques.$(br2)Garde-le précieusement !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Guide",
+   "recipe": "cosmeticarmoursmod:cosmeticarmours_guidebook_rec",
+   "text": "Si tu perds ce guide, tu peux le fabriquer de nouveau avec la recette ci-dessus.$(br2)Tu ne sais pas fabriquer du $(l:cosmeticarmoursmod:materials_entry#cloth)tissu$() ?$(br2)Clique sur le texte coloré pour sauter à cette page !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Rester protégé",
+   "text": "Tu veux rester protégé en utilisant CosmeticArmours ? Utilise $(l:https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked)Cosmetic Armor Reworked$() !",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/reworkedpic.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Prise en charge de Curios",
+   "text": "CosmeticArmours utilise $(l:https://www.curseforge.com/minecraft/mc-mods/curios)Curios$() ! $(br2)De nouveaux emplacements ont été ajoutés pour permettre encore plus de personnalisation. Ces emplacements sont :$(br2)- Tête : couvre-chefs et autres$(br)       accessoires flottants$(br)- Oreilles : oreilles et bois$(br)- Visage : masques et lunettes$(br)- Queue : queues d'animaux$(br)- Divers : tout autre accessoire$(br2)Repère les étiquettes des emplacements Curios !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Prise en charge de Curios",
+   "text": "De nombreuses combinaisons sont possibles !",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/curiopic.png",
+    "cosmeticarmoursmod:textures/gui/entries/curiopic2.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "CosmeticWeapons",
+   "text": "    Va voir aussi$(br)   $(l:https://www.curseforge.com/minecraft/mc-mods/cosmeticweapons)CosmeticWeapons$() pour$(br)       profiter de l'expérience complète !",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/cosmeticweaponspic.png"
+   ],
+   "border": "true"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{
+ "mod.nostructureoverlap.description": "Empêche les boîtes de délimitation des structures de se chevaucher pendant la génération du monde",
+ "mod.nostructureoverlap.name": "No Structure Overlap"
+}

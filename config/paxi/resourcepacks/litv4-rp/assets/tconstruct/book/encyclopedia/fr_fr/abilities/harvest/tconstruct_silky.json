@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:silky",
+ "text": [
+  {
+   "text": "Les blocs minés se lâchent eux-mêmes, sans modification. Pour les épées, fendoirs, faux et dagues, permet en plus de tondre les créatures."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

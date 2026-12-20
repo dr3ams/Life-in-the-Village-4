@@ -1,0 +1,12 @@
+{
+ "name": "Pizza Suprême",
+ "icon": "croptopia:supreme_pizza",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:supreme_pizza",
+   "text": "Recette d'une pizza suprême."
+  }
+ ]
+}

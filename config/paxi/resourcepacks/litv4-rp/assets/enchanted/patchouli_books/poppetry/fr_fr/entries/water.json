@@ -1,0 +1,17 @@
+{
+ "name": "Eau",
+ "icon": "enchanted:water_poppet",
+ "category": "enchanted:infusing_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les poupées d'eau protègent le bénéficiaire de la mort par noyade et l'empêchent aussi de se noyer pendant 5 secondes.$(br2)$(bold)Robuste$() Une utilisation supplémentaire.$(br)$(bold)Imprégnée$() 10 secondes de respiration aquatique."
+  },
+  {
+   "type": "enchanted:spinning_wheel_recipe",
+   "recipe": "enchanted:spinning/water_poppet"
+  }
+ ],
+ "read_by_default": true,
+ "priority": false
+}

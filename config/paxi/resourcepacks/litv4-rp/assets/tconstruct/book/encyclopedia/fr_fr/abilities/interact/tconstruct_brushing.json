@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:brushing",
+ "text": [
+  {
+   "text": "Maintiens l'interaction sur un bloc suspect pour le brosser lentement. Consomme de la durabilité à la fin et permet le brossage en zone."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "tool": "tconstruct:throwing_axe",
+ "text": [
+  {
+   "text": "Les haches de lancer sont des munitions à courte portée, à gros dégâts et à usage unique, qui se lancent sans autre outil."
+  },
+  {
+   "text": "Idéales quand tu veux frapper un peu plus fort qu'avec un shuriken.",
+   "paragraph": true
+  }
+ ],
+ "properties": [
+  "0,75 de vélocité",
+  "1,5 de dégâts de projectile",
+  "300% de multiplicateur de dégâts",
+  "0,5 de précision",
+  "1 trait de pointe, 1 trait de hampe"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:boundless",
+ "text": [
+  {
+   "text": "Augmente le plafond des modificateurs comme Protection, Dragon ou Carapace Shulker de 80% à 90% au niveau 1, et de 90% à 95% au niveau 2, sur plusieurs boucliers."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude par niveau"
+ ]
+}

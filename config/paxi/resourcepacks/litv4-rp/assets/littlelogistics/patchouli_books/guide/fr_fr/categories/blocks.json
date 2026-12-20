@@ -1,0 +1,5 @@
+{
+ "name": "Blocs",
+ "description": "Il existe deux types de blocs : les quais et les rails de guidage. Les quais servent à charger/décharger les bateaux ; les rails de guidage s'utilisent le long des voies d'eau étroites pour éviter que les bateaux ne se coincent.",
+ "icon": "littlelogistics:tug_dock"
+}

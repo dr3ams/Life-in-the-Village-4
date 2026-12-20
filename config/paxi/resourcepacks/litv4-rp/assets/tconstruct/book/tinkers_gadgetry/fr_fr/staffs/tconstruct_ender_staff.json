@@ -1,0 +1,15 @@
+{
+ "tool": "tconstruct:ender_staff",
+ "text": [
+  {
+   "text": "Grâce au pouvoir de l'enderslime, tu peux fabriquer un bâton pour attraper des cibles lointaines. Offre une plus grande puissance de projectile, mais une moindre précision."
+  }
+ ],
+ "properties": [
+  "Durabilité élevée",
+  "3 emplacements d'amélioration",
+  "1 emplacement de défense",
+  "2 emplacements d'aptitude",
+  "Allonge II"
+ ]
+}

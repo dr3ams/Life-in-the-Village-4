@@ -1,0 +1,13 @@
+{
+ "title": "Îles d'enderslime",
+ "image": {
+  "file": "tconstruct:book/images/islands/enderslime.png",
+  "width": 180,
+  "height": 87
+ },
+ "text": [
+  {
+   "text": "Les îles d'enderslime se trouvent autour des îles extérieures de l'End, comme lieu de reproduction des enderslimes. Je crois qu'ils étaient autrefois les mêmes que les céletslimes, avant que leur exploration ne les mène finalement jusqu'à l'End. On y trouve parfois un métal rapporté de leurs voyages."
+  }
+ ]
+}

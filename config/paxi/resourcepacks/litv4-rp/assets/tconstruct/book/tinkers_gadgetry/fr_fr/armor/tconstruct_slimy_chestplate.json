@@ -1,0 +1,20 @@
+{
+ "tool": "tconstruct:slimy_chestplate",
+ "text": [
+  {
+   "text": "Deviens le boxeur ultime en versant du slime sur une cage thoracique dans un bassin !"
+  },
+  {
+   "text": "Offre de nombreux traits de mêlée utiles pour renforcer tes attaques à mains nues.",
+   "paragraph": true
+  }
+ ],
+ "properties": [
+  "Faible armure",
+  "0 emplacement de défense",
+  "3 emplacements d'amélioration",
+  "2 emplacements d'aptitude",
+  "Idéale pour la mêlée à mains nues",
+  "Allonge"
+ ]
+}

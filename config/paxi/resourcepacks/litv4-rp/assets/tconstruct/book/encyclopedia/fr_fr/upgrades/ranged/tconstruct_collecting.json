@@ -1,0 +1,17 @@
+{
+ "modifier_id": "tconstruct:collecting",
+ "text": [
+  {
+   "text": "Permet de ramener plus d'objets avec la canne à pêche. Objets, orbes d'XP, flèches et outils lancés peuvent tous être accrochés et ramenés."
+  },
+  {
+   "text": "Les objets ramenés avec succès sont déplacés directement vers le joueur.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Un seul niveau",
+  "Nécessite 1 emplacement d'amélioration"
+ ]
+}

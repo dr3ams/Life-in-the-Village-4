@@ -1,0 +1,5 @@
+{
+ "name": "Colorer les bateaux et les wagons",
+ "description": "Les locomotives, wagons, remorqueurs et barges peuvent être teints de diverses couleurs par un clic droit avec des teintures.",
+ "icon": "minecraft:green_dye"
+}

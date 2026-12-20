@@ -1,0 +1,19 @@
+{
+ "modifier_id": "tconstruct:slurping",
+ "text": [
+  {
+   "text": "Permet de boire le fluide contenu dans l'outil pour produire des effets, comme te mettre le feu, retirer des effets de statut ou restaurer la faim."
+  },
+  {
+   "text": "Les niveaux supérieurs consomment plus de fluide pour des effets plus forts",
+   "paragraph": true
+  }
+ ],
+ "tool_filter": "tconstruct:modifiable/interactable/charge",
+ "more_text_space": true,
+ "effects": [
+  "Pas de niveau max",
+  "Nécessite 1 emplacement d'aptitude par niveau",
+  "Se remplit en utilisant l'outil sur un réservoir de fluide"
+ ]
+}

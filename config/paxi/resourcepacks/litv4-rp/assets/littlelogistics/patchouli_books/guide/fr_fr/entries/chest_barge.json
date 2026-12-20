@@ -1,0 +1,19 @@
+{
+ "name": "Barge de Coffre",
+ "icon": "littlelogistics:barge",
+ "category": "littlelogistics:vessels",
+ "pages": [
+  {
+   "type": "patchouli:entity",
+   "entity": "littlelogistics:barge",
+   "scale": 0.6,
+   "offset": 0.5,
+   "text": "Une barge simple qui transporte des objets, comme un wagonnet-coffre."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:barge",
+   "text": "La barge doit être à quai et faire partie d'un train de remorqueur pour interagir avec les entonnoirs."
+  }
+ ]
+}

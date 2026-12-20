@@ -1,0 +1,62 @@
+{
+ "name": "Waystone",
+ "icon": "enchanted:bound_waystone",
+ "category": "enchanted:binding",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Waystone",
+   "text": "Accomplis ce rite pour lier l'emplacement du cercle utilisé à une waystone, qui servira dans d'autres rites liés à un lieu."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:waystone"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Waystone",
+   "text": "Accomplis ce rite pour lier l'emplacement du cercle utilisé à une waystone, qui servira dans d'autres rites liés à un lieu."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:waystone_charged"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Duplication de waystone",
+   "text": "Transfère l'emplacement lié d'une waystone à une autre, pour obtenir deux waystones identiques."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:duplicate_waystone"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Duplication de waystone",
+   "text": "Transfère l'emplacement lié d'une waystone à une autre, pour obtenir deux waystones identiques."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:duplicate_waystone_charged"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Waystone sanglante",
+   "text": "Ce rite lie une waystone à la position d'un joueur, et elle se déplacera avec lui."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:waystone_blooded"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Waystone sanglante",
+   "text": "Ce rite lie une waystone à la position d'un joueur, et elle se déplacera avec lui."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:waystone_blooded_charged"
+  }
+ ],
+ "read_by_default": true
+}

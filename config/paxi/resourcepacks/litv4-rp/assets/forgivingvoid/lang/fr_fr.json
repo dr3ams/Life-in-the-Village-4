@@ -1,0 +1,23 @@
+{
+ "config.forgivingvoid.damageOnFall": "Dégâts à l'atterrissage",
+ "config.forgivingvoid.damageOnFall.tooltip": "Les dégâts infligés au joueur quand il atterrit.",
+ "config.forgivingvoid.dimensionAllowList": "Liste des dimensions autorisées",
+ "config.forgivingvoid.dimensionAllowList.tooltip": "Liste des identifiants de dimensions autorisées pour Forgiving Void. Les options triggerInOverworld, etc. sont prioritaires.",
+ "config.forgivingvoid.dimensionDenyList": "Liste des dimensions interdites",
+ "config.forgivingvoid.dimensionDenyList.tooltip": "Liste d'identifiants de dimensions supplémentaires exclues de Forgiving Void. Les options triggerInOverworld, etc. sont prioritaires. Ignorée si dimensionAllowList est définie.",
+ "config.forgivingvoid.disableVanillaAntiCheatWhileFalling": "Désactiver l'anti-triche classique pendant la chute",
+ "config.forgivingvoid.disableVanillaAntiCheatWhileFalling.tooltip": "Mets sur vrai si les joueurs sont ramenés en arrière pendant leur chute dans le vide. Sur un serveur public, ne le fais que si un vrai anti-triche est installé.",
+ "config.forgivingvoid.fallingHeight": "Hauteur de chute",
+ "config.forgivingvoid.fallingHeight.tooltip": "La hauteur de laquelle le joueur retombera après être tombé dans le vide.",
+ "config.forgivingvoid.preventDeath": "Empêcher la mort",
+ "config.forgivingvoid.preventDeath.tooltip": "Empêche la mort en cas de chute dans le vide (limite les dégâts pour laisser au moins 0,5 cœur)",
+ "config.forgivingvoid.title": "Forgiving Void",
+ "config.forgivingvoid.triggerAtDistanceBelow": "Seuil de déclenchement en dessous",
+ "config.forgivingvoid.triggerAtDistanceBelow.tooltip": "La distance sous le niveau Y minimum à laquelle Forgiving Void pardonne au joueur et l'envoie vers le ciel.",
+ "config.forgivingvoid.triggerInEnd": "Déclencher dans l'End",
+ "config.forgivingvoid.triggerInEnd.tooltip": "Mets sur faux pour que Forgiving Void ne se déclenche pas dans le vide de l'End (dimension 1).",
+ "config.forgivingvoid.triggerInNether": "Déclencher dans le Nether",
+ "config.forgivingvoid.triggerInNether.tooltip": "Mets sur faux pour que Forgiving Void ne se déclenche pas dans le vide du Nether (dimension -1).",
+ "config.forgivingvoid.triggerInOverworld": "Déclencher dans la Surface",
+ "config.forgivingvoid.triggerInOverworld.tooltip": "Mets sur faux pour que Forgiving Void ne se déclenche pas dans le vide de la Surface (dimension 0)."
+}

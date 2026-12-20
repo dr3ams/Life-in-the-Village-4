@@ -1,0 +1,16 @@
+{
+ "name": "Itinéraire de Locomotive",
+ "icon": "littlelogistics:locomotive_route",
+ "category": "littlelogistics:items",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:locomotive_route",
+   "text": "Cet objet stocke les destinations/points de repère des locomotives. Les locomotives essaient toujours d'aller à la destination la plus proche qui n'a pas encore été visitée dans la boucle en cours. À utiliser avec des $(l:auto_switch_rails)rails d'aiguillage automatique$()."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Clic droit sur des rails pour les ajouter/retirer comme destinations. Peut être copié ou réinitialisé dans une grille de fabrication."
+  }
+ ]
+}

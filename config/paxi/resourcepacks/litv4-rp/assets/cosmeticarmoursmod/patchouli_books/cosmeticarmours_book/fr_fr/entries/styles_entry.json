@@ -1,0 +1,190 @@
+{
+ "name": "Styles d'armure",
+ "icon": "cosmeticarmoursmod:reclaimed_diamond_helmet",
+ "category": "cosmeticarmoursmod:crown_category",
+ "sortnum": 8,
+ "read_by_default": "true",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "anchor": "styles",
+   "title": "Styles d'armure",
+   "text": "Les styles d'armure te donnent encore plus d'options cosmétiques pour tes armures vanilla !$(br2)Ils sont aussi compatibles avec les $(l:cosmeticarmoursmod:crown_entry#crowns)$(#FFAA00)couronnes$() !$(br2)Essaie de tous les collectionner !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Styles d'armure",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/styles/templates.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Styles d'armure",
+   "recipe": "cosmeticarmoursmod:armour_style_template_blank_rec",
+   "text": "Tu devras d'abord fabriquer un modèle de style d'armure vierge, avec la recette ci-dessus.$(br2)Les modèles de style sont fabriqués avec des blocs et des objets issus de leurs biomes respectifs : garde donc l'œil ouvert sur les biomes intéressants !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Styles d'armure",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/styles/adventure.png"
+   ],
+   "border": "true",
+   "text": "Aventure ! Explore ! Survis aussi !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Armures envahies",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/styles/reclaimed1.png",
+    "cosmeticarmoursmod:textures/gui/entries/styles/reclaimed2.png",
+    "cosmeticarmoursmod:textures/gui/entries/styles/reclaimed3.png",
+    "cosmeticarmoursmod:textures/gui/entries/styles/reclaimed4.png",
+    "cosmeticarmoursmod:textures/gui/entries/styles/reclaimed5.png",
+    "cosmeticarmoursmod:textures/gui/entries/styles/reclaimed6.png",
+    "cosmeticarmoursmod:textures/gui/entries/styles/reclaimed7.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Armures envahies",
+   "recipe": "cosmeticarmoursmod:armour_style_template_reclaimed_rec",
+   "text": "Autrefois abandonnées dans la nature par ceux qui sont passés avant, ces armures refont surface, toujours aussi solides que le jour où elles ont été perdues..$(br2)- Ingrédient de forge :$(br)  $(thing)Lianes$()"
+  },
+  {
+   "type": "patchouli:smithing",
+   "title": "Armures envahies",
+   "recipe": "cosmeticarmoursmod:gold_helmet_reclaimed_rec",
+   "recipe2": "cosmeticarmoursmod:gold_chestplate_reclaimed_rec",
+   "text": "    Les casques peuvent être$(br)         remplacés par des couronnes !"
+  },
+  {
+   "type": "patchouli:smithing",
+   "title": "Armures envahies",
+   "recipe": "cosmeticarmoursmod:gold_leggings_reclaimed_rec",
+   "recipe2": "cosmeticarmoursmod:gold_boots_reclaimed_rec",
+   "text": "    N'oublie pas d'utiliser$(br)    ton modèle de style d'armure !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Armures sculkées",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/styles/sculk.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Armures sculkées",
+   "recipe": "cosmeticarmoursmod:armour_style_template_sculked_rec",
+   "text": "Le sculk se propage, consumant et transformant tout sur son passage, et même l'armure est dévorée par l'infection de l'abysse des profondeurs..$(br2)- Ingrédient de forge :$(br)  $(#00777B)Veine de sculk$()"
+  },
+  {
+   "type": "patchouli:smithing",
+   "title": "Armures sculkées",
+   "recipe": "cosmeticarmoursmod:sculked_helmet_rec",
+   "recipe2": "cosmeticarmoursmod:sculked_chestplate_rec",
+   "text": "    Les casques peuvent être$(br)         remplacés par des couronnes !"
+  },
+  {
+   "type": "patchouli:smithing",
+   "title": "Armures sculkées",
+   "recipe": "cosmeticarmoursmod:sculked_leggings_rec",
+   "recipe2": "cosmeticarmoursmod:sculked_boots_rec",
+   "text": "    N'oublie pas d'utiliser$(br)    ton modèle de style d'armure !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Armures fleuries",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/styles/blossom.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Armures fleuries",
+   "recipe": "cosmeticarmoursmod:armour_style_template_blooming_rec",
+   "text": "$(br)Bénie par Sakura,$(br)L'armure toute rose te protège,$(br)        Et elle est jolie aussi~♡$(br2)$(br)- Ingrédient de forge :$(br)  $(#FAC6E4)Pétales roses$()"
+  },
+  {
+   "type": "patchouli:smithing",
+   "title": "Armures fleuries",
+   "recipe": "cosmeticarmoursmod:blooming_helmet_rec",
+   "recipe2": "cosmeticarmoursmod:blooming_chestplate_rec",
+   "text": "    Les casques peuvent être$(br)         remplacés par des couronnes !"
+  },
+  {
+   "type": "patchouli:smithing",
+   "title": "Armures fleuries",
+   "recipe": "cosmeticarmoursmod:blooming_leggings_rec",
+   "recipe2": "cosmeticarmoursmod:blooming_boots_rec",
+   "text": "    N'oublie pas d'utiliser$(br)    ton modèle de style d'armure !"
+  },
+  {
+   "type": "patchouli:image",
+   "anchor": "myceliated",
+   "title": "Armures mycélisées",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/styles/toadstool1.png",
+    "cosmeticarmoursmod:textures/gui/entries/styles/toadstool2.png",
+    "cosmeticarmoursmod:textures/gui/entries/styles/toadstool3.png",
+    "cosmeticarmoursmod:textures/gui/entries/styles/toadstool4.png",
+    "cosmeticarmoursmod:textures/gui/entries/styles/toadstool5.png",
+    "cosmeticarmoursmod:textures/gui/entries/styles/toadstool6.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Armures mycélisées",
+   "recipe": "cosmeticarmoursmod:armour_style_template_myceliated_rec",
+   "text": "Le mycélium se propage et a transformé cette armure dans son état actuel. On dirait qu'elle sort d'un conte de fées !$(br)$(o)Impropre à la consommation !$()$(br2)- Ingrédient de forge :$(br)  $(#E7231F)Champignons$()"
+  },
+  {
+   "type": "patchouli:smithing",
+   "title": "Armures mycélisées",
+   "recipe": "cosmeticarmoursmod:toadstool_helmet_red_rec",
+   "recipe2": "cosmeticarmoursmod:toadstool_chestplate_red_rec",
+   "text": "    Les casques peuvent être$(br)         remplacés par des couronnes !"
+  },
+  {
+   "type": "patchouli:smithing",
+   "title": "Armures mycélisées",
+   "recipe": "cosmeticarmoursmod:toadstool_leggings_red_rec",
+   "recipe2": "cosmeticarmoursmod:toadstool_boots_red_rec",
+   "text": "    N'oublie pas d'utiliser$(br)    ton modèle de style d'armure !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Armures voilées",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/styles/shrouded.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Armures voilées",
+   "recipe": "cosmeticarmoursmod:armour_style_template_shrouded_rec",
+   "text": "Tapie dans l'ombre, une chose rôde, prête à frapper. Fais en sorte que ce soit toi qui sois voilé de ténèbres, et non tes ennemis..$(br)$(o)Très effrayant~$(br2)- Ingrédient de forge :$(br)  $(#251B15)Charbons$()"
+  },
+  {
+   "type": "patchouli:smithing",
+   "title": "Armures voilées",
+   "recipe": "cosmeticarmoursmod:shrouded_helmet_rec",
+   "recipe2": "cosmeticarmoursmod:shrouded_chestplate_rec",
+   "text": "    Les casques peuvent être$(br)         remplacés par des couronnes !"
+  },
+  {
+   "type": "patchouli:smithing",
+   "title": "Armures voilées",
+   "recipe": "cosmeticarmoursmod:shrouded_leggings_rec",
+   "recipe2": "cosmeticarmoursmod:shrouded_boots_rec",
+   "text": "    N'oublie pas d'utiliser$(br)    ton modèle de style d'armure !"
+  }
+ ]
+}

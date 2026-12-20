@@ -1,0 +1,16 @@
+{
+ "name": "Onguent de vol",
+ "icon": "enchanted:flying_ointment",
+ "category": "enchanted:kettle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "L'onguent de vol est un liquide qui semble défier la gravité. Tout ce qui en est imprégné acquiert la faculté de voler, y compris les joueurs qui le boivent.$(br2)Sert à imprégner les balais."
+  },
+  {
+   "type": "enchanted:kettle_recipe",
+   "recipe": "enchanted:kettle/flying_ointment"
+  }
+ ],
+ "read_by_default": true
+}

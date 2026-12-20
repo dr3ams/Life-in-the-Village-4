@@ -1,0 +1,18 @@
+{
+ "modifier_id": "tconstruct:sliver",
+ "text": [
+  {
+   "text": "Donne au bâton 3 emplacements internes par niveau, chacun contenant 32 boules de slime."
+  },
+  {
+   "text": "Permet de changer la boule de slime sélectionnée à l'interaction, entre les trois options ou en ignorant le carquois gluant. Peut nécessiter une configuration à l'établi de modificateurs pour éviter un conflit avec le lancer des boules de slime.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Pas de niveau max",
+  "Nécessite 1 emplacement d'aptitude par niveau",
+  "Nécessite Boule de slime"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "name": "Éclipse totale",
+ "icon": "minecraft:clock",
+ "category": "enchanted:world",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Éclipse totale",
+   "text": "Couvre le ciel de ténèbres et occulte le soleil. $(br2)(Règle l'heure sur minuit)"
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:total_eclipse"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Éclipse totale",
+   "text": "Couvre le ciel de ténèbres et occulte le soleil. $(br2)(Règle l'heure sur minuit)"
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:total_eclipse_charged"
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,16 @@
+{
+ "modifier_id": "tconstruct:melting",
+ "text": [
+  {
+   "text": "Fait fondre les objets lâchés et les entités attaquées dans le réservoir de l'outil. Le maximum de fluide par coup est atteint vers 4 de dégâts pour la plupart des monstres. Augmente aussi la capacité du réservoir de l'outil de 1000 mb. "
+  },
+  {
+   "text": "Le fluide fondu peut être vidé en interagissant avec un réservoir ou un drain en tenant l'outil ou la pièce d'armure."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "name": "Talisman",
+ "icon": "enchanted:circle_talisman",
+ "category": "enchanted:binding",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Talisman",
+   "text": "Ce rite de liaison sert à lier des cercles de craie de la bonne configuration à un talisman de cercle. Ces cercles peuvent ensuite être posés ailleurs grâce au talisman, et le cercle lié est libéré dans le monde."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:bind_talisman"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Talisman",
+   "text": "Ce rite de liaison sert à lier des cercles de craie de la bonne configuration à un talisman de cercle. Ces cercles peuvent ensuite être posés ailleurs grâce au talisman, et le cercle lié est libéré dans le monde."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:bind_talisman_charged"
+  }
+ ],
+ "read_by_default": true
+}

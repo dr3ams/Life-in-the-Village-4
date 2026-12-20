@@ -1,0 +1,12 @@
+{
+ "name": "Chaîne de Bateau",
+ "icon": "littlelogistics:spring",
+ "category": "littlelogistics:items",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:spring",
+   "text": "Sert à relier des bateaux ou des wagons entre eux. Fais un clic droit sur les véhicules dans l'ordre pour former un train. Un train ne peut avoir qu'un seul remorqueur/une seule locomotive et pas de boucle. Se casse si les véhicules sont trop éloignés."
+  }
+ ]
+}

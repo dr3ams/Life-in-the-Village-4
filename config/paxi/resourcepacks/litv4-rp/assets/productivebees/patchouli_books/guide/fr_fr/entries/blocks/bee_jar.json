@@ -1,0 +1,12 @@
+{
+ "name": "Bocal à abeille",
+ "icon": "productivebees:jar_oak",
+ "category": "productivebees:blocks",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "productivebees:jar_oak",
+   "text": "Montre ta collection d'abeilles au monde entier avec ce beau récipient en verre, parfait pour accueillir une abeille. Utilise un entonnoir ou un tuyau pour y insérer une $(l:items/bee_cage)cage à abeilles$(/l) contenant l'abeille de ton choix."
+  }
+ ]
+}

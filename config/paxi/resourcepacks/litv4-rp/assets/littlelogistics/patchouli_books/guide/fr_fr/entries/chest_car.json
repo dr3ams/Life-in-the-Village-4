@@ -1,0 +1,19 @@
+{
+ "name": "Wagon de Coffre",
+ "icon": "littlelogistics:chest_car",
+ "category": "littlelogistics:trains",
+ "pages": [
+  {
+   "type": "patchouli:entity",
+   "entity": "littlelogistics:chest_car",
+   "scale": 0.6,
+   "offset": 0.5,
+   "text": "Un wagon simple qui transporte des objets, comme un wagonnet-coffre."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:chest_car",
+   "text": "Le wagon doit être à quai et faire partie d'un train pour interagir avec les entonnoirs."
+  }
+ ]
+}

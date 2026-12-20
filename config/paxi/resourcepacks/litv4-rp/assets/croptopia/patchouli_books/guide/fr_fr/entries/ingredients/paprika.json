@@ -1,0 +1,12 @@
+{
+ "name": "Paprika",
+ "icon": "croptopia:paprika",
+ "category": "croptopia:ingredients",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:paprika",
+   "text": "Recette du paprika."
+  }
+ ]
+}
