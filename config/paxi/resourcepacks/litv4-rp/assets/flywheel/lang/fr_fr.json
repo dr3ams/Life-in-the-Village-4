@@ -1,0 +1,14 @@
+{
+ "argument.flywheel_backend.id.unknown": "Moteur « %s » inconnu",
+ "command.flywheel.backend.get": "Le moteur Flywheel actuel est « %s »",
+ "command.flywheel.backend.set": "Le moteur Flywheel est maintenant « %s »",
+ "command.flywheel.backend.set.unavailable": "Le moteur demandé « %s » n'est pas disponible",
+ "command.flywheel.limit_updates.get.off": "La limitation des mises à jour est actuellement désactivée",
+ "command.flywheel.limit_updates.get.on": "La limitation des mises à jour est actuellement activée",
+ "command.flywheel.limit_updates.set.off": "La limitation des mises à jour est maintenant désactivée",
+ "command.flywheel.limit_updates.set.on": "La limitation des mises à jour est maintenant activée",
+ "command.flywheel.use_light_directions.get.off": "Les directions de lumière ne sont pas utilisées",
+ "command.flywheel.use_light_directions.get.on": "Les directions de lumière sont utilisées",
+ "command.flywheel.use_light_directions.set.off": "Directions de lumière désactivées",
+ "command.flywheel.use_light_directions.set.on": "Directions de lumière activées"
+}

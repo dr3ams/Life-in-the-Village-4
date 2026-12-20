@@ -1,0 +1,12 @@
+{
+ "name": "Barre protéinée",
+ "icon": "croptopia:protein_bar",
+ "category": "croptopia:snacks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:protein_bar",
+   "text": "Recette de la barre protéinée."
+  }
+ ]
+}

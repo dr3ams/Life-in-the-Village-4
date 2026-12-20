@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:snowdrift",
+ "text": [
+  {
+   "text": "Laisse une traînée de neige dans les biomes froids comme un golem de neige. Le rayon de la traînée peut être augmenté avec Étendu."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

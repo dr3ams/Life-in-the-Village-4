@@ -1,0 +1,8 @@
+{
+ "enchantment.usefulspyglass.marking": "Marquage",
+ "enchantment.usefulspyglass.marking.desc": "Appuyer sur la touche d'attaque marque les créatures observées à la longue-vue.",
+ "enchantment.usefulspyglass.precision": "Précision",
+ "enchantment.usefulspyglass.precision.desc": "Tenir une longue-vue dans la seconde main et s'accroupir avec une arme à distance procure un zoom. Les projectiles gagnent une précision parfaite et infligent des dégâts supplémentaires.",
+ "enchantment.usefulspyglass.spotter": "Guetteur",
+ "enchantment.usefulspyglass.spotter.desc": "Appuyer sur la touche d'attaque en regardant dans une longue-vue invoque un œil d'Ender qui marque en continu les entités proches de la position visée."
+}

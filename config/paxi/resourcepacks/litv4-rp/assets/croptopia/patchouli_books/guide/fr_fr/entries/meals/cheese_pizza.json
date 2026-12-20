@@ -1,0 +1,12 @@
+{
+ "name": "Pizza aux fromages",
+ "icon": "croptopia:cheese_pizza",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:cheese_pizza",
+   "text": "Recette d'une pizza aux fromages."
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "name": "Rites de créature",
+ "description": "Les rites de créature servent à modifier ou limiter le comportement des créatures prises dans le cercle. Ils peuvent souvent servir de protection.",
+ "icon": "minecraft:creeper_head",
+ "sortnum": 0
+}

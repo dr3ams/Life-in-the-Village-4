@@ -1,0 +1,14 @@
+{
+ "tool": "tconstruct:javelin",
+ "text": [
+  {
+   "text": "Le javelot est une arme hybride mêlée/distance qui sert aux attaques rapprochées comme en lancer pour attaquer de loin."
+  }
+ ],
+ "properties": [
+  "+3 de dégâts d'attaque",
+  "1,1 de vitesse d'attaque",
+  "Additionne les stats de toutes les pièces",
+  "Lancer"
+ ]
+}

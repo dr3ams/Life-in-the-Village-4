@@ -1,0 +1,19 @@
+{
+ "name": "Abeille de diamant",
+ "icon": "minecraft:diamond",
+ "read_by_default": true,
+ "category": "productivebees:bees_hive",
+ "flag": "productivebees:diamond",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille de diamant",
+   "text": "Obtenue en croisant une $(l:bees/wild/ender)abeille de l'Ender$(/l) et une $(l:bees/hive/lapis)abeille de lapis-lazuli$(/l).",
+   "anchor": "diamond"
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:configurable_bee{type:'productivebees:diamond'}"
+  }
+ ]
+}

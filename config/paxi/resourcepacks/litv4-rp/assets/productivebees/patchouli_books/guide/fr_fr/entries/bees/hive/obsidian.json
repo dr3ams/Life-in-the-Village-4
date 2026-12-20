@@ -1,0 +1,19 @@
+{
+ "name": "Abeille d'obsidienne",
+ "icon": "minecraft:obsidian",
+ "read_by_default": true,
+ "category": "productivebees:bees_hive",
+ "flag": "productivebees:obsidian",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille d'obsidienne",
+   "text": "Obtenue en croisant une $(l:bees/wild/magmatic)abeille magmatique$(/l) et une $(l:bees/solitary/sweat)abeille de la sueur$(/l).",
+   "anchor": "obsidian"
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:configurable_bee{type:'productivebees:obsidian'}"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Vaudou",
+ "icon": "enchanted:voodoo_poppet",
+ "category": "enchanted:infusing_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les poupées vaudou, contrairement à la plupart des autres poupées, sont des effigies servant à transférer les dégâts de la poupée vers une cible."
+  },
+  {
+   "type": "enchanted:spinning_wheel_recipe",
+   "recipe": "enchanted:spinning/voodoo_poppet"
+  }
+ ],
+ "read_by_default": true,
+ "priority": false
+}

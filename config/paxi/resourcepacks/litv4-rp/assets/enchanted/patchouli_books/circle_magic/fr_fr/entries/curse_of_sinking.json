@@ -1,0 +1,18 @@
+{
+ "name": "Malédiction d'enlisement",
+ "icon": "minecraft:water_bucket",
+ "category": "enchanted:curses",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Malédiction d'enlisement",
+   "text": "Maudit la victime pour qu'elle devienne plus lourde dans l'eau comme dans les airs. $(br2)À accomplir pendant un orage."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:curse_sinking"
+  }
+ ],
+ "read_by_default": true,
+ "sortnum": 2
+}

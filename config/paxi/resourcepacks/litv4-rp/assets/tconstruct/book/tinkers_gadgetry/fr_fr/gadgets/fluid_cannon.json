@@ -1,0 +1,14 @@
+{
+ "title": "Canon à fluide",
+ "item": "tconstruct:end_fluid_cannon",
+ "text": [
+  {
+   "text": "Le canon à fluide de Thruul est plutôt cool, mais je me trouve limité par la capacité de fluide. Combiner shulker et métal de chevalier m'a permis de tirer plus vite et de contenir plus de fluide, mais sans égaler la puissance de la conception de Nemea.",
+   "paragraph": true
+  },
+  {
+   "text": "Le design d'origine est probablement encore meilleur pour poser des blocs puisqu'il utilise moins de fluide, mais mon design se débrouille aussi très bien avec les outils.",
+   "paragraph": true
+  }
+ ]
+}

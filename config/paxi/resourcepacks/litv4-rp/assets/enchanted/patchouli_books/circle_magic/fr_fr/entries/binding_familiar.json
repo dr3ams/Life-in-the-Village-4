@@ -1,0 +1,17 @@
+{
+ "name": "Familier",
+ "icon": "enchanted:arthana",
+ "category": "enchanted:binding",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Familier",
+   "text": "Utilise ce rite pour te lier un familier, qui peut apporter des bonus aux sorcières. Le chapitre Familiers de L'Art de la sorcellerie en parle plus en détail."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:bind_familiar"
+  }
+ ],
+ "read_by_default": true
+}

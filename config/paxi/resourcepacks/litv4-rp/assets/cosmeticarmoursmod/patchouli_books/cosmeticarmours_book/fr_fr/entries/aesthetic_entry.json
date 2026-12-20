@@ -1,0 +1,486 @@
+{
+ "name": "Armures esthétiques",
+ "icon": "cosmeticarmoursmod:steampunkers_tophat_f_helmet",
+ "category": "cosmeticarmoursmod:crown_category",
+ "sortnum": 6,
+ "read_by_default": "true",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Armures esthétiques",
+   "text": "Ces armures misent uniquement sur l'esthétique : elles n'ont pas de rôle précis et ne sont pas particulièrement défensives.$(br2)Leur rôle principal est d'avoir de la classe !$(br2)Les recettes sont affichées sur les pages suivantes !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Armures esthétiques",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/aestheticpic.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Steampunk (femme)",
+   "anchor": "steampunker",
+   "item": "cosmeticarmoursmod:steampunkers_tophat_f_helmet",
+   "text": "Un ensemble qui donne une vraie ambiance steampunk !$(br2)Il comprend un haut-de-forme orné de lunettes et d'une plume !$(br2)Très élégant !$(br2)Nécessite des $(l:cosmeticarmoursmod:aesthetic_entry#steam_goggles)lunettes de steampunk$() pour être fabriqué !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Steampunk (femme)",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/steampunkf.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Steampunk (femme)",
+   "recipe": "cosmeticarmoursmod:steampunkers_tophat_f_rec",
+   "recipe2": "cosmeticarmoursmod:steampunkers_waistcoat_f_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Steampunk (femme)",
+   "recipe": "cosmeticarmoursmod:steampunkers_stockings_f_rec",
+   "recipe2": "cosmeticarmoursmod:steampunkers_skirt_f_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Steampunk (homme)",
+   "item": "cosmeticarmoursmod:steampunkers_tophat_helmet",
+   "text": "Un ensemble qui donne une vraie ambiance steampunk !$(br2)Il comprend un grand haut-de-forme orné de lunettes et d'une plume !$(br2)Très distingué !$(br2)Nécessite des $(l:cosmeticarmoursmod:aesthetic_entry#steam_goggles)lunettes de steampunk$() pour être fabriqué !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Steampunk (homme)",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/steampunkm.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Steampunk (homme)",
+   "recipe": "cosmeticarmoursmod:steampunkers_tophat_m_rec",
+   "recipe2": "cosmeticarmoursmod:steampunkers_waistcoat_m_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Steampunk (homme)",
+   "recipe": "cosmeticarmoursmod:steampunkers_trousers_m_rec",
+   "recipe2": "cosmeticarmoursmod:steampunkers_boots_m_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Survivant de l'hiver",
+   "item": "cosmeticarmoursmod:blue_ushanka_hat_helmet",
+   "text": "Parfait pour l'exploration arctique !$(br2)Cet ensemble te gardera au chaud et bien à l'aise !$(br2)Disponible en $(#5D5E89)bleu$(), $(#845E4F)marron$() et $(#686868)gris$() !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Survivant de l'hiver",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/winterwear1.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/winterwear2.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/winterwear3.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Survivant de l'hiver",
+   "recipe": "cosmeticarmoursmod:ushanka_blue_rec",
+   "recipe2": "cosmeticarmoursmod:winter_survivalist_coat_blue"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Survivant de l'hiver",
+   "recipe": "cosmeticarmoursmod:winter_survivalist_trousers_blue",
+   "recipe2": "cosmeticarmoursmod:winter_survivalist_boots_blue"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Écharpes",
+   "item": "cosmeticarmoursmod:scarf_red_chestplate",
+   "text": "Ces écharpes élégantes peuvent être teintes dans les $(thing)16 couleurs$() !$(br2)Elles te tiennent chaud et ont fière allure !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Écharpes",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/scarf1.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/scarf2.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/scarf3.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Écharpes",
+   "recipe": "cosmeticarmoursmod:scarf_white_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Écharpes",
+   "recipe": "cosmeticarmoursmod:w_scarf_to_red_rec",
+   "text": "Ajoute simplement de la teinture à ton écharpe blanche pour la colorer !$(br2)Tu t'es trompé de couleur ?$(br2)Il suffit de la $(l:cosmeticarmoursmod:materials_entry#dye_washing)laver$() !"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Jupes colorées",
+   "item": "cosmeticarmoursmod:red_skirt_boots",
+   "text": "Cet ensemble mignon peut être teint dans les $(thing)16 couleurs$() !$(br2)Et en plus, il existe aussi en version à carreaux !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Jupes colorées",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/skirt1.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/skirt2.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/skirt3.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Jupes colorées",
+   "recipe": "cosmeticarmoursmod:top_rec",
+   "text": "Ajoute simplement de la teinture à tes vêtements blancs pour les colorer !$(br2)Tu t'es trompé de couleur ?$(br2)Il suffit de les $(l:cosmeticarmoursmod:materials_entry#dye_washing)laver$() !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Jupes colorées",
+   "recipe": "cosmeticarmoursmod:thighhigh_rec",
+   "recipe2": "cosmeticarmoursmod:skirt_rec"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Jupes colorées",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/plaid1.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/plaid2.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/plaid3.png"
+   ],
+   "border": "true",
+   "text": "Un autre style de jupe à carreaux !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Jupes colorées",
+   "recipe": "cosmeticarmoursmod:red_sock_skirt_2_plaid",
+   "recipe2": "cosmeticarmoursmod:red_skirt_2_plaid"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Kitsune",
+   "anchor": "kitsune",
+   "item": "cosmeticarmoursmod:kitsune_mask_helmet",
+   "text": "Un masque et un kimono inspirés du yōkai kitsune !$(br2)Ne donne pas à son porteur le pouvoir de se métamorphoser~$(br2)Le masque nécessite un $(l:cosmeticarmoursmod:halloween_entry#halloween_masks)masque en papier uni$() pour être fabriqué !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Kitsune",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/kitsune.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Kitsune",
+   "recipe": "cosmeticarmoursmod:kitsune_mask_rec",
+   "recipe2": "cosmeticarmoursmod:kitsune_kimono_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Kitsune",
+   "recipe": "cosmeticarmoursmod:kitsune_kimono_lower_rec",
+   "recipe2": "cosmeticarmoursmod:kitsune_shoes_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Toges",
+   "item": "cosmeticarmoursmod:regular_laurel_helmet",
+   "text": "Une toge de style romain !$(br2)La ceinture peut être teinte en $(#AF2D25)rouge$(), en $(#3A4AAE)bleu$() ou en un royal $(#9743CD)violet$() !$(br2)Elle est aussi livrée avec une couronne de laurier !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Toges",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/toga1.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/toga2.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/toga3.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Toges",
+   "recipe": "cosmeticarmoursmod:laurel_rec",
+   "recipe2": "cosmeticarmoursmod:toga_red_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Toges",
+   "recipe": "cosmeticarmoursmod:lower_toga_rec",
+   "recipe2": "cosmeticarmoursmod:roman_footwear_rec"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Toges",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/toga4.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Toges",
+   "recipe": "cosmeticarmoursmod:gold_laurel_rec",
+   "text": "Une couronne de laurier dorée est aussi disponible !$(br2)Pour une touche royale en plus !"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Barrettes",
+   "item": "cosmeticarmoursmod:heart_hairpin_helmet",
+   "text": "De mignonnes barrettes !$(br2)Disponibles en cœur, étoile, goutte d'eau, feuille, citrouille, flocon de neige et lune !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Barrettes",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/hairpin1.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/hairpin2.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/hairpin3.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/hairpin4.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/hairpin5.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/hairpin6.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/hairpin7.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Barrettes",
+   "recipe": "cosmeticarmoursmod:heart_hairpin_rec",
+   "recipe2": "cosmeticarmoursmod:star_hairpin_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Barrettes",
+   "recipe": "cosmeticarmoursmod:water_hairpin_rec",
+   "recipe2": "cosmeticarmoursmod:leaf_hairpin_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Barrettes",
+   "recipe": "cosmeticarmoursmod:pumpkin_hairpin_rec",
+   "recipe2": "cosmeticarmoursmod:snowflake_hairpin_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Barrettes",
+   "recipe": "cosmeticarmoursmod:moon_hairpin_rec"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Oreilles d'elfe",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/elf2.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/elf3.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/elf4.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/elf5.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Oreilles d'elfe",
+   "recipe": "cosmeticarmoursmod:elf_ears_craft_rec",
+   "text": "Une paire d'oreilles d'elfe pointues !$(br)Un trait iconique des peuples de fantasy, de science-fiction et de Noël !$(br2)Les teintes de peau peuvent être changées dans un $(thing)établi$() !"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Fourreaux d'épée",
+   "item": "cosmeticarmoursmod:sword_sheath_iron_chestplate",
+   "text": "Un fourreau d'épée pour garder ton arme en sécurité tout en l'ayant sous la main !$(br2)Parfait pour tout aventurier !$(br2)$(o)Les épées n'en sortent pas, cependant..$(br2)$(o)(Cet objet est purement cosmétique)"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Fourreaux d'épée",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/occupational/swordsheath1.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/swordsheath2.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/swordsheath3.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/swordsheath4.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/swordsheath5.png",
+    "cosmeticarmoursmod:textures/gui/entries/occupational/swordsheath6.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Fourreaux d'épée",
+   "text": "Toute épée vanilla fonctionne !$(br2)$(o)(Fabriquer un fourreau d'épée consomme ton épée !)",
+   "recipe": "cosmeticarmoursmod:sword_sheath_empty_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Fourreaux d'épée",
+   "recipe": "cosmeticarmoursmod:sword_sheath_iron_rec",
+   "recipe2": "cosmeticarmoursmod:sword_sheath_diamond_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Sacoches",
+   "item": "cosmeticarmoursmod:empty_satchel_chestplate",
+   "text": "De jolies sacoches pour tes affaires !$(br2)Elles peuvent aussi être remplies de fioles de potions d'amélioration ou d'affaiblissement !$(br2)$(o)(Cet objet est purement cosmétique)"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Sacoches",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/satchel1.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/satchel2.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/satchel3.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Sacoches",
+   "recipe": "cosmeticarmoursmod:empty_satchel_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Sacoches",
+   "text": "$(o)(Les fioles d'eau fonctionnent pour celles-ci !)",
+   "recipe": "cosmeticarmoursmod:potion_satchel_pos_rec",
+   "recipe2": "cosmeticarmoursmod:potion_satchel_neg_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Casques audio et cache-oreilles",
+   "item": "cosmeticarmoursmod:empty_satchel_chestplate",
+   "text": "Tu veux garder tes oreilles bien au chaud ?$(br2)Les cache-oreilles sont faits pour toi !$(br2)Elles sont déjà assez au chaud ? Tu préfères écouter des « sons de dingue » ?$(br2)Un casque audio serait parfait !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Casques audio et cache-oreilles",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/headphones1.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/headphones2.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/headphones3.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Casques audio et cache-oreilles",
+   "recipe": "cosmeticarmoursmod:wooden_headphones_rec",
+   "recipe2": "cosmeticarmoursmod:wooden_headphones_cat_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Casques audio et cache-oreilles",
+   "recipe": "cosmeticarmoursmod:blue_headphones_rec",
+   "recipe2": "cosmeticarmoursmod:pink_earmuffs_cat_rec"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Chapeau grenouille",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/froggy1.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Chapeau grenouille",
+   "recipe": "cosmeticarmoursmod:froggy_hat_rec",
+   "text": "Un chapeau grenouille !$(br2)Mignon et rigolo !$(br2)$(o)- Propriété de Rana"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Chapeaux axolotl",
+   "item": "cosmeticarmoursmod:axolotl_hat_lucy_helmet",
+   "text": "Tellement de mignonnerie dans un seul accessoire que nous n'avons pas pu en mettre plus !$(br2)Disponible dans les 5 variantes classiques, ainsi que dans l'ultra-rare $(#95E666)axolotl vert$() !$(br2)$(o)Adorable !!!"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Chapeaux axolotl",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/axolotl1.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/axolotl2.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/axolotl3.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/axolotl4.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/axolotl5.png",
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/axolotl6.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Chapeaux axolotl",
+   "recipe": "cosmeticarmoursmod:axolotl_hat_lucy_rec",
+   "recipe2": "cosmeticarmoursmod:axolotl_hat_brown_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Chapeaux axolotl",
+   "recipe": "cosmeticarmoursmod:axolotl_hat_yellow_rec",
+   "recipe2": "cosmeticarmoursmod:axolotl_hat_cyan_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Chapeaux axolotl",
+   "recipe": "cosmeticarmoursmod:axolotl_hat_blue_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Chapeaux axolotl",
+   "recipe": "cosmeticarmoursmod:axolotl_hat_green_rec"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Têtes d'œuf",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/aesthetic/egghead1.png"
+   ],
+   "border": "true",
+   "text": "    œuf!! ŒUf !? L'ŒUF ?! 🥚"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Têtes d'œuf",
+   "recipe": "cosmeticarmoursmod:egghead_rec",
+   "recipe2": "cosmeticarmoursmod:egghead_sniffer_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Lunettes de steampunk",
+   "anchor": "steam_goggles",
+   "recipe": "cosmeticarmoursmod:steampunk_goggles_rec",
+   "text": "Ces lunettes peuvent se porter, mais elles servent surtout à fabriquer les ensembles $(l:cosmeticarmoursmod:aesthetic_entry#steampunker)steampunk$() !$(br2)Elles peuvent paraître un peu bizarres sur certaines apparences de joueur !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Casquette plate du Yorkshire",
+   "recipe": "cosmeticarmoursmod:yorkshire_cap_rec",
+   "text": "La casquette plate d'un homme du Yorkshire !$(br2)Elle donne une vraie allure rurale et travailleuse.$(br2)Va très bien avec l'$(l:cosmeticarmoursmod:occupational_entry#agricultural)ensemble agricole$() !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Haut-de-forme noir",
+   "recipe": "cosmeticarmoursmod:black_tophat_rec",
+   "text": "Un élégant haut-de-forme !$(br2)$(o)Attention aux portes trop basses !$()"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Cigarette",
+   "recipe": "cosmeticarmoursmod:cigarette_rec",
+   "text": "$(o)- Fumer tue !$()"
+  }
+ ]
+}

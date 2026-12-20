@@ -1,0 +1,6 @@
+{
+ "name": "Abeilles professionnelles",
+ "description": "En plus des abeilles qui produisent des ressources, quelques-unes ont des tâches spéciales.",
+ "icon": "minecraft:wooden_hoe",
+ "parent": "productivebees:bees"
+}

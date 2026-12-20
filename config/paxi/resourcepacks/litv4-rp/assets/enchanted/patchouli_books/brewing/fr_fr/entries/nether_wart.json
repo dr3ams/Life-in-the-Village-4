@@ -1,0 +1,16 @@
+{
+ "name": "Verrue du Nether",
+ "icon": "minecraft:nether_wart",
+ "category": "enchanted:cauldron",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Bien que coûteuse, la verrue du Nether peut être synthétisée dans un chaudron si la sorcière n'en trouve pas par les moyens habituels.$(br2)On déconseille de le faire, car c'est à la fois cher et peu efficace."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/nether_wart"
+  }
+ ],
+ "read_by_default": true
+}

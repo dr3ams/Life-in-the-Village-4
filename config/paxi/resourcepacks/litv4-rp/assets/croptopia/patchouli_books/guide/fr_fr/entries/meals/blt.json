@@ -1,0 +1,12 @@
+{
+ "name": "Sandwich BLT",
+ "icon": "croptopia:blt",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:blt",
+   "text": "Recette d'un sandwich BLT."
+  }
+ ]
+}

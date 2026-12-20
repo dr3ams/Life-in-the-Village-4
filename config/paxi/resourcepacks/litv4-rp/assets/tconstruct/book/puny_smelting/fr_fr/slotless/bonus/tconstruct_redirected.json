@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:redirected",
+ "text": [
+  {
+   "text": "Redirige la flèche dans la direction qu'elle suivait déjà."
+  }
+ ],
+ "effects": [
+  "Copie le trait de la tête",
+  "Un seul niveau",
+  "Sans emplacement"
+ ]
+}

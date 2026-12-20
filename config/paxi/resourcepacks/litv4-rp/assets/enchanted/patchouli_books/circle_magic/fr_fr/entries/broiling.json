@@ -1,0 +1,17 @@
+{
+ "name": "Grillade",
+ "icon": "minecraft:beef",
+ "category": "enchanted:world",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Grillade",
+   "text": "Cuit rapidement tous les aliments crus présents dans le cercle. $(br2)La chaleur étant intense, une partie de la nourriture risque de brûler."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:broiling"
+  }
+ ],
+ "read_by_default": true
+}

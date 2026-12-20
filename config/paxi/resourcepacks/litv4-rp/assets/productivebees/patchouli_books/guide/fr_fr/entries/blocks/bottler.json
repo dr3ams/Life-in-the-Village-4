@@ -1,0 +1,39 @@
+{
+ "name": "Embouteilleuse",
+ "icon": "productivebees:bottler",
+ "category": "productivebees:blocks",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "productivebees:bottler",
+   "text": "Sert à mettre en bouteille le miel et d'autres liquides. Le miel peut être pompé sur le côté, ou l'embouteilleuse peut être placée à côté d'une centrifugeuse pour se remplir automatiquement.$(br2)L'embouteilleuse, avec un piston, permet aussi de mettre des abeilles en bouteille : voir la $(l:genetics/transferring)page de génétique$(/l)."
+  },
+  {
+   "type": "multiblock",
+   "name": "Embouteilleuse avec centrifugeuse",
+   "multiblock": {
+    "mapping": {
+     "H": "productivebees:centrifuge",
+     "E": "productivebees:bottler"
+    },
+    "pattern": [
+     [
+      "H",
+      "E"
+     ],
+     [
+      "0",
+      " "
+     ]
+    ],
+    "symmetrical": true,
+    "offset": [
+     0,
+     1,
+     0
+    ]
+   },
+   "enable_visualize": false
+  }
+ ]
+}

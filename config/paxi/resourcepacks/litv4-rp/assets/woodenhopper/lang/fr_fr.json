@@ -1,0 +1,5 @@
+{
+ "block.woodenhopper.wooden_hopper": "Entonnoir en bois",
+ "block.woodenhopper.wooden_hopper.desc.cannotAbsorbItemsFromInventories": "Ne peut pas aspirer les objets des inventaires situés au-dessus.",
+ "block.woodenhopper.wooden_hopper.desc.cannotAbsorbItemsFromWorld": "Ne peut pas aspirer les objets posés au-dessus."
+}

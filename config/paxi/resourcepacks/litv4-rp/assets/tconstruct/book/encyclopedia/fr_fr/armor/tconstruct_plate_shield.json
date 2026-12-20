@@ -1,0 +1,17 @@
+{
+ "tool": "tconstruct:plate_shield",
+ "text": [
+  {
+   "text": "Le bouclier en plaques est un bouclier très défensif, offrant une grande puissance de blocage au prix de la vitesse en bloquant."
+  }
+ ],
+ "properties": [
+  "Stats de défense complètes",
+  "Bloque 100 de dégâts",
+  "Angle de blocage de 180°",
+  "20% de vitesse de blocage",
+  "2 emplacements d'amélioration",
+  "3 emplacements de défense",
+  "2 traits de matériau"
+ ]
+}

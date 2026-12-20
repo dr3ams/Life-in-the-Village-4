@@ -1,0 +1,16 @@
+{
+ "name": "Améliorations de calice",
+ "icon": "enchanted:chalice_filled",
+ "category": "enchanted:altars",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Un calice peut être posé sur un autel pour augmenter sa capacité de puissance. $(br2)$(bold)Calice$() +1x capacité de puissance$(br)$(bold)Calice rempli$() +2x capacité de puissance.$(br2)On remplit un calice en faisant un clic droit dessus avec de la soupe de redstone."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:chalice"
+  }
+ ],
+ "read_by_default": true
+}

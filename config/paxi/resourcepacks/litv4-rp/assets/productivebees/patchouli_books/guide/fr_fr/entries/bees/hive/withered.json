@@ -1,0 +1,19 @@
+{
+ "name": "Abeille flétrie",
+ "icon": "productivebees:wither_skull_chip",
+ "read_by_default": true,
+ "category": "productivebees:bees_hive",
+ "flag": "productivebees:withered",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille flétrie",
+   "text": "S'obtient en donnant une rose de Wither à une $(l:bees/hive/skeletal)abeille squelettique$(/l).",
+   "anchor": "withered"
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:configurable_bee{type:'productivebees:withered'}"
+  }
+ ]
+}

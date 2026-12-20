@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:reach",
+ "text": [
+  {
+   "text": "Augmente de 1 bloc par niveau la distance maximale à laquelle cet outil peut miner, poser des blocs et attaquer des monstres."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 2 niveaux",
+  "Nécessite 1 emplacement d'aptitude par niveau"
+ ]
+}

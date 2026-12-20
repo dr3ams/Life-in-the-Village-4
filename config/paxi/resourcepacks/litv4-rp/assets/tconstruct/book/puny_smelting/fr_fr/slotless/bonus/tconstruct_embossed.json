@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:embossed",
+ "text": [
+  {
+   "text": "Tu te sens puissant après avoir vaincu ce boss ? Eh bien, prends cette puissance et mets-la dans tes outils !"
+  }
+ ],
+ "effects": [
+  "Ajoute un emplacement d'amélioration",
+  "Un seul niveau",
+  "Sans emplacement"
+ ]
+}

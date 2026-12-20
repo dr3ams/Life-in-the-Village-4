@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:bounce",
+ "text": [
+  {
+   "text": "Fait rebondir les flèches sur un bloc au lieu de s'arrêter. Le premier niveau permet un seul rebond, chaque niveau suivant ajoute jusqu'à 2 rebonds."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 3 niveaux",
+  "Nécessite 1 emplacement d'amélioration par niveau"
+ ]
+}

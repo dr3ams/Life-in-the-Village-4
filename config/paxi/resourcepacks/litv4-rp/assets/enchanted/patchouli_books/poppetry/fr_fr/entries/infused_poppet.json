@@ -1,0 +1,17 @@
+{
+ "name": "Poupées imprégnées",
+ "icon": "enchanted:infused_poppet",
+ "category": "enchanted:creating_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La poupée imprégnée est une version améliorée de la poupée qui renforce les effets de la figurine. Elle peut remplacer une poupée normale dans un rouet.$(br2)Les poupées imprégnées n'ont aucun risque d'échec."
+  },
+  {
+   "type": "enchanted:spinning_wheel_recipe",
+   "recipe": "enchanted:spinning/infused_poppet"
+  }
+ ],
+ "read_by_default": false,
+ "priority": false
+}

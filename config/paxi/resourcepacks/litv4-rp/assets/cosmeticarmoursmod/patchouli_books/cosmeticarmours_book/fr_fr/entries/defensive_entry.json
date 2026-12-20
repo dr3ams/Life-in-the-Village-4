@@ -1,0 +1,207 @@
+{
+ "name": "Armures défensives",
+ "icon": "cosmeticarmoursmod:gilded_netherite_helmet",
+ "category": "cosmeticarmoursmod:crown_category",
+ "sortnum": 7,
+ "read_by_default": "true",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Armures défensives",
+   "text": "Ces armures sont particulièrement solides et rivalisent avec les ensembles d'armure vanilla !$(br2)Chacune est parfaite pour l'aventure et le combat !$(br2)Apporte-nous de nombreuses victoires, $(playername) !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Armures défensives",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/defensivepic.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Centurion",
+   "item": "cosmeticarmoursmod:centurions_helmet_helmet",
+   "text": "Un centurion de style romain !$(br2)Cet ensemble donne une utilité de plus au cuivre, et il a une allure très robuste !$(br2)Ses caractéristiques sont équivalentes à celles de l'armure en fer !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Centurion",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/defensive/centurion.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Centurion",
+   "recipe": "cosmeticarmoursmod:centurions_helmet_rec",
+   "recipe2": "cosmeticarmoursmod:centurion_cuirass"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Centurion",
+   "recipe": "cosmeticarmoursmod:centurion_grieves_rec",
+   "recipe2": "cosmeticarmoursmod:centurion_pteruges_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Cuivre antique",
+   "item": "cosmeticarmoursmod:ancient_copper_helmet",
+   "text": "Une armure en cuivre antique d'une époque lointaine..$(br2)Sert de remplacement à l'armure en cuivre vanilla !$(br2)$(o)Ou bien..$()$(br2)Sert de design alternatif pour l'armure en cuivre !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Cuivre antique",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/defensive/ancientcopper.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Cuivre antique",
+   "recipe": "cosmeticarmoursmod:ancient_copper_helmet_rec",
+   "recipe2": "cosmeticarmoursmod:ancient_copper_chestplate_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Cuivre antique",
+   "recipe": "cosmeticarmoursmod:anicent_copper_leggings_rec",
+   "recipe2": "cosmeticarmoursmod:ancient_copper_boots_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Costume de camouflage",
+   "item": "cosmeticarmoursmod:ghillie_suit_helmet",
+   "text": "Sans être particulièrement défensive au sens traditionnel, cette armure est parfaite pour les attaques surprises et l'esquive !$(br2)Peut-être visible à découvert, mais bien placé, tu pourrais passer inaperçu dans la végétation."
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Costume de camouflage",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/defensive/ghillesuit.png"
+   ],
+   "border": "true",
+   "text": "Fais juste attention à la fleur derrière ta tête !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Costume de camouflage",
+   "recipe": "cosmeticarmoursmod:ghillie_suit_helm_rec",
+   "recipe2": "cosmeticarmoursmod:ghillie_suit_chestpiece_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Costume de camouflage",
+   "recipe": "cosmeticarmoursmod:ghillie_suit_leggings_rec",
+   "recipe2": "cosmeticarmoursmod:ghillie_suit_boots_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Tortue",
+   "item": "minecraft:turtle_helmet",
+   "text": "Ah oui, la plus défensive des créatures : il y a beaucoup à apprendre de la tortue.$(br2)Te permet de te fondre dans un groupe de tortues, peut-être..$(br2)Caractéristiques équivalentes à celles de l'armure en fer !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Tortue",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/defensive/turtle.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Tortue",
+   "recipe": "minecraft:turtle_helmet",
+   "recipe2": "cosmeticarmoursmod:turtle_chestplate_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Tortue",
+   "recipe": "cosmeticarmoursmod:turtle_leggings_rec",
+   "recipe2": "cosmeticarmoursmod:turtle_boots_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Chevaliers",
+   "item": "cosmeticarmoursmod:red_knight_helmet_helmet",
+   "text": "Un ensemble d'armure de chevalier !$(br2)Disponible en $(#A12723)rouge$(), $(#353A9E)bleu$(), $(#71B91A)vert clair$(), $(#F17716)orange$() et $(#FDA4BA)rose$() !$(br2)Parfait pour les combats en équipe !$(br2)Protège aussi bien que le fer vanilla !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Chevaliers",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/defensive/knight.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Chevaliers",
+   "recipe": "cosmeticarmoursmod:red_knight_armour_helmet_rec",
+   "recipe2": "cosmeticarmoursmod:red_knight_armour_chestplate_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Chevaliers",
+   "recipe": "cosmeticarmoursmod:red_knight_armour_leggings_rec",
+   "recipe2": "cosmeticarmoursmod:red_knight_armour_boots_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Archers",
+   "item": "cosmeticarmoursmod:red_archers_attire_helmet",
+   "text": "Un ensemble d'archer !$(br2)Disponible en $(#A12723)rouge$(), $(#353A9E)bleu$(), $(#71B91A)vert clair$(), $(#F17716)orange$() et $(#FDA4BA)rose$() !$(br2)Parfait pour les combats en équipe !$(br2)Protège aussi bien que l'armure en cuir !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Archers",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/defensive/archer.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Archers",
+   "recipe": "cosmeticarmoursmod:red_archer_attire_helmet_rec",
+   "recipe2": "cosmeticarmoursmod:red_archer_attire_chestplate_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Archers",
+   "recipe": "cosmeticarmoursmod:archer_attire_leggings_rec",
+   "recipe2": "cosmeticarmoursmod:archer_attire_boots_rec"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Netherite doré",
+   "anchor": "gilded",
+   "item": "cosmeticarmoursmod:gilded_netherite_helmet",
+   "text": "Une armure extrêmement solide venue des profondeurs du monde souterrain !$(br2)Ajouter de l'or à ton armure te donne encore plus fière allure, et incite aussi les piglins à te respecter !$(br2)Pas envie d'un casque ordinaire ?$(br2)Essaie plutôt une $(l:cosmeticarmoursmod:crown_entry#gilded_crown)couronne$() ou une $(l:cosmeticarmoursmod:halo_entry#gilded_halo)auréole$() !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Netherite doré",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/defensive/gilded1.png",
+    "cosmeticarmoursmod:textures/gui/entries/defensive/gilded2.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:smithing",
+   "title": "Netherite doré",
+   "recipe": "cosmeticarmoursmod:gilded_netherite_helmet_rec",
+   "recipe2": "cosmeticarmoursmod:gilded_netherite_chestplate_rec"
+  },
+  {
+   "type": "patchouli:smithing",
+   "title": "Netherite doré",
+   "recipe": "cosmeticarmoursmod:gilded_netherite_leggings_rec",
+   "recipe2": "cosmeticarmoursmod:gilded_netherite_boots_rec"
+  }
+ ]
+}

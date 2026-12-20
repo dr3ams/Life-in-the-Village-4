@@ -1,0 +1,12 @@
+{
+ "name": "Burritos",
+ "icon": "croptopia:burrito",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:burrito",
+   "text": "Recette d'un burrito."
+  }
+ ]
+}

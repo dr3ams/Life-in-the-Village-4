@@ -1,0 +1,17 @@
+{
+ "name": "Forêt",
+ "icon": "minecraft:oak_sapling",
+ "category": "enchanted:world",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Forêt",
+   "text": "Crée une forêt d'arbres autour du cercle à partir de la pousse jetée dans le cercle pendant l'incantation."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:forest"
+  }
+ ],
+ "read_by_default": true
+}

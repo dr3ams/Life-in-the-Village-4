@@ -1,0 +1,17 @@
+{
+ "modifier_id": "tconstruct:bulk_quiver",
+ "text": [
+  {
+   "text": "Donne à l'arc des emplacements internes pour les flèches. Les flèches de ces emplacements sont utilisées s'il n'y en a pas dans l'inventaire principal."
+  },
+  {
+   "text": "On accède à l'inventaire du carquois en étant accroupi et en attaquant. Il contient deux piles de 64 flèches par niveau.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Pas de niveau max",
+  "Nécessite 1 emplacement d'aptitude par niveau"
+ ]
+}

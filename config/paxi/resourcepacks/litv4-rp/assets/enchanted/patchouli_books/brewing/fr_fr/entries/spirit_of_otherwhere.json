@@ -1,0 +1,16 @@
+{
+ "name": "Esprit de l'Ailleurs",
+ "icon": "enchanted:spirit_of_otherwhere",
+ "category": "enchanted:kettle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "L'esprit de l'Ailleurs est un autre dérivé de la soupe de redstone, imprégné des mêmes propriétés que l'End et ses habitants. $(br2)Cette infusion est extrêmement toxique et ne doit pas être consommée."
+  },
+  {
+   "type": "enchanted:kettle_recipe",
+   "recipe": "enchanted:kettle/spirit_of_otherwhere"
+  }
+ ],
+ "read_by_default": true
+}

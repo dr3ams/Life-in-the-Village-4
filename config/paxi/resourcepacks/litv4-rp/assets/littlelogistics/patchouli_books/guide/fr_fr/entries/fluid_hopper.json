@@ -1,0 +1,12 @@
+{
+ "name": "Entonnoir Liquide",
+ "icon": "littlelogistics:fluid_hopper",
+ "category": "littlelogistics:blocks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:fluid_hopper",
+   "text": "Un entonnoir pour les fluides : il reçoit par le dessus et vide par les côtés. Se remplit par un clic droit avec des seaux. Sert à charger/décharger des bateaux et des wagons"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "item.chalk.chalk_box.tooltip": "BOÎTE DE CRAIE",
+ "item.chalk.chalk_box.tooltip.behaviour1": "Ouvre l'interface pour accéder aux craies rangées.",
+ "item.chalk.chalk_box.tooltip.behaviour2": "Les traits sont tracés avec la _craie la plus à gauche_. Pour changer de craie _active_, fais simplement _[Maj]_ + _[clic droit]_ en _ne visant aucun_ bloc avec la boîte de craie en main.",
+ "item.chalk.chalk_box.tooltip.condition1": "Au clic droit sans viser de bloc",
+ "item.chalk.chalk_box.tooltip.condition2": "Infos supplémentaires",
+ "item.chalk.chalk_box.tooltip.summary": "Permet de _ranger_ des craies et de _passer de l'une à l'autre_. Permet aussi d'ajouter un effet _lumineux_ à ta craie si tu as des _sacs d'encre lumineuse_ dans l'emplacement spécial."
+}

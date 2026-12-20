@@ -1,0 +1,59 @@
+{
+ "name": "Auréoles",
+ "icon": "cosmeticarmoursmod:winged_gold_halo_helmet",
+ "category": "cosmeticarmoursmod:crown_category",
+ "sortnum": 3,
+ "read_by_default": "true",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Auréoles",
+   "text": "Les auréoles sont une alternative plus mystique aux casques !$(br2)Toutes les auréoles existent avec ou sans ailes, que l'on peut ajouter ou retirer dans un établi.$(br2)On ne sait pas vraiment comment elles flottent, d'ailleurs.$(br)(De la magie, probablement)."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "cosmeticarmoursmod:gold_halo_rec",
+   "recipe2": "cosmeticarmoursmod:winged_gold_halo_rec"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Retirer les ailes d'une auréole",
+   "recipe": "cosmeticarmoursmod:halo_dewing_gold_rec",
+   "text": "Tu ne veux plus d'ailes sur ton auréole ?$(br2)Place-la simplement dans ta grille de fabrication pour les retirer !"
+  },
+  {
+   "type": "patchouli:image",
+   "title": "Auréoles",
+   "text": "Les auréoles existent en de nombreuses variétés !",
+   "images": [
+    "cosmeticarmoursmod:textures/gui/entries/halos.png"
+   ],
+   "border": "true"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "cosmeticarmoursmod:rose_gold_halo_rec",
+   "text": "Les auréoles en $(l:cosmeticarmoursmod:materials_entry#rose_gold)or rose$() protègent aussi bien que l'$(#FFAA00)or$(), mais avec une jolie couleur rose !$(br2)$(o)+ 1 en mignonnerie"
+  },
+  {
+   "type": "patchouli:smithing",
+   "title": "Auréoles d'ange",
+   "recipe": "cosmeticarmoursmod:angel_halo_rec",
+   "recipe2": "cosmeticarmoursmod:rg_angel_halo_rec",
+   "text": "Les auréoles d'ange ont aussi les mêmes caractéristiques que l'$(#FFAA00)or$(), mais avec une touche angélique !"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "cosmeticarmoursmod:diamond_halo_rec",
+   "text": "Une auréole $(o)vraiment$() étincelante !$(br2)Créée avec des diamants et $(l:cosmeticarmoursmod:materials_entry#diamond_frags)leurs fragments$(), elle offre une excellente défense !"
+  },
+  {
+   "type": "patchouli:smithing",
+   "title": "Auréoles d'ange déchu",
+   "anchor": "gilded_halo",
+   "recipe": "cosmeticarmoursmod:fallen_angel_halo_rec",
+   "recipe2": "cosmeticarmoursmod:halo_gilded_rec",
+   "text": "La plus puissante de toutes les auréoles !$(br)Avec une touche tragique...$(br2)Faite du plus solide $(#000000)netherite$() !"
+  }
+ ]
+}

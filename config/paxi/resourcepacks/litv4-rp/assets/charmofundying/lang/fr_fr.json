@@ -1,0 +1,9 @@
+{
+ "gui.charmofundying.config.renderTotem.description": "Si activé, affiche le totem équipé sur les joueurs.",
+ "gui.charmofundying.config.renderTotem.name": "Afficher le totem équipé",
+ "gui.charmofundying.config.xOffset.description": "Décalage horizontal du rendu du totem sur le joueur.",
+ "gui.charmofundying.config.xOffset.name": "Décalage horizontal du rendu",
+ "gui.charmofundying.config.yOffset.description": "Décalage vertical du rendu du totem sur le joueur.",
+ "gui.charmofundying.config.yOffset.name": "Décalage vertical du rendu",
+ "trinkets.slot.charm.charm": "Porte-bonheur"
+}

@@ -1,0 +1,12 @@
+{
+ "name": "Poulet au citron",
+ "icon": "croptopia:lemon_chicken",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:lemon_chicken",
+   "text": "Recette du poulet au citron."
+  }
+ ]
+}

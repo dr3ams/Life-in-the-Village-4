@@ -1,0 +1,12 @@
+{
+ "name": "Raviolis",
+ "icon": "croptopia:ravioli",
+ "category": "croptopia:ingredients",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:ravioli",
+   "text": "Recette des raviolis."
+  }
+ ]
+}

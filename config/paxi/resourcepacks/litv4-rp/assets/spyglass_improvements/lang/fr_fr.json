@@ -1,0 +1,19 @@
+{
+ "category.spyglass-improvements": "Spyglass Improvements",
+ "key.spyglass-improvements.use": "Utiliser la longue-vue",
+ "options.spyglass-improvements.extraZoom": "Zoom supplémentaire : %s",
+ "options.spyglass-improvements.forceSpyglass": "Forcer la longue-vue : %s",
+ "options.spyglass-improvements.forceSpyglass.tooltip": "Permet d'utiliser le raccourci de la longue-vue même sans longue-vue dans l'inventaire.",
+ "options.spyglass-improvements.hideSettingsButton": "Masquer le bouton des paramètres : %s",
+ "options.spyglass-improvements.hideSettingsButton.tooltip": "Masque le bouton des paramètres de l'écran d'options de Minecraft. Tu peux toujours accéder à cet écran via Mod Menu",
+ "options.spyglass-improvements.reset": "Réinitialiser la configuration",
+ "options.spyglass-improvements.showCrosshair": "Afficher le réticule : %s",
+ "options.spyglass-improvements.smoothCamera": "Caméra fluide : %s",
+ "options.spyglass-improvements.spyglassOverlay": "Surcouche de longue-vue : %s",
+ "options.spyglass-improvements.spyglassOverlay.0": "Par défaut",
+ "options.spyglass-improvements.spyglassOverlay.1": "Transparente",
+ "options.spyglass-improvements.spyglassOverlay.2": "Cercle",
+ "options.spyglass-improvements.spyglassOverlay.3": "Aucune",
+ "options.spyglass-improvements.title": "Paramètres de Spyglass Improvements",
+ "options.spyglass-improvements.zoomQuantity": "Paliers de zoom : %s"
+}

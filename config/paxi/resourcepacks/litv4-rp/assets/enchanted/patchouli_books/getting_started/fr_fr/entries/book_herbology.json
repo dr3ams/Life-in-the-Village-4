@@ -1,0 +1,17 @@
+{
+ "name": "Sorcellerie : Herboristerie",
+ "icon": "patchouli:textures/item/book_purple.png",
+ "category": "enchanted:additional_resources",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les sorcières ont besoin de diverses plantes, magiques ou communes ; les moyens de les obtenir et leurs propriétés sont détaillés dans Sorcellerie : Herboristerie"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:book_herbology"
+  }
+ ],
+ "read_by_default": false,
+ "sortnum": 0
+}

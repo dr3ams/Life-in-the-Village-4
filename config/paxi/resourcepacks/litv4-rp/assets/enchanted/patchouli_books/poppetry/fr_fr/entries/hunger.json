@@ -1,0 +1,17 @@
+{
+ "name": "Faim",
+ "icon": "enchanted:hunger_poppet",
+ "category": "enchanted:infusing_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les poupées de faim protègent le bénéficiaire de la mort par famine.$(br2)$(bold)Robuste$() Une utilisation supplémentaire.$(br)$(bold)Imprégnée$() Accorde 5 secondes de saturation."
+  },
+  {
+   "type": "enchanted:spinning_wheel_recipe",
+   "recipe": "enchanted:spinning/hunger_poppet"
+  }
+ ],
+ "read_by_default": true,
+ "priority": false
+}

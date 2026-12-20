@@ -1,0 +1,20 @@
+{
+ "tool": "tconstruct:fishing_rod",
+ "text": [
+  {
+   "text": "La canne à pêche est une arme à distance de courte portée qui ne nécessite aucune munition. Elle blesse les monstres ramenés et sert à pêcher."
+  },
+  {
+   "text": "Avec les modificateurs d'interaction, la canne à pêche agit par défaut au clic gauche, mais un établi de modificateurs peut changer cela.",
+   "paragraph": true
+  }
+ ],
+ "properties": [
+  "2,0 de vitesse d'attaque",
+  "1,0 de vitesse de tir",
+  "1,00 de vélocité du flotteur",
+  "0,75 de précision",
+  "150% de multiplicateur de durabilité",
+  "Attrape du poisson"
+ ]
+}

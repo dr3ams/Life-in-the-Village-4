@@ -1,0 +1,16 @@
+{
+ "name": "Aiguille en os",
+ "icon": "enchanted:bone_needle",
+ "category": "enchanted:crafting_materials",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les aiguilles en os servent à fabriquer de nombreux autres outils utiles."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:bone_needle"
+  }
+ ],
+ "read_by_default": true
+}

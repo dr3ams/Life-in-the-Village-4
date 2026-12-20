@@ -1,0 +1,16 @@
+{
+ "name": "Capteur",
+ "icon": "productivebees:catcher",
+ "category": "productivebees:blocks",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "productivebees:catcher",
+   "text": "Charge-le de cages et il capturera toute abeille qui le survole. Tu peux poser une fleur ou une $(l:blocks/feeder)dalle d'alimentation$(/l) dessus pour attirer les abeilles."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Le capteur accepte trois améliorations : une $(l:items/upgrades#babee)amélioration bébé abeille$(/l) filtre les abeilles adultes et ne capture que les bébés abeilles. Une $(l:items/upgrades#filter)amélioration de filtre$(/l) ne capture que les abeilles du filtre. Une $(l:items/upgrades#range)amélioration de portée$(/l) augmente la portée. Plusieurs améliorations de portée peuvent être installées."
+  }
+ ]
+}

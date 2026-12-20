@@ -1,0 +1,12 @@
+{
+ "name": "Nouilles au poulet",
+ "icon": "croptopia:chicken_and_noodles",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:chicken_and_noodles",
+   "text": "Recette des nouilles au poulet."
+  }
+ ]
+}

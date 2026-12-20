@@ -1,0 +1,16 @@
+{
+ "name": "Bouffée de magie",
+ "icon": "enchanted:whiff_of_magic",
+ "category": "enchanted:distillation",
+ "pages": [
+  {
+   "type": "enchanted:distillery_recipe",
+   "recipe": "enchanted:distilling/breath_of_the_goddess_lapis_lazuli"
+  },
+  {
+   "type": "enchanted:distillery_recipe",
+   "recipe": "enchanted:distilling/ender_pearl"
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,16 @@
+{
+ "modifier_id": "tconstruct:minimap",
+ "text": [
+  {
+   "text": "Ajoute 3 emplacements par niveau pour des cartes à consulter en se promenant. Utilise Ctrl plus l'interaction du casque pour changer la carte active."
+  },
+  {
+   "text": "L'inventaire du casque s'ouvre en interagissant avec lui en le tenant.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Nécessite 1 emplacement d'amélioration par niveau"
+ ]
+}

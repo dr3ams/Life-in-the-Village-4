@@ -1,0 +1,9 @@
+{
+ "config.kleeslabs.disabledCompat": "Compatibilité désactivée",
+ "config.kleeslabs.disabledCompat.tooltip": "Identifiants des mods dont la compatibilité doit être désactivée.",
+ "config.kleeslabs.dumpSlabs": "Vider les dalles (débogage)",
+ "config.kleeslabs.dumpSlabs.tooltip": "Pour le développement. Mets sur vrai pour que KleeSlabs écrive la liste des objets dont le nom contient « slab » au chargement du monde.",
+ "config.kleeslabs.mode": "Mode",
+ "config.kleeslabs.mode.tooltip": "Détermine si KleeSlabs se déclenche ALWAYS, ONLY_WHEN_SNEAKING ou ONLY_WHEN_NOT_SNEAKING",
+ "config.kleeslabs.title": "KleeSlabs"
+}

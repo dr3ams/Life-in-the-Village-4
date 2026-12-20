@@ -1,0 +1,12 @@
+{
+ "name": "Guide du remorqueur",
+ "icon": "littlelogistics:guide_rail_tug",
+ "category": "littlelogistics:blocks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:guide_rail_tug",
+   "text": "À placer sous un bloc d'eau ; fonctionne comme le rail de propulsion vanilla. Permet de forcer le remorqueur à suivre un itinéraire précis. N'affecte pas les barges. Maj + clic droit pour le faire pivoter."
+  }
+ ]
+}

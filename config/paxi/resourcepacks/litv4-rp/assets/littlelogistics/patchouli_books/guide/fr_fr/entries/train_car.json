@@ -1,0 +1,19 @@
+{
+ "name": "Wagon",
+ "icon": "littlelogistics:seater_car",
+ "category": "littlelogistics:trains",
+ "pages": [
+  {
+   "type": "patchouli:entity",
+   "entity": "littlelogistics:seater_car",
+   "scale": 0.6,
+   "offset": 0.5,
+   "text": "Un wagon simple qui peut transporter un joueur ou une créature."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:seater_car",
+   "text": "Comme les wagonnets vanilla, ce wagon peut être déchargé avec un rail déclencheur"
+  }
+ ]
+}

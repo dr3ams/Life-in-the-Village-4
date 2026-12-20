@@ -1,0 +1,17 @@
+{
+ "name": "Armure",
+ "icon": "enchanted:armour_poppet",
+ "category": "enchanted:infusing_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les poupées d'armure protègent une pièce d'armure portée par le bénéficiaire quand elle se brise.$(br2)$(bold)Robuste$() Une utilisation supplémentaire.$(br)$(bold)Imprégnée$() Rend à l'armure toute sa durabilité"
+  },
+  {
+   "type": "enchanted:spinning_wheel_recipe",
+   "recipe": "enchanted:spinning/armour_poppet"
+  }
+ ],
+ "read_by_default": true,
+ "priority": false
+}

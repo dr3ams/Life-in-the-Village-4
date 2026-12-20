@@ -1,0 +1,15 @@
+{
+ "modifier_id": "tconstruct:trim",
+ "text": [
+  {
+   "text": "Un moyen coûteux de vraiment pimper ton armure."
+  }
+ ],
+ "effects": [
+  "Ajoute un emplacement de défense ou améliore les traits",
+  "Ajoute des bordures décoratives à ton armure",
+  "La combinaison du modèle et du matériau détermine le motif",
+  "Échangeable",
+  "Sans emplacement"
+ ]
+}

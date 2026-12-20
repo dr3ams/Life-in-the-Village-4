@@ -1,0 +1,16 @@
+{
+ "name": "Breuvage de germination",
+ "icon": "enchanted:brew_of_sprouting",
+ "category": "enchanted:kettle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ce breuvage peut être lancé pour faire pousser une branche à l'endroit où il retombe."
+  },
+  {
+   "type": "enchanted:kettle_recipe",
+   "recipe": "enchanted:kettle/brew_of_sprouting"
+  }
+ ],
+ "read_by_default": true
+}

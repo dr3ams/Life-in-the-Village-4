@@ -1,0 +1,18 @@
+{
+ "name": "Malédiction de la flétrissure",
+ "icon": "minecraft:spider_eye",
+ "category": "enchanted:curses",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Malédiction de la flétrissure",
+   "text": "Fait mourir les plantes sur une grande zone, pourrir l'herbe et la terre, rend les animaux malades et transforme les villageois en zombies."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:blight"
+  }
+ ],
+ "read_by_default": true,
+ "sortnum": 2
+}

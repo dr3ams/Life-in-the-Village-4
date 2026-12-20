@@ -1,0 +1,12 @@
+{
+ "name": "Latte à la citrouille et aux épices",
+ "icon": "croptopia:pumpkin_spice_latte",
+ "category": "croptopia:drinks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:pumpkin_spice_latte",
+   "text": "Recette du latte à la citrouille et aux épices."
+  }
+ ]
+}

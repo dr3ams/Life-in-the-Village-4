@@ -1,0 +1,20 @@
+{
+ "Use /locate structure betterstrongholds:stronghold instead!": "Utilise plutôt /locate structure betterstrongholds:stronghold !",
+ "betterstrongholds.commands.locate.stronghold": "Utilise plutôt /locate structure betterstrongholds:stronghold !",
+ "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds": "YUNG's Better Strongholds",
+ "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general": "Paramètres généraux",
+ "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.@Tooltip": "Paramètres généraux.",
+ "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.cobwebReplacementChanceNormal": "Fréquence des toiles d'araignée (NORMAL)",
+ "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.cobwebReplacementChanceNormal.@Tooltip[0]": "Fréquence d'apparition des toiles d'araignée dans les différentes parties de la forteresse.",
+ "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.cobwebReplacementChanceNormal.@Tooltip[1]": "Par défaut : 0.1",
+ "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.cobwebReplacementChanceSpawner": "Fréquence des toiles d'araignée (SPAWNER)",
+ "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.cobwebReplacementChanceSpawner.@Tooltip[0]": "Fréquence d'apparition des toiles d'araignée autour des générateurs d'araignées dans les bibliothèques.",
+ "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.cobwebReplacementChanceSpawner.@Tooltip[1]": "Par défaut : 0.3",
+ "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.lanternSpawnRate": "Fréquence des lanternes",
+ "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.lanternSpawnRate.@Tooltip[0]": "Fréquence d'apparition des lanternes dans la forteresse.",
+ "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.lanternSpawnRate.@Tooltip[1]": "Par défaut : 0.2",
+ "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.torchSpawnRate": "Fréquence des torches",
+ "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.torchSpawnRate.@Tooltip[0]": "Fréquence d'apparition des torches dans la forteresse.",
+ "text.autoconfig.betterstrongholds-fabric-1_20.option.betterStrongholds.general.torchSpawnRate.@Tooltip[1]": "Par défaut : 0.1",
+ "text.autoconfig.betterstrongholds-fabric-1_20.title": "YUNG's Better Strongholds"
+}

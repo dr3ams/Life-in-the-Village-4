@@ -1,0 +1,11 @@
+{
+ "text": "Tu as toujours rêvé d'être un ghast ? Ça t'y amène à mi-chemin.",
+ "entity": [
+  "Explosion de puissance 0,5 +0,5 par niveau",
+  "Jusqu'à 2 de dégâts d'explosion par niveau"
+ ],
+ "block": [
+  "L'explosion casse les blocs",
+  "L'explosion provoque des incendies"
+ ]
+}

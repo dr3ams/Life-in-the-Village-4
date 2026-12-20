@@ -1,0 +1,16 @@
+{
+ "text.autoconfig.smoothboot.option.threadCount": "Nombre de threads",
+ "text.autoconfig.smoothboot.option.threadCount.bootstrap": "Nombre de threads de travail d'amorçage",
+ "text.autoconfig.smoothboot.option.threadCount.bootstrap.@Tooltip[0]": "Remarque : l'augmenter est connu pour réduire les performances.",
+ "text.autoconfig.smoothboot.option.threadCount.bootstrap.@Tooltip[1]": "Mieux vaut le laisser à 1.",
+ "text.autoconfig.smoothboot.option.threadCount.main": "Nombre de threads de travail principaux",
+ "text.autoconfig.smoothboot.option.threadCount.main.@Tooltip[0]": "Cette valeur influe fortement sur les temps de chargement.",
+ "text.autoconfig.smoothboot.option.threadCount.main.@Tooltip[1]": "Peut aussi affecter les performances en jeu.",
+ "text.autoconfig.smoothboot.option.threadPriority": "Priorité des threads",
+ "text.autoconfig.smoothboot.option.threadPriority.bootstrap": "Priorité du worker d'amorçage",
+ "text.autoconfig.smoothboot.option.threadPriority.game": "Priorité du thread de jeu",
+ "text.autoconfig.smoothboot.option.threadPriority.integratedServer": "Priorité du thread du serveur intégré",
+ "text.autoconfig.smoothboot.option.threadPriority.io": "Priorité du worker d'E/S",
+ "text.autoconfig.smoothboot.option.threadPriority.main": "Priorité du worker principal",
+ "text.autoconfig.smoothboot.title": "Smooth Boot"
+}

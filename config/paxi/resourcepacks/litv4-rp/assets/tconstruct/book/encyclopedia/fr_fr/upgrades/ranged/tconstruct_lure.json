@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:lure",
+ "text": [
+  {
+   "text": "Réduit de 5 secondes par niveau le temps nécessaire pour attraper du poisson."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 3 niveaux",
+  "Nécessite 1 emplacement d'amélioration par niveau"
+ ]
+}

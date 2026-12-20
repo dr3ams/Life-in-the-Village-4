@@ -1,0 +1,18 @@
+{
+ "modifier_id": "tconstruct:throwing",
+ "text": [
+  {
+   "text": "Lance les armes de mêlée ou les outils de récolte comme projectile. Ignore les attributs du joueur ; cela signifie généralement -1 de dégâts de mêlée. Casse les blocs adaptés s'il pouvait les miner en 1 seconde ou moins."
+  },
+  {
+   "text": "La vitesse de lancer est la vitesse d'attaque fois la vitesse de tir. La vélocité détermine la distance, les dégâts et le multiplicateur de vitesse de minage.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude",
+  "Ne nécessite aucune munition pour les lanceurs"
+ ]
+}

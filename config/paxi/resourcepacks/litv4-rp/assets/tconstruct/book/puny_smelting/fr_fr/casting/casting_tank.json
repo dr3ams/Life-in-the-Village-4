@@ -1,0 +1,14 @@
+{
+ "title": "Réservoir de coulée",
+ "item": "tconstruct:seared_casting_tank",
+ "text": [
+  {
+   "text": "Le réservoir de coulée est idéal pour remplir ou vider automatiquement des récipients simples comme des seaux, des bols ou des fioles. Fonctionne avec les entonnoirs, les robinets et les canaux.",
+   "paragraph": true
+  },
+  {
+   "text": "Interagir avec le dessus permet d'y placer des objets, et interagir avec le dessous permet d'y placer des fluides. Fonctionne mal avec les outils, le réservoir de bricoleur te conviendra mieux.",
+   "paragraph": true
+  }
+ ]
+}

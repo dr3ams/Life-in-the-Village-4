@@ -1,0 +1,22 @@
+{
+ "name": "Ruche à œuf de dragon",
+ "icon": "productivebees:dragon_egg_hive",
+ "category": "productivebees:hives",
+ "sortnum": 4,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "productivebees:dragon_egg_hive",
+   "text": "Une ruche spéciale conçue pour les abeilles draconiques, qui permet de récolter les rayons draconiques, sinon difficiles à obtenir. Les abeilles draconiques vivent naturellement dans des nids en obsidienne, mais s'installent aussi dans un œuf de dragon évidé. On peut aussi les convaincre de vivre dans une ruche avancée, mais elles n'y produiront pas de souffle de dragon."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "productivebees:nests/dragon_egg_hive",
+   "text": "Tu peux faire une omelette copieuse avec les restes"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Les abeilles draconiques qui vivent dans une ruche à œuf de dragon dans l'End n'ont pas besoin de fleurs, car elles absorbent l'essence draconique de l'air. Partout ailleurs, elles ont besoin d'une autre source de pollinisation.$(br2)Les ruches à œuf de dragon n'acceptent pas les améliorations"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "item.toolbelt.belt": "Ceinture à outils",
+ "item.toolbelt.pouch": "Pochette de ceinture",
+ "key.toolbelt.category": "Ceinture à outils",
+ "key.toolbelt.cycle.left": "Outil précédent",
+ "key.toolbelt.cycle.right": "Outil suivant",
+ "key.toolbelt.open": "Échanger l'outil",
+ "key.toolbelt.slot": "Ouvrir l'inventaire de l'emplacement de ceinture",
+ "text.toolbelt": "Ceinture à outils",
+ "text.toolbelt.empty": "VIDE",
+ "text.toolbelt.extract": "EXTRAIRE",
+ "text.toolbelt.insert": "INSÉRER",
+ "text.toolbelt.swap": "ÉCHANGER",
+ "text.toolbelt.tooltip": "Modules : %s (%s emplacements)"
+}

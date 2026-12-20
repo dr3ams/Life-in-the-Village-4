@@ -1,0 +1,6 @@
+{
+ "name": "Distillation",
+ "description": "Cette section détaille le distillateur et les façons de s'en servir pour créer des substances magiques. $(br2)Certaines recettes figurent sur plusieurs pages par commodité.",
+ "icon": "enchanted:distillery",
+ "sortnum": 0
+}

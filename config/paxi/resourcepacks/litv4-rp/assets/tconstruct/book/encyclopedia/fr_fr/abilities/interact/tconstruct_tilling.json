@@ -1,0 +1,18 @@
+{
+ "modifier_id": "tconstruct:tilling",
+ "text": [
+  {
+   "text": "Permet à l'outil de labourer la terre, comme les houes-pioches ou les faux. Les outils utilisent leur zone de minage normale pour labourer."
+  },
+  {
+   "text": "Se déclenche avant le sentier ou l'écorçage natif de l'outil, s'il en a.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "tool_filter": "tconstruct:modifiable/interactable",
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Convocation de familier",
+ "icon": "enchanted:arthana",
+ "category": "enchanted:transposition",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Convocation de familier",
+   "text": "Convoque le familier lié au lanceur du rite, qui se téléporte jusqu'au cercle d'incantation. Ce rite peut convoquer des familiers congédiés ou morts."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:summon_familiar"
+  }
+ ],
+ "read_by_default": true
+}

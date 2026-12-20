@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:bounce",
+ "text": [
+  {
+   "text": "Le tir acrobatique ultime. Tire au coin d'un mur ou par-dessus des obstacles. Attention seulement à ce que ta flèche ne te revienne pas dessus !"
+  }
+ ],
+ "effects": [
+  "Fait rebondir les flèches sur les blocs",
+  "Plusieurs niveaux, chacun ajoutant des rebonds",
+  "Nécessite 1 emplacement d'amélioration par niveau"
+ ]
+}

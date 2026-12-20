@@ -1,0 +1,12 @@
+{
+ "name": "Flocons d'avoine",
+ "icon": "croptopia:oatmeal",
+ "category": "croptopia:snacks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:oatmeal",
+   "text": "Recette des flocons d'avoine."
+  }
+ ]
+}

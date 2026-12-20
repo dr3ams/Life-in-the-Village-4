@@ -1,0 +1,18 @@
+{
+ "chefsdelight.configuration.desert_chef_house": "Maison du chef du désert",
+ "chefsdelight.configuration.desert_cook_house": "Maison du cuisinier du désert",
+ "chefsdelight.configuration.plains_chef_house": "Maison du chef des plaines",
+ "chefsdelight.configuration.plains_cook_house": "Maison du cuisinier des plaines",
+ "chefsdelight.configuration.savanna_chef_house": "Maison du chef de la savane",
+ "chefsdelight.configuration.savanna_cook_house": "Maison du cuisinier de la savane",
+ "chefsdelight.configuration.snowy_chef_house": "Maison du chef enneigé",
+ "chefsdelight.configuration.snowy_cook_house": "Maison du cuisinier enneigé",
+ "chefsdelight.configuration.taiga_chef_house": "Maison du chef de la taïga",
+ "chefsdelight.configuration.taiga_cook_house": "Maison du cuisinier de la taïga",
+ "chefsdelight.configuration.title": "Configuration de Chef's Delight",
+ "chefsdelight.configuration.village_house_weights": "Poids des maisons de village",
+ "entity.minecraft.villager.chefsdelight.delightchef": "Chef",
+ "entity.minecraft.villager.chefsdelight.delightcook": "Cuisinier",
+ "entity.minecraft.villager.delightchef": "Chef",
+ "entity.minecraft.villager.delightcook": "Cuisinier"
+}

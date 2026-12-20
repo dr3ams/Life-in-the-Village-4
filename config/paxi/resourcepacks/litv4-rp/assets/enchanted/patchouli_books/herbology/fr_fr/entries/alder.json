@@ -1,0 +1,29 @@
+{
+ "name": "Aulne",
+ "icon": "enchanted:textures/block/alder_sapling.png",
+ "category": "enchanted:mutated_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les aulnes, du genre Alnus, sont des arbres monoïques répandus dans toute la zone tempérée nord, dont on pense qu'ils saignent quand on les coupe parce que leur bois blanc peut virer au rouge.$(br2)On pense que cet arbre porte malheur tout en repoussant la négativité.$(br2)$(bold)Obtention :$()$(br)Mutation de petites plantes."
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:alder_sapling"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

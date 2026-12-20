@@ -1,0 +1,15 @@
+{
+ "modifier_id": "tconstruct:blunted",
+ "text": [
+  {
+   "text": "Pour ceux qui adorent le combat à distance."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Empêche l'outil d'effectuer des attaques de mêlée",
+  "Se combine avec les modificateurs qui agissent à l'attaque",
+  "Un seul niveau",
+  "Sans emplacement"
+ ]
+}

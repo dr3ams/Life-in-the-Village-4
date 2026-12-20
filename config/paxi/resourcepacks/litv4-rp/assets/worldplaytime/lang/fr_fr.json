@@ -1,0 +1,19 @@
+{
+ "worldplaytime.config.category.general": "Général",
+ "worldplaytime.config.category.server_entry": "Entrée du serveur",
+ "worldplaytime.config.category.world_entry": "Entrée du monde",
+ "worldplaytime.config.header": "Configuration de World Play Time",
+ "worldplaytime.config.serverPlayTimeColor": "Couleur du temps de jeu du serveur",
+ "worldplaytime.config.serverPlayTimePosition": "Position du temps de jeu du serveur",
+ "worldplaytime.config.serverPlayTimePosition.after_name": "Après le nom",
+ "worldplaytime.config.serverPlayTimePosition.behind_count": "Derrière le compteur",
+ "worldplaytime.config.serverPlayTimePosition.left": "Gauche",
+ "worldplaytime.config.serverPlayTimePosition.right": "Droite",
+ "worldplaytime.config.showServerPlayTime": "Afficher le temps de jeu du serveur",
+ "worldplaytime.config.showWorldPlayTime": "Afficher le temps de jeu du monde",
+ "worldplaytime.config.worldPlayTimeColor": "Couleur du temps de jeu du monde",
+ "worldplaytime.config.worldPlayTimePosition": "Position du temps de jeu du monde",
+ "worldplaytime.config.worldPlayTimePosition.left": "Gauche",
+ "worldplaytime.config.worldPlayTimePosition.right": "Droite",
+ "worldplaytime.config.worldPlayTimePosition.top_right": "En haut à droite"
+}

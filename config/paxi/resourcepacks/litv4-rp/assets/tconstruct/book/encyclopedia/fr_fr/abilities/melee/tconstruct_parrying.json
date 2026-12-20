@@ -1,0 +1,16 @@
+{
+ "modifier_id": "tconstruct:parrying",
+ "text": [
+  {
+   "text": "Permet d'utiliser brièvement l'outil comme bouclier après une attaque. "
+  },
+  {
+   "text": "La plupart des dagues bloquent jusqu'à 10 de dégâts et ne ralentissent pas le joueur pendant l'usage."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Un seul niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

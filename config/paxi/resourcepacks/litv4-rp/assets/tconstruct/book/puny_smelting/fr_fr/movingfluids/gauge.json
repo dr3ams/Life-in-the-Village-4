@@ -1,0 +1,14 @@
+{
+ "title": "Jauge",
+ "item": "tconstruct:copper_gauge",
+ "text": [
+  {
+   "text": "Tu aimerais savoir combien de fluide contient un réservoir ? Essaie une jauge ! Les jauges t'indiquent la quantité de fluide d'un bloc quand tu interagis avec elles.",
+   "paragraph": true
+  },
+  {
+   "text": "Les jauges en obsidienne montrent en plus le fluide contenu dans leur fenêtre, même s'il n'est pas dur de regarder à l'intérieur de mes réservoirs !",
+   "paragraph": true
+  }
+ ]
+}

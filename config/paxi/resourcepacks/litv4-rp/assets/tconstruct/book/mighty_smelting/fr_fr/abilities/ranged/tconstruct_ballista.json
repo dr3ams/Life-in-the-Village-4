@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:ballista",
+ "text": [
+  {
+   "text": "Les flèches ordinaires ne te suffisent plus ? Essaie les munitions balistiques ! Ne tire que des armes de mêlée de la plus haute qualité."
+  }
+ ],
+ "effects": [
+  "Permet à ton arc de tirer des armes de mêlée",
+  "L'arme de mêlée doit être dans l'autre main ou dans le carquois",
+  "Un seul niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

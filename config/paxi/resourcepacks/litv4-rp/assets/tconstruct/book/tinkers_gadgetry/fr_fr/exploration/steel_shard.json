@@ -1,0 +1,10 @@
+{
+ "title": "Éclats d'acier",
+ "item": "tconstruct:steel_shard",
+ "text": [
+  {
+   "text": "Les éclats d'acier sont lâchés par des céletslimes peu communs ayant un noyau d'acier. On peut aussi en trouver parfois dans les géodes de céletslime ou de mondeslime, mais sans repousse. Hors de la forme d'éclat, l'acier peut aussi s'obtenir comme sous-produit du minerai de fer, mais cela ne te permettra pas de recréer des éclats d'acier pour des pointes de flèche.",
+   "paragraph": true
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:ambidextrous",
+ "text": [
+  {
+   "text": "Permet de frapper avec la seconde main. La seconde main reçoit tous les bonus à mains nues appliqués à la main principale."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

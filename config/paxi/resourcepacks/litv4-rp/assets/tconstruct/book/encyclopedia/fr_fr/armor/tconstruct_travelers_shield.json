@@ -1,0 +1,18 @@
+{
+ "tool": "tconstruct:travelers_shield",
+ "text": [
+  {
+   "text": "Le bouclier du voyageur est un bouclier léger au potentiel de blocage limité, mais qui permet de se déplacer vite en bloquant."
+  }
+ ],
+ "properties": [
+  "200 de durabilité",
+  "Bloque 10 de dégâts",
+  "Angle de blocage de 90°",
+  "80% de vitesse de blocage",
+  "2 emplacements d'amélioration",
+  "2 emplacements de défense",
+  "1 emplacement d'aptitude",
+  "2 traits de matériau"
+ ]
+}

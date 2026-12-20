@@ -1,0 +1,16 @@
+{
+ "name": "Breuvage des profondeurs",
+ "icon": "enchanted:brew_of_the_depths",
+ "category": "enchanted:kettle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Boire ce breuvage permet de respirer sous l'eau pendant quelques minutes."
+  },
+  {
+   "type": "enchanted:kettle_recipe",
+   "recipe": "enchanted:kettle/brew_of_the_depths"
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,13 @@
+{
+ "tool": "tconstruct:arrow",
+ "text": [
+  {
+   "text": "Les flèches sont le projectile de base de la plupart des arcs. Tu peux utiliser les flèches ordinaires lâchées par les squelettes, mais celles-ci sont meilleures."
+  }
+ ],
+ "properties": [
+  "Nécessite un arc ou une arbalète",
+  "Meilleures que les flèches de squelette",
+  "A des effets différents selon les matériaux"
+ ]
+}

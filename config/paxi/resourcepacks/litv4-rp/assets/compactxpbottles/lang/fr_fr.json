@@ -1,0 +1,11 @@
+{
+ "item.compactxpbottles.experience_bottle_x16": "Fiole d'expérience X16",
+ "item.compactxpbottles.experience_bottle_x16k": "Fiole d'expérience X16K",
+ "item.compactxpbottles.experience_bottle_x1k": "Fiole d'expérience X1K",
+ "item.compactxpbottles.experience_bottle_x256": "Fiole d'expérience X256",
+ "item.compactxpbottles.experience_bottle_x4": "Fiole d'expérience X4",
+ "item.compactxpbottles.experience_bottle_x4k": "Fiole d'expérience X4K",
+ "item.compactxpbottles.experience_bottle_x64": "Fiole d'expérience X64",
+ "item.compactxpbottles.experience_bottle_x64k": "Fiole d'expérience X64K",
+ "item_group.compactxpbottles": "Fioles d'expérience compactes"
+}

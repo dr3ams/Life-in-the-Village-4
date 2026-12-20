@@ -1,0 +1,18 @@
+{
+ "block.productivevillagers.workstation_depot": "Dépôt de poste de travail",
+ "tooltip.productivevillagers.job_chop": "Récolte le bois des arbres proches",
+ "tooltip.productivevillagers.job_enchant": "Enchante des livres",
+ "tooltip.productivevillagers.job_farm": "Récolte les cultures",
+ "tooltip.productivevillagers.job_finder": "Trouve les structures proches",
+ "tooltip.productivevillagers.job_fish": "Pêche dans les blocs d'eau proches",
+ "tooltip.productivevillagers.job_heal_aura": "Soigne les voisins",
+ "tooltip.productivevillagers.job_meat_slice": "Récolte les créatures",
+ "tooltip.productivevillagers.job_mine": "Mine les minerais proches",
+ "tooltip.productivevillagers.job_process_stack": "Transforme les piles de matières premières",
+ "tooltip.productivevillagers.job_repair_bows": "Réparation d'arcs et d'arbalètes",
+ "tooltip.productivevillagers.job_repair_heavy_armor": "Réparation d'armures lourdes",
+ "tooltip.productivevillagers.job_repair_leather_armor": "Réparation d'armures en cuir",
+ "tooltip.productivevillagers.job_repair_tools": "Réparation d'outils",
+ "tooltip.productivevillagers.job_repair_weapons": "Réparation d'armes",
+ "tooltip.productivevillagers.job_shear": "Tond les moutons"
+}

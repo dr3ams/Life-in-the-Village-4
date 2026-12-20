@@ -1,0 +1,29 @@
+{
+ "name": "Mousse espagnole",
+ "icon": "enchanted:textures/block/spanish_moss.png",
+ "category": "enchanted:mutated_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Plante à fleurs épiphyte, semblable à une mousse ou un lichen, qui pousse sur les arbres des climats tropicaux ou subtropicaux. La mousse espagnole sert souvent à fabriquer des poupées.$(br2)À récolter avec des cisailles pour la garder intacte.$(br2)$(bold)Obtention :$()$(br)Mutation de petites plantes."
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:spanish_moss[south=true]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

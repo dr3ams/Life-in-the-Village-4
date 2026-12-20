@@ -1,0 +1,20 @@
+{
+ "key.structurecredits.toggle_active": "Basculer les messages de structure",
+ "key.structurecredits.toggle_chat_message": "Basculer le mode message dans le chat",
+ "key.structurecredits.toggle_continuous_display": "Basculer l'affichage continu",
+ "key.structurecredits.toggle_only_one_time": "Basculer l'affichage unique",
+ "key.structurecredits.toggle_require_different": "Basculer l'exigence d'une structure différente",
+ "key.structurecredits.toggle_show_creator": "Basculer l'affichage du créateur",
+ "text.structurecredits.chat_message_disabled": "§7Les messages de structure apparaîtront en surimpression.",
+ "text.structurecredits.chat_message_enabled": "§7Les messages de structure apparaîtront dans le chat.",
+ "text.structurecredits.continuous_display_disabled": "§7Les messages disparaîtront après un certain temps.",
+ "text.structurecredits.continuous_display_enabled": "§7Les messages resteront visibles tant que tu es dans la structure.",
+ "text.structurecredits.only_one_time_disabled": "§7Les messages de structure s'afficheront à chaque fois.",
+ "text.structurecredits.only_one_time_enabled": "§7Les messages de structure ne s'afficheront qu'une fois par structure.",
+ "text.structurecredits.overlay.by": " - Par : ",
+ "text.structurecredits.overlay.welcome": "Bienvenue à : ",
+ "text.structurecredits.require_different_disabled": "§7Tu peux revoir le message dès que tu retournes dans la structure.",
+ "text.structurecredits.require_different_enabled": "§7Tu dois visiter une autre structure avant de revoir le message.",
+ "text.structurecredits.show_creator_disabled": "§7Les noms des créateurs seront masqués.",
+ "text.structurecredits.show_creator_enabled": "§7Les noms des créateurs seront affichés."
+}

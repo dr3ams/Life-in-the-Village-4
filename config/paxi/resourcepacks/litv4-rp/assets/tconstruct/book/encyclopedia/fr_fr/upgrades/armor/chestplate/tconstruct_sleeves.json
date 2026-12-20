@@ -1,0 +1,16 @@
+{
+ "modifier_id": "tconstruct:sleeves",
+ "text": [
+  {
+   "text": "Donne au plastron 3 emplacements d'inventaire par niveau pour des objets lançables. Les objets des manches se lancent en interagissant à main vide. Tu peux t'accroupir en interagissant pour changer l'objet sélectionné."
+  },
+  {
+   "text": "On accède à l'inventaire par un clic droit sur le plastron depuis un inventaire."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 3 niveaux",
+  "Nécessite 1 emplacement d'amélioration par niveau"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "name": "Casque d'abeille",
+ "icon": "productivebees:bee_nest_diamond_helmet",
+ "category": "productivebees:items",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "productivebees:bee_nest_diamond_helmet",
+   "text": "Enfonce un nid d'abeilles sur ton joli casque en diamant pour le rendre tout collant. Les abeilles du nid s'habitueront sûrement à toi et pourraient même te défendre quand tu es en danger. Porter cet habit montre aussi tes bonnes intentions aux autres abeilles et les empêche de t'attaquer."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "productivebees:bee_nest_helmet"
+  }
+ ]
+}

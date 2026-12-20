@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:double_jump",
+ "text": [
+  {
+   "text": "Permet de sauter une seconde fois en l'air. Les niveaux supérieurs ajoutent des sauts, permettant le triple saut, voire le quadruple saut."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 2 niveaux",
+  "Nécessite 1 emplacement d'aptitude par niveau"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "name": "Locomotive à Vapeur",
+ "icon": "littlelogistics:steam_locomotive",
+ "category": "littlelogistics:trains",
+ "pages": [
+  {
+   "type": "patchouli:entity",
+   "entity": "littlelogistics:steam_locomotive",
+   "scale": 0.4,
+   "offset": 0.5,
+   "text": "Une locomotive de base qui fonctionne avec n'importe quel combustible de fourneau."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:steam_locomotive",
+   "text": "Le combustible peut être chargé avec des entonnoirs placés à côté des rails de quai"
+  }
+ ]
+}

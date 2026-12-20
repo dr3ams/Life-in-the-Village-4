@@ -1,0 +1,12 @@
+{
+ "name": "Snickerdoodle",
+ "icon": "croptopia:snicker_doodle",
+ "category": "croptopia:desserts",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:snicker_doodle",
+   "text": "Recette des biscuits snickerdoodle (en cours de développement)."
+  }
+ ]
+}

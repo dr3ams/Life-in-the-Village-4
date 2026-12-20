@@ -1,0 +1,23 @@
+{
+ "name": "Rails de quai",
+ "icon": "littlelogistics:locomotive_dock_rail",
+ "category": "littlelogistics:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Il existe deux rails de quai : locomotive et wagon. Un rail de quai de locomotive doit toujours être présent, et les quais de wagon doivent ensuite être alignés en ligne droite. Ces rails ne transfèrent rien eux-mêmes, mais indiquent à la locomotive s'il y a des choses à transférer et si elle doit attendre. Sinon, on peut forcer la locomotive à attendre avec un signal de redstone."
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Rail de quai de locomotive",
+   "recipe": "littlelogistics:locomotive_dock_rail",
+   "text": "Le quai de locomotive ne peut qu'insérer dans le remorqueur (mode orange/sortie) ; place un entonnoir à côté du rail pour insérer. Il doit être orienté dans le même sens que le déplacement de la locomotive. Voir la page suivante pour le quai de wagon >>>"
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Rail de quai de wagon",
+   "recipe": "littlelogistics:car_dock_rail",
+   "text": "Le quai de wagon peut gérer à la fois la sortie (mode orange) et l'entrée (mode bleu) depuis/vers les barges ; Maj + clic droit pour changer de mode. Place un entonnoir sous le rail pour extraire les ressources."
+  }
+ ]
+}

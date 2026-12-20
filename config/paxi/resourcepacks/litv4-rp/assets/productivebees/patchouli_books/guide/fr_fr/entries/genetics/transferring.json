@@ -1,0 +1,15 @@
+{
+ "name": "Transfert de gènes",
+ "icon": "productivebees:gene",
+ "category": "productivebees:genetics",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Pour transférer des gènes à une abeille, il faut combiner le gène avec une friandise au miel. Donne la friandise à l'abeille : elle aura une chance, selon la pureté du gène, d'acquérir le nouvel attribut."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "La pureté du gène peut être augmentée en combinant deux gènes identiques ou en mettant plus de fois le même gène sur une friandise."
+  }
+ ]
+}

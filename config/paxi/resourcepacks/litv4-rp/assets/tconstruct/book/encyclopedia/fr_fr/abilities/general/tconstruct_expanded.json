@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:expanded",
+ "text": [
+  {
+   "text": "Augmente la zone d'effet de l'outil. Les effets précis sont décrits sur les pages des outils."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Pas de niveau max",
+  "Nécessite 1 emplacement d'aptitude par niveau"
+ ]
+}

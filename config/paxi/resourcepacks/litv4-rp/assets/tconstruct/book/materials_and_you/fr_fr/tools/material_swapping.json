@@ -1,0 +1,14 @@
+{
+ "title": "Échange de matériaux entre outils",
+ "image": {
+  "file": "tconstruct:book/images/material_swapping.png",
+  "width": 129,
+  "height": 62
+ },
+ "text": [
+  {
+   "text": "Tu peux aussi changer des pièces en sacrifiant un autre outil du même type, à condition qu'il n'ait aucun modificateur. Le matériau échangé dépend de l'emplacement où l'outil est placé. C'est utile pour changer les matériaux d'outils qui ne sont pas fabricables autrement.",
+   "paragraph": false
+  }
+ ]
+}

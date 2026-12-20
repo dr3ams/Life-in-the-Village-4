@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:pockets",
+ "text": [
+  {
+   "text": "Donne 18 emplacements supplémentaires, accessibles en étant accroupi et en appuyant sur la touche d'interaction des jambières, ou en tenant le pantalon."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 2 niveaux",
+  "Nécessite 1 emplacement d'aptitude par niveau"
+ ]
+}

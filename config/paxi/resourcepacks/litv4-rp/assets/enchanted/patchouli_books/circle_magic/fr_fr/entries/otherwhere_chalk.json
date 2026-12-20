@@ -1,0 +1,16 @@
+{
+ "name": "Craie de l'Ailleurs",
+ "icon": "enchanted:otherwhere_chalk",
+ "category": "enchanted:performing_rites",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La craie de l'Ailleurs est une craie d'un violet riche, généralement utilisée pour les rites de téléportation et de transposition, de déplacement ou liés à l'End."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/otherwhere_chalk"
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,16 @@
+{
+ "name": "Faire bouillir des aliments",
+ "icon": "minecraft:cooked_beef",
+ "category": "enchanted:cauldron",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Le chaudron de sorcière sert aussi à faire bouillir des aliments pour les cuire sans combustible. C'est une méthode de cuisson efficace, qui marche avec n'importe quelle nourriture. $(br2)Ne fonctionne pour l'instant qu'avec les aliments de base du jeu, d'autres viendront plus tard."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/cooked_beef"
+  }
+ ],
+ "read_by_default": true
+}

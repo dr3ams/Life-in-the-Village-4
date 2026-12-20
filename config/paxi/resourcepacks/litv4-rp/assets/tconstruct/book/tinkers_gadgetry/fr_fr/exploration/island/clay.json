@@ -1,0 +1,13 @@
+{
+ "title": "Îles d'argile",
+ "image": {
+  "file": "tconstruct:book/images/islands/clay.png",
+  "width": 180,
+  "height": 87
+ },
+ "text": [
+  {
+   "text": "Les îles d'argile sont étranges comparées aux autres, car elles ressemblent plus à la surface qu'à du slime. Elles produisent parfois un curieux slime d'argile que j'ai appelé « terracubes ». Ils ne sautent pas très haut et semblent liés à l'obscurité comme beaucoup d'autres monstres de la surface."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "tool": "tconstruct:arrow",
+ "text": [
+  {
+   "text": "Les flèches sont des projectiles à usage unique tirés avec des arcs longs et des arbalètes. On ne peut pas s'en servir directement pour attaquer."
+  }
+ ],
+ "properties": [
+  "2,0 de dégâts de projectile",
+  "0,75 de précision",
+  "1 trait de pointe, 1 trait de hampe"
+ ]
+}

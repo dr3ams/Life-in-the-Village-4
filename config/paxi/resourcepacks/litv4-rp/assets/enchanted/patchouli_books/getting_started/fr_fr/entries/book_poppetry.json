@@ -1,0 +1,17 @@
+{
+ "name": "Sorcellerie : Poupées",
+ "icon": "patchouli:textures/item/book_purple.png",
+ "category": "enchanted:additional_resources",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "L'art des poupées consiste à créer des poupées qui servent de substitut à la cible pour pratiquer la magie ; ce savoir est décrit dans Sorcellerie : Poupées."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:book_poppetry"
+  }
+ ],
+ "read_by_default": false,
+ "sortnum": 3
+}

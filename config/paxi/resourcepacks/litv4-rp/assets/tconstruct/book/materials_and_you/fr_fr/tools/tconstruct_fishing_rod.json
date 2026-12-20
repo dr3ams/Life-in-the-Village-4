@@ -1,0 +1,14 @@
+{
+ "tool": "tconstruct:fishing_rod",
+ "text": [
+  {
+   "text": "La canne à pêche sert à combattre des cibles proches sans gaspiller de munitions. Elle attrape aussi du poisson en bonus sur l'eau."
+  }
+ ],
+ "properties": [
+  "Arme à distance de courte portée",
+  "Blesse les monstres ramenés",
+  "Ne nécessite aucune munition",
+  "Peut attraper du poisson"
+ ]
+}

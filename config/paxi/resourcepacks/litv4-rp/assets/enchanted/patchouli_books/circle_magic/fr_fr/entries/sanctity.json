@@ -1,0 +1,17 @@
+{
+ "name": "Sanctuaire",
+ "icon": "minecraft:feather",
+ "category": "enchanted:creature",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Sanctuaire",
+   "text": "Empêche les monstres d'entrer dans le cercle. $(br2)Efficace, cette barrière n'est pourtant pas infranchissable. Une grande vitesse peut faire rebondir un monstre à l'intérieur du cercle. $(br2)Demande 3 de puissance supplémentaire par tick"
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:sanctity"
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,10 @@
+{
+ "enchantment.walljump.double_jump": "Double Saut",
+ "enchantment.walljump.double_jump.desc": "Saute en plein vol pour faire un double saut",
+ "enchantment.walljump.speed_boost": "Accélération",
+ "enchantment.walljump.speed_boost.desc": "Augmente ta vitesse en sprintant",
+ "enchantment.walljump.wall_jump": "Saut mural",
+ "enchantment.walljump.wall_jump.desc": "Saute de mur en mur",
+ "key.categories.walljump": "Saut mural",
+ "key.walljump.walljump": "Saut mural / S'accrocher au mur"
+}

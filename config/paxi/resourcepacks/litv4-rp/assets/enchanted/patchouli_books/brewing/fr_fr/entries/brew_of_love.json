@@ -1,0 +1,16 @@
+{
+ "name": "Breuvage d'amour",
+ "icon": "enchanted:brew_of_love",
+ "category": "enchanted:kettle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ce breuvage peut être lancé pour rendre tous les animaux alentour fous amoureux."
+  },
+  {
+   "type": "enchanted:kettle_recipe",
+   "recipe": "enchanted:kettle/brew_of_love"
+  }
+ ],
+ "read_by_default": true
+}

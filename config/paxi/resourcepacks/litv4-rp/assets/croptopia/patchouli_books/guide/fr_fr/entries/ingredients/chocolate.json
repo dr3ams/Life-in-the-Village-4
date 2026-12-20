@@ -1,0 +1,12 @@
+{
+ "name": "Chocolat",
+ "icon": "croptopia:chocolate",
+ "category": "croptopia:ingredients",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:chocolate",
+   "text": "Recette du chocolat."
+  }
+ ]
+}

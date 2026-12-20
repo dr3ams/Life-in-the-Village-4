@@ -1,0 +1,19 @@
+{
+ "name": "Abeille ancienne",
+ "icon": "minecraft:netherite_scrap",
+ "read_by_default": true,
+ "category": "productivebees:bees_hive",
+ "flag": "productivebees:netherite",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille ancienne",
+   "text": "Obtenue en transformant une $(l:bees/hive/diamond)abeille de diamant$(/l) avec un bloc de netherite.",
+   "anchor": "netherite"
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:configurable_bee{type:'productivebees:netherite'}"
+  }
+ ]
+}

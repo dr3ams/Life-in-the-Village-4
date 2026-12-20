@@ -1,0 +1,23 @@
+{
+ "name": "Rails d'aiguillage automatique",
+ "icon": "littlelogistics:automatic_switch_rail",
+ "category": "littlelogistics:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ces rails d'aiguillage changent de direction automatiquement quand une locomotive approche. La direction change selon la destination la plus proche de l'$(l:loco_route)itinéraire de locomotive$() qui n'a pas encore été visitée dans la boucle en cours."
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Rail d'aiguillage automatique",
+   "recipe": "littlelogistics:automatic_switch_rail",
+   "text": "Alterne entre tout droit et gauche/droite."
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Rail d'aiguillage automatique en T",
+   "recipe": "littlelogistics:automatic_tee_junction_rail",
+   "text": "Alterne entre gauche/droite."
+  }
+ ]
+}

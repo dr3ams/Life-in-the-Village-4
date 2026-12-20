@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:channeling",
+ "text": [
+  {
+   "text": "Ajoute une chance que la foudre frappe les outils lancés et les hameçons selon la météo. Par temps clair, 15% de chances ; 65% sous la pluie ; et 100% pendant les orages."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Pas de niveau max",
+  "Nécessite 1 emplacement d'aptitude par niveau",
+  "Nécessite Lancer, Pêche ou un arc à baliste"
+ ]
+}

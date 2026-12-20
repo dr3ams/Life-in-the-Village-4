@@ -1,0 +1,17 @@
+{
+ "modifier_id": "tconstruct:melee_protection",
+ "text": [
+  {
+   "text": "Donne +8% de résistance contre les dégâts de mêlée, comme ceux des zombies et des épées. Plafonné à 80% sur tout l'ensemble, soit 10 niveaux."
+  },
+  {
+   "text": "Augmente de 5% la vitesse de déplacement en utilisant des objets par niveau de la pièce de plus haut niveau.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Les niveaux peuvent être appliqués progressivement",
+  "Nécessite 1 emplacement de défense par niveau"
+ ]
+}

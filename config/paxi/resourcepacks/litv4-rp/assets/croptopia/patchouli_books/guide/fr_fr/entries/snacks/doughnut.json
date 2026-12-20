@@ -1,0 +1,12 @@
+{
+ "name": "Donut",
+ "icon": "croptopia:doughnut",
+ "category": "croptopia:snacks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:doughnut",
+   "text": "Le premier modèle 3D que tu feras dans Blender."
+  }
+ ]
+}

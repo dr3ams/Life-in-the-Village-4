@@ -1,0 +1,27 @@
+{
+ "name": "Premiers pas",
+ "icon": "minecraft:writable_book",
+ "category": "productivebees:guide",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Productive Bees s'appuie sur les abeilles vanilla. Ce guide suppose une certaine connaissance du système vanilla."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "En plus des abeilles vanilla, tu rencontreras toute une série de nouvelles abeilles vivant dans des $(l:hives/nests)nids$(/l) bien cachés dans différents biomes de la Surface. Ces abeilles sont solitaires : elles ne vivent pas en ruche. Leur génétique permet en revanche de croiser différents types d'abeilles, et elles sont en plus très stylées."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "La première chose à faire est de trouver un nid d'abeilles vanilla pour récupérer des fioles de miel et des rayons de miel. Les fioles de miel servent à fabriquer des $(l:items/bee_cage)cages à abeilles$(/l), qui facilitent beaucoup le transport des abeilles jusque chez toi."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Quand tu as récolté assez de rayons de miel, construis-toi une $(l:hives/advanced_hives)ruche avancée$(/l) et une $(l:hives/expansion_boxes)boîte d'extension$(/l). La $(l:hives/advanced_hives)ruche avancée$(/l) te permet de regarder à l'intérieur et de garder un œil sur tes abeilles et ce qu'elles produisent."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Certaines abeilles ne se trouvent que dans d'autres dimensions ou s'obtiennent par croisement. Utilise JEI pour consulter les recettes de reproduction et savoir quelles abeilles chercher."
+  }
+ ]
+}

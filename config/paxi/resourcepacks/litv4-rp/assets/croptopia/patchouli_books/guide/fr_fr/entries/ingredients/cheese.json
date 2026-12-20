@@ -1,0 +1,12 @@
+{
+ "name": "Fromage",
+ "icon": "croptopia:cheese",
+ "category": "croptopia:ingredients",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:cheese",
+   "text": "Recette du fromage."
+  }
+ ]
+}

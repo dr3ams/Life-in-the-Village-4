@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:crafting_table",
+ "text": [
+  {
+   "text": "Ajoute un établi 3x3 à l'inventaire de l'outil."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

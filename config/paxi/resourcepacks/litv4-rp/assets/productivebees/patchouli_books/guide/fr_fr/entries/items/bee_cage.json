@@ -1,0 +1,21 @@
+{
+ "name": "Cage à abeilles",
+ "icon": "productivebees:bee_cage",
+ "category": "productivebees:items",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "productivebees:bee_cage",
+   "text": "Une cage à abeilles permet de capturer des abeilles pour les stocker ou les transporter. Pour attraper une abeille, fais simplement un clic droit dessus avec la cage. Fais un clic droit avec la cage pleine sur le sol pour relâcher l'abeille.$(br2)Garde toujours quelques cages sur toi en voyage, au cas où tu croiserais une abeille intéressante."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "productivebees:bee_cage",
+   "text": "Facile à obtenir en début de partie"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Relâcher une abeille sur un bloc de fleur valide définit ce bloc comme sa position de fleur. De même, relâcher une abeille sur une ruche ou un nid valide en étant accroupi définit cette ruche ou ce nid comme sa position d'origine."
+  }
+ ]
+}

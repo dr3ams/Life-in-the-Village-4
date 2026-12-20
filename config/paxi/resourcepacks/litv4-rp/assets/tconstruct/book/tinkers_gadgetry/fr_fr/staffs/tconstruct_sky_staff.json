@@ -1,0 +1,13 @@
+{
+ "tool": "tconstruct:sky_staff",
+ "text": [
+  {
+   "text": "Les bâtons de céletslime laissent beaucoup de place à la modification. Donnent une plus grande vitesse de tir au prix de la vélocité."
+  }
+ ],
+ "properties": [
+  "Faible durabilité",
+  "5 emplacements d'amélioration",
+  "2 emplacements d'aptitude"
+ ]
+}

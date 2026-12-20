@@ -1,0 +1,29 @@
+{
+ "name": "Fleurs d'aconit",
+ "icon": "enchanted:textures/item/wolfsbane_flower.png",
+ "category": "enchanted:common_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Aconitum, nom commun de l'aconit, désigne de nombreuses plantes à fleurs originaires des régions montagneuses d'Europe, d'Amérique du Nord et d'Asie.$(br2)Les racines d'aconit contiennent une quantité importante d'aconitine, une neurotoxine et cardiotoxine puissante.$(br2)$(bold)Obtention :$()$(br)Peut être lâché par les hautes herbes"
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:wolfsbane[age=4]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

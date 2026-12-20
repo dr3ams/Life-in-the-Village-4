@@ -1,0 +1,12 @@
+{
+ "commands.origin.layer_not_found": "Couche inconnue : %s",
+ "commands.origin.random.all": "Origine attribuée au hasard à %1$s cibles dans %2$s couches",
+ "commands.origin.random.not_allowed": "La couche %1$s n'autorise pas les origines aléatoires !",
+ "commands.origin.random.success.multiple": "Origine attribuée au hasard à %1$s cibles dans la couche %2$s",
+ "commands.origin.random.success.single": "Origine %2$s attribuée au hasard à %1$s dans la couche %3$s",
+ "commands.origin.unregistered_in_layer": "L'origine %1$s n'est pas enregistrée dans la couche %2$s !",
+ "config.origins.disabled": "Origines désactivées",
+ "origin.origins.empty.description": "Tu n'as pas d'origine.",
+ "origin.origins.empty.name": "Manquante",
+ "origins.gui.waiting_for_powers": "En attente de la résolution des pouvoirs"
+}

@@ -1,0 +1,5 @@
+{
+ "merchantmarkers.general.optifine_workaround_warning": "Optifine perturbe Merchant Markers quand tu utilises des shaders sans rendu rapide. Merchant Markers a activé l'option de rendu rapide.",
+ "merchantmarkers.key.categories.merchantMarkers": "Merchant Markers",
+ "merchantmarkers.key.showMarkers": "Afficher les marqueurs de villageois"
+}

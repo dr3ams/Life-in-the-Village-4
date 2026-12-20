@@ -1,0 +1,17 @@
+{
+ "name": "Sorcellerie : Brassage",
+ "icon": "patchouli:textures/item/book_purple.png",
+ "category": "enchanted:additional_resources",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Le brassage est une compétence essentielle pour toute sorcière ou tout sorcier, mais il est trop approfondi pour être traité dans ce livre. Consulte le livre Sorcellerie : Brassage, comme indiqué dans la recette d'artisanat."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:book_brewing"
+  }
+ ],
+ "read_by_default": false,
+ "sortnum": 2
+}

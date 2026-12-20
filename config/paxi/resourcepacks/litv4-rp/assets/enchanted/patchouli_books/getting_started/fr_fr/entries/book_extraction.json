@@ -1,0 +1,17 @@
+{
+ "name": "Sorcellerie : Extraction",
+ "icon": "patchouli:textures/item/book_purple.png",
+ "category": "enchanted:additional_resources",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Pour exceller dans l'art de la sorcellerie, il faut savoir extraire des substances ou des propriétés magiques d'autres matériaux."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:book_extraction"
+  }
+ ],
+ "read_by_default": false,
+ "sortnum": 1
+}

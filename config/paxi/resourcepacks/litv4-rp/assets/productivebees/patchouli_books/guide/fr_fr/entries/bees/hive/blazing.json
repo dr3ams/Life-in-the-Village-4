@@ -1,0 +1,19 @@
+{
+ "name": "Abeille de Blaze",
+ "icon": "minecraft:blaze_powder",
+ "read_by_default": true,
+ "category": "productivebees:bees_hive",
+ "flag": "productivebees:blazing",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille de Blaze",
+   "text": "Obtenue en croisant une $(l:bees/wild/magmatic)abeille magmatique$(/l) et une $(l:bees/solitary/nomad)abeille nomade$(/l).",
+   "anchor": "blazing"
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:configurable_bee{type:'productivebees:blazing'}"
+  }
+ ]
+}

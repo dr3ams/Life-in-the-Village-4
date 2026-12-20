@@ -1,0 +1,17 @@
+{
+ "modifier_id": "tconstruct:stripping",
+ "text": [
+  {
+   "text": "Permet à l'outil d'écorcer le bois, comme les hachettes ou les haches larges. Les outils utilisent leur zone de minage normale pour écorcer le bois."
+  },
+  {
+   "text": "Se déclenche avant le labourage ou le sentier natif de l'outil, s'il en a.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

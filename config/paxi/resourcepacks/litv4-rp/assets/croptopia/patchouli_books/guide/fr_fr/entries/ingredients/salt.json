@@ -1,0 +1,11 @@
+{
+ "name": "Sel",
+ "icon": "croptopia:salt",
+ "category": "croptopia:ingredients",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Le sel se génère rarement dans les biomes de rivière et de rivière gelée. Il ressemble à une version plus blanche du sable."
+  }
+ ]
+}

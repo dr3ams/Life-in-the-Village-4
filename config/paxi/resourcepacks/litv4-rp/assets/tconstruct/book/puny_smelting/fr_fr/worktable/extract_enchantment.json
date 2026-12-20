@@ -1,0 +1,13 @@
+{
+ "title": "Extraire un enchantement",
+ "image": {
+  "file": "tconstruct:book/images/worktable/extract_enchantment.png",
+  "width": 147,
+  "height": 64
+ },
+ "text": [
+  {
+   "text": "Un ami t'a donné un outil avec un « enchantement » de qualité inférieure ? Ce n'est pas une perte totale. Tu peux utiliser des cristaux d'enderslime et du souffle de dragon pour transformer un enchantement d'un outil ou d'un livre en cristal de modificateur d'amélioration. Tu peux le faire plusieurs fois jusqu'à avoir retiré chaque enchantement de l'objet."
+  }
+ ]
+}

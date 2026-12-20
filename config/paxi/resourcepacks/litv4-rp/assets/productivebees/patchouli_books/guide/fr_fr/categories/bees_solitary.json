@@ -1,0 +1,6 @@
+{
+ "name": "Abeilles solitaires",
+ "description": "Les abeilles solitaires apparaissent dans des nids solitaires de la Surface.$(br2)$(l:hives/nests)Tout savoir sur les nids$(/l)",
+ "icon": "productivebees:oak_wood_nest",
+ "parent": "productivebees:bees"
+}

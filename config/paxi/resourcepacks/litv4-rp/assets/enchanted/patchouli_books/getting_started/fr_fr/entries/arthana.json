@@ -1,0 +1,16 @@
+{
+ "name": "Arthana",
+ "icon": "enchanted:arthana",
+ "category": "enchanted:tools",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "L'arthana est un couteau rituel, généralement employé pour les sacrifices, qui permet aux créatures de lâcher de rares matériaux magiques. Voici ceux qui sont possibles :$(br2)$(bold)Loup$() Langue de chien$(br)$(bold)Creeper$() Cœur de creeper$(br)$(bold)Chauve-souris$() Laine de chauve-souris"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:arthana"
+  }
+ ],
+ "read_by_default": true
+}

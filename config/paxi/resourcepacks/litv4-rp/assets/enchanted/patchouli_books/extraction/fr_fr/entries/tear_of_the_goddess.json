@@ -1,0 +1,12 @@
+{
+ "name": "Larme de la Déesse",
+ "icon": "enchanted:tear_of_the_goddess",
+ "category": "enchanted:distillation",
+ "pages": [
+  {
+   "type": "enchanted:distillery_recipe",
+   "recipe": "enchanted:distilling/breath_of_the_goddess_lapis_lazuli"
+  }
+ ],
+ "read_by_default": true
+}

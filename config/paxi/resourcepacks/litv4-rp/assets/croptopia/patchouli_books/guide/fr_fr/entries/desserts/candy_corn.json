@@ -1,0 +1,12 @@
+{
+ "name": "Bonbons de maïs",
+ "icon": "croptopia:candy_corn",
+ "category": "croptopia:desserts",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:candy_corn",
+   "text": "Recette des bonbons de maïs."
+  }
+ ]
+}

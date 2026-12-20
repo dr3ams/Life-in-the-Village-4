@@ -1,0 +1,26 @@
+{
+ "name": "Fertilité",
+ "icon": "minecraft:emerald",
+ "category": "enchanted:world",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Fertilité",
+   "text": "Fait pousser les plantes sur une grande zone, soigne les animaux malades et guérit les villageois zombies."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:fertility"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Fertilité",
+   "text": "Fait pousser les plantes sur une grande zone, soigne les animaux malades et guérit les villageois zombies."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:fertility_charged"
+  }
+ ],
+ "read_by_default": true
+}

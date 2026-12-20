@@ -1,0 +1,18 @@
+{
+ "modifier_id": "tconstruct:wetting",
+ "text": [
+  {
+   "text": "25% de chances par niveau de drainer un peu de fluide (généralement entre 10 mb et 50 mb) en subissant des dégâts pour appliquer des effets comme le feu, les soins ou le retrait d'effets de statut. Bloquer double les chances pour le bouclier. "
+  },
+  {
+   "text": "L'outil peut être rempli de fluide en interagissant avec un réservoir ou un drain en le tenant.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Pas de niveau max",
+  "Nécessite 1 emplacement d'aptitude par niveau",
+  "Se remplit en utilisant l'outil sur un réservoir de fluide"
+ ]
+}

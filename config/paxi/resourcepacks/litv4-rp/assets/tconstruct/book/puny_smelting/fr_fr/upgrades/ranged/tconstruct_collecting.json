@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:collecting",
+ "text": [
+  {
+   "text": "HOP !"
+  }
+ ],
+ "effects": [
+  "Permet d'accrocher objets, orbes d'XP, flèches et outils lancés",
+  "Un seul niveau",
+  "Nécessite 1 emplacement d'amélioration"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "attribute.name.generic.additionalentityattributes.critical_bonus_damage": "Dégâts bonus des coups critiques",
+ "attribute.name.generic.additionalentityattributes.generic.bonus_loot_count_rolls": "Tirages de butin enchanté supplémentaires",
+ "attribute.name.generic.additionalentityattributes.generic.bonus_rare_loot_rolls": "Tirages de butin rare supplémentaires",
+ "attribute.name.generic.additionalentityattributes.generic.dig_speed": "Vitesse de minage",
+ "attribute.name.generic.additionalentityattributes.lava_speed": "Vitesse de déplacement dans la lave",
+ "attribute.name.generic.additionalentityattributes.lava_visibility": "Vision dans la lave",
+ "attribute.name.generic.additionalentityattributes.lung_capacity": "Capacité pulmonaire",
+ "attribute.name.generic.additionalentityattributes.player.dropped_experience": "Expérience lâchée",
+ "attribute.name.generic.additionalentityattributes.player.magic_protection": "Protection magique",
+ "attribute.name.generic.additionalentityattributes.water_speed": "Vitesse de déplacement dans l'eau",
+ "attribute.name.generic.additionalentityattributes.water_visibility": "Vision dans l'eau"
+}

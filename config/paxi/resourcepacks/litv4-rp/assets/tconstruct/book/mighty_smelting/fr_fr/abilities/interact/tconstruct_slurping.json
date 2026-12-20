@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:slurping",
+ "text": [
+  {
+   "text": "Mmm, délicieux !"
+  }
+ ],
+ "tool_filter": "tconstruct:modifiable/interactable/charge",
+ "effects": [
+  "Boit les fluides stockés dans l'outil à l'usage",
+  "Nécessite 1 emplacement d'aptitude par niveau",
+  "Les niveaux supérieurs boivent plus de fluide pour des effets plus forts"
+ ]
+}

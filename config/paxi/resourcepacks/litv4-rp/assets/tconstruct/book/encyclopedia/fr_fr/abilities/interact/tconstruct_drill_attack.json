@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:drill_attack",
+ "text": [
+  {
+   "text": "Frapper un monstre dans la première seconde d'une aptitude de mouvement comme Propulsion, Catapulte ou Grappin l'attaque avec l'arme de la main principale."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude",
+  "Nécessite Propulsion, Catapulte ou Grappin"
+ ]
+}

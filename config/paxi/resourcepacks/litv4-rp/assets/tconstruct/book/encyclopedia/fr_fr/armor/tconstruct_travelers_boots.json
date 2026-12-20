@@ -1,0 +1,18 @@
+{
+ "tool": "tconstruct:travelers_boots",
+ "text": [
+  {
+   "text": "Les bottes du voyageur sont des bottes équilibrées, à faible protection, avec des emplacements d'amélioration et de défense moyens."
+  }
+ ],
+ "properties": [
+  "75% de modificateur de durabilité",
+  "75% des stats de plaquage",
+  "2 emplacements d'amélioration",
+  "2 emplacements de défense",
+  "1 emplacement d'aptitude",
+  "2 traits de matériau",
+  "Isolé",
+  "Bottes de neige"
+ ]
+}

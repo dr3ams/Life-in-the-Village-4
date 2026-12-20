@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:firestarter",
+ "text": [
+  {
+   "text": "Permet à l'outil d'allumer des feux à l'usage, en consommant 1 de durabilité."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

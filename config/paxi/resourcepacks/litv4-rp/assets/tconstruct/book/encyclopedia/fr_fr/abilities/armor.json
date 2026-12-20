@@ -1,0 +1,24 @@
+{
+ "title": "Aptitudes d'armure",
+ "text": [
+  {
+   "text": "Les aptitudes d'armure sont généralement efficaces sur un seul type d'armure. Chaque type d'armure a un attribut spécial différent :"
+  },
+  {
+   "text": "• Les casques se contrôlent avec une touche pour des effets spéciaux.",
+   "paragraph": true
+  },
+  {
+   "text": "\n• Les plastrons peuvent recevoir des aptitudes d'interaction, utilisées quand les mains sont vides. La plupart sont détaillées dans la section interaction."
+  },
+  {
+   "text": "\n• Les jambières ont des aptitudes liées à l'inventaire et des bonus passifs pour le joueur."
+  },
+  {
+   "text": "\n• Les bottes offrent des aptitudes de déplacement et de saut."
+  },
+  {
+   "text": "\n• Les boucliers sont plus efficaces en ripostes, mais certains modificateurs ne fonctionnent qu'en bloquant."
+  }
+ ]
+}

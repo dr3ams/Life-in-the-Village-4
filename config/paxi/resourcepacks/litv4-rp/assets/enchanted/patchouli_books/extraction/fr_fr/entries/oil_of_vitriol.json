@@ -1,0 +1,12 @@
+{
+ "name": "Huile de vitriol",
+ "icon": "enchanted:oil_of_vitriol",
+ "category": "enchanted:distillation",
+ "pages": [
+  {
+   "type": "enchanted:distillery_recipe",
+   "recipe": "enchanted:distilling/foul_fume_quicklime"
+  }
+ ],
+ "read_by_default": true
+}

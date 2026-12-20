@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:aqua_affinity",
+ "text": [
+  {
+   "text": "Permet de miner à pleine vitesse sous l'eau, au lieu de 20% de la vitesse."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

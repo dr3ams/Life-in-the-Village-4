@@ -1,0 +1,29 @@
+{
+ "name": "Aubépine",
+ "icon": "enchanted:textures/block/hawthorn_sapling.png",
+ "category": "enchanted:mutated_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Cette espèce de crataegus, couramment appelée aubépine, est originaire d'Europe du Nord et connue comme un arbre de pureté.$(br2)Outre ses usages en herboristerie, l'aubépine est réputée être un matériau efficace pour se débarrasser des vampires.$(br2)$(bold)Obtention :$()$(br)Mutation de petites plantes."
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:hawthorn_sapling"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

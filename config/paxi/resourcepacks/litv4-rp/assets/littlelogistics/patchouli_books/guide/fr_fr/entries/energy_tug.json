@@ -1,0 +1,19 @@
+{
+ "name": "Remorqueur Électrique",
+ "icon": "littlelogistics:energy_tug",
+ "category": "littlelogistics:vessels",
+ "pages": [
+  {
+   "type": "patchouli:entity",
+   "entity": "littlelogistics:energy_tug",
+   "scale": 0.4,
+   "offset": 0.5,
+   "text": "Un remorqueur alimenté en Forge Energy, qui se recharge à quai avec un $(l:vessel_charger)chargeur de bateau$()."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:energy_tug",
+   "text": "Le remorqueur a un emplacement supplémentaire pour un condensateur, utile s'il tombe en panne d'énergie en chemin et doit être rechargé."
+  }
+ ]
+}

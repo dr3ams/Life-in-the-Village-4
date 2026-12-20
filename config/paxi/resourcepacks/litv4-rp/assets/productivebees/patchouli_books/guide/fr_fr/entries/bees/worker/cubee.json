@@ -1,0 +1,18 @@
+{
+ "name": "Abeille de Cupidon",
+ "icon": "minecraft:arrow",
+ "read_by_default": true,
+ "sortnum": 7,
+ "category": "productivebees:bees_worker",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille de Cupidon",
+   "text": "Les phéromones sécrétées par cette abeille mettent les animaux d'humeur à s'accoupler."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:cupid_bee"
+  }
+ ]
+}

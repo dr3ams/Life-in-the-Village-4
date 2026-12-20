@@ -1,0 +1,29 @@
+{
+ "name": "Fleurs de belladone",
+ "icon": "enchanted:textures/item/belladonna_flower.png",
+ "category": "enchanted:common_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Atropa belladonna, communément appelée belladone, est un membre vénéneux de la famille des Solanacées. $(br2)Le feuillage et les baies de cette plante sont réputés extrêmement toxiques pour l'être humain et doivent être manipulés avec précaution.$(br2)$(bold)Obtention :$()$(br)Peut être lâchée par les hautes herbes"
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:belladonna[age=4]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

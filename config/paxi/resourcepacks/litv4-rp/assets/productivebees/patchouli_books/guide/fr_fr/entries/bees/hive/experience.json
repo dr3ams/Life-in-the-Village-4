@@ -1,0 +1,19 @@
+{
+ "name": "Abeille d'expérience",
+ "icon": "minecraft:experience_bottle",
+ "read_by_default": true,
+ "category": "productivebees:bees_hive",
+ "flag": "productivebees:experience",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille d'expérience",
+   "text": "Obtenue en croisant une $(l:bees/hive/emerald)abeille d'émeraude$(/l) et une $(l:bees/hive/lapis)abeille de lapis-lazuli$(/l).",
+   "anchor": "experience"
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:configurable_bee{type:'productivebees:experience'}"
+  }
+ ]
+}

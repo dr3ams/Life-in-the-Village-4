@@ -1,0 +1,16 @@
+{
+ "name": "Nids",
+ "icon": "productivebees:oak_wood_nest",
+ "category": "productivebees:hives",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "On trouve des nids éparpillés dans le monde, chacun abritant 1 abeille solitaire. On peut ramasser un nid avec son abeille en le cassant, sans Toucher de soie. Pour vider un nid de son abeille et de ses œufs, il suffit de le fabriquer avec lui-même."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Les nids vides peuvent attirer de nouvelles abeilles si tu y mets une ou plusieurs friandises au miel. Fais un clic droit avec une friandise au miel pour lancer le délai de repeuplement."
+  }
+ ]
+}

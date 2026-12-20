@@ -1,0 +1,12 @@
+{
+ "name": "Beurre de cacahuète et confiture",
+ "icon": "croptopia:peanut_butter_and_jam",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:peanut_butter_and_jam",
+   "text": "Recette d'un sandwich au beurre de cacahuète et à la confiture."
+  }
+ ]
+}

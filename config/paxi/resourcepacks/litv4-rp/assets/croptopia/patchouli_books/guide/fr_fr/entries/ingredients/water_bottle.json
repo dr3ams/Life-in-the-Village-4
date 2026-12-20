@@ -1,0 +1,12 @@
+{
+ "name": "Fiole d'eau",
+ "icon": "croptopia:water_bottle",
+ "category": "croptopia:ingredients",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:shaped_water_bottle",
+   "text": "Recette des fioles d'eau. Elles diffèrent des fioles d'eau classiques, qui sont en réalité des potions non brassées."
+  }
+ ]
+}

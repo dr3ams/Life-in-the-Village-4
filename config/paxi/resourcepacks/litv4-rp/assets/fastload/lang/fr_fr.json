@@ -1,0 +1,23 @@
+{
+ "fastload.buildingTerrain.starting": "Démarrage de la session",
+ "fastload.button.chunk_try_limit": "Limite d'essais de chunks",
+ "fastload.button.chunk_try_limit.max": "Escargot",
+ "fastload.button.chunk_try_limit.min": "PC de la NASA",
+ "fastload.button.chunk_try_limit.tooltip": "Combien de fois de suite le même nombre de chunks peut être renvoyé avant d'abandonner le pré-rendu",
+ "fastload.button.debug": "Mode débogage",
+ "fastload.button.debug.tooltip": "Faut-il écrire les informations de débogage dans les journaux ?",
+ "fastload.button.instant_load": "Chargement instantané",
+ "fastload.button.instant_load.tooltip": "Tu es impatient ? Tu détestes les écrans de chargement ? Active-le, charge un monde, et tu ne le regretteras pas. -_-",
+ "fastload.button.local_render_chunk_radius": "Rayon local",
+ "fastload.button.local_render_chunk_radius.max": "C'est quoi ce truc",
+ "fastload.button.local_render_chunk_radius.min": "Désactivé",
+ "fastload.button.local_render_chunk_radius.tooltip": "Rayon, en chunks et en cercle, de la construction du terrain de Fastload en solo.",
+ "fastload.button.server_render_chunk_radius": "Rayon du serveur",
+ "fastload.button.server_render_chunk_radius.max": "C'est quoi ce truc",
+ "fastload.button.server_render_chunk_radius.min": "Désactivé",
+ "fastload.button.server_render_chunk_radius.tooltip": "Rayon, en chunks et en cercle, de la construction du terrain de Fastload sur les serveurs.",
+ "fastload.screen.buildingTerrain.building": "Construction des chunks visibles",
+ "fastload.screen.buildingTerrain.preparing": "Préparation de tous les chunks",
+ "fastload.screen.buildingTerrain.template": "Terminés / Objectif",
+ "fastload.screen.config": "Configuration de Fastload"
+}

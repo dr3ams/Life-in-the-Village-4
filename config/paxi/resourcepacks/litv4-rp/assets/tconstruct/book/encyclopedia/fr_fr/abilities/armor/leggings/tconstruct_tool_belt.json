@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:tool_belt",
+ "text": [
+  {
+   "text": "Permet d'échanger les 4 premiers emplacements de la barre d'action avec l'interaction des jambières. Chaque niveau consécutif ajoute un emplacement jusqu'au maximum de 9 emplacements au niveau 6."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Le premier niveau nécessite 1 emplacement d'aptitude",
+  "6 niveaux max",
+  "Recette différente à chaque niveau"
+ ]
+}

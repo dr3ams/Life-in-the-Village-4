@@ -1,0 +1,16 @@
+{
+ "name": "Balai",
+ "icon": "enchanted:broom",
+ "category": "enchanted:tools",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Un balai permet de balayer rapidement la craie, sans perdre de temps à l'effacer."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:broom"
+  }
+ ],
+ "read_by_default": true
+}

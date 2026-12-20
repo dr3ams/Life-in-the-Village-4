@@ -1,0 +1,11 @@
+{
+ "text": "Tout le boum sans aucune conséquence.",
+ "entity": [
+  "Explosion de puissance 1, +1 de puissance par niveau",
+  "Jusqu'à 4 de dégâts d'explosion par niveau",
+  "Aucun recul d'explosion"
+ ],
+ "block": [
+  "L'explosion ignore les blocs"
+ ]
+}

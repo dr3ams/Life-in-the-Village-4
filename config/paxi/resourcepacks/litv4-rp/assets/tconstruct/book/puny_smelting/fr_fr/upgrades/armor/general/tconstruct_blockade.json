@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:blockade",
+ "text": [
+  {
+   "text": "Scelle ton bouclier pour empêcher les dégâts d'entrer."
+  }
+ ],
+ "effects": [
+  "Augmente la quantité maximale bloquée",
+  "Plusieurs niveaux, chacun augmentant encore la quantité",
+  "Nécessite 1 emplacement d'amélioration par niveau",
+  "Nécessite le blocage ou la parade"
+ ]
+}

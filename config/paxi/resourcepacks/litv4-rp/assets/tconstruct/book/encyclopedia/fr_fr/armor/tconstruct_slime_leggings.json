@@ -1,0 +1,19 @@
+{
+ "tool": "tconstruct:slime_leggings",
+ "text": [
+  {
+   "text": "La carapace-slime améliore le stockage et donne de précieux bonus uniques."
+  },
+  {
+   "text": " Elles se fabriquent en versant du slime sur une carapace."
+  }
+ ],
+ "properties": [
+  "Faible défense",
+  "3 emplacements d'amélioration",
+  "0 emplacement de défense",
+  "2 emplacements d'aptitude",
+  "Traits du slime et de la carapace",
+  "Rangement de carapace"
+ ]
+}

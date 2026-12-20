@@ -1,0 +1,12 @@
+{
+ "name": "Limonade",
+ "icon": "croptopia:lemonade",
+ "category": "croptopia:drinks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:lemonade",
+   "text": "Recette de la limonade."
+  }
+ ]
+}

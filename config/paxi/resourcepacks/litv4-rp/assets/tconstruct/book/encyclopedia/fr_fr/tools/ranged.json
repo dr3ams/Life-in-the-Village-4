@@ -1,0 +1,12 @@
+{
+ "title": "Armes à distance",
+ "text": [
+  {
+   "text": "Les armes à distance sont idéales pour attaquer des ennemis de loin."
+  },
+  {
+   "text": "Beaucoup d'armes à distance servent aussi d'armes de mêlée, mais elles y sont généralement moins efficaces. Ainsi, tous les modificateurs applicables n'affectent pas les attaques à distance.",
+   "paragraph": true
+  }
+ ]
+}

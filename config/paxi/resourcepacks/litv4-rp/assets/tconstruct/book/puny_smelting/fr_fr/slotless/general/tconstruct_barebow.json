@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:barebow",
+ "text": [
+  {
+   "text": "Qui a dit que tirer à l'arc à poil était une bonne idée ?"
+  }
+ ],
+ "effects": [
+  "L'arc n'utilisera pas les munitions de l'inventaire",
+  "Utile pour préférer le tir cristallin ou les carquois",
+  "Usage unique",
+  "Sans emplacement"
+ ]
+}

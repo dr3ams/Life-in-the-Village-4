@@ -1,0 +1,6 @@
+{
+ "name": "Plantes mutées",
+ "description": "Cette section traite des plantes rares qui exigent une mutation ou d'autres formes de magie pour être obtenues. Elles peuvent être jugées extrêmement précieuses et possèdent de vastes propriétés magiques.",
+ "icon": "enchanted:textures/item/mutandis.png",
+ "sortnum": 1
+}

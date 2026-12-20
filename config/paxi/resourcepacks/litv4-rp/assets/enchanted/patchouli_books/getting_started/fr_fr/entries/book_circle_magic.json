@@ -1,0 +1,17 @@
+{
+ "name": "Sorcellerie : Magie des cercles",
+ "icon": "patchouli:textures/item/book_purple.png",
+ "category": "enchanted:additional_resources",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La magie des cercles est un procédé puissant servant à capter l'énergie magique et à la concentrer en un effet précis. Elle est détaillée dans Sorcellerie : Magie des cercles."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:book_circle_magic"
+  }
+ ],
+ "read_by_default": false,
+ "sortnum": 3
+}

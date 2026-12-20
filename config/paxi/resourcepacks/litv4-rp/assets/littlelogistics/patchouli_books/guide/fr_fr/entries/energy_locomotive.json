@@ -1,0 +1,19 @@
+{
+ "name": "Locomotive Électrique",
+ "icon": "littlelogistics:energy_locomotive",
+ "category": "littlelogistics:trains",
+ "pages": [
+  {
+   "type": "patchouli:entity",
+   "entity": "littlelogistics:energy_locomotive",
+   "scale": 0.4,
+   "offset": 0.5,
+   "text": "Une locomotive alimentée en Forge Energy, qui se recharge à quai avec un $(l:vessel_charger)chargeur de bateau$()."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "littlelogistics:energy_locomotive",
+   "text": "La locomotive a un emplacement supplémentaire pour un objet d'énergie, utile si elle tombe en panne d'énergie en chemin et doit être rechargée."
+  }
+ ]
+}

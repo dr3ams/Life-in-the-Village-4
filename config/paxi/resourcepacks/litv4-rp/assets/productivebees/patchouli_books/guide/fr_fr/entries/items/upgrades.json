@@ -1,0 +1,162 @@
+{
+ "name": "Améliorations",
+ "icon": "productivebees:upgrade_base",
+ "category": "productivebees:items",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "productivebees:upgrade_base",
+   "text": "Les améliorations se mettent dans les machines et les ruches pour étendre leurs fonctions ou améliorer leurs performances"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "productivebees:upgrades/base",
+   "text": "La base de toutes les autres améliorations."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "productivebees:upgrades/breeding",
+   "text": "Utilisable dans : $(l:hives/advanced_hives#expanded)ruches étendues$(/l), $(l:blocks/catcher)capteur$(/l).",
+   "anchor": "babee"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Installée dans une ruche, l'amélioration bébé abeille donne une petite chance aux abeilles qui y vivent de se reproduire et de produire une descendance sans ton intervention. Les abeilles qui ne peuvent pas se reproduire normalement ne fonctionnent pas avec cette amélioration. $(br)Installée dans un $(l:blocks/catcher)capteur$(/l), seuls les bébés abeilles seront capturés et mis en cage."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "productivebees:upgrades/productivity",
+   "text": "Utilisable dans : $(l:hives/advanced_hives#expanded)ruches étendues$(/l), $(l:blocks/honey_generator)générateur de miel(/l).",
+   "anchor": "productivity"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Installée dans une ruche, l'amélioration de productivité augmente le nombre de rayons qu'une abeille produit par trajet. Plusieurs améliorations de productivité peuvent être installées."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "productivebees:upgrades/time",
+   "text": "Utilisable dans : $(l:hives/advanced_hives#expanded)ruches étendues$(/l), $(l:blocks/centrifuge)centrifugeuse$(/l), $(l:blocks/incubator)incubateur$(/l), $(l:blocks/honey_generator)générateur de miel(/l).",
+   "anchor": "speed"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Installée dans une ruche, l'amélioration de vitesse réduit le temps qu'une abeille passe à l'intérieur. $(br)Installée dans une $(l:blocks/centrifuge)centrifugeuse$(/l) ou un $(l:blocks/incubator)incubateur$(/l), elle augmente la vitesse de fonctionnement"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "productivebees:upgrades/filter",
+   "text": "Utilisable dans : $(l:hives/advanced_hives#expanded)ruches étendues$(/l), $(l:blocks/catcher)capteur$(/l).",
+   "anchor": "filter"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Fais un clic droit sur une abeille pour l'ajouter au filtre. Mets le filtre dans une grille de fabrication pour le vider. Installé dans une ruche, seules les abeilles indiquées sur le filtre pourront y entrer. $(br)Installé dans un capteur, seules les abeilles indiquées sur le filtre seront capturées."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "productivebees:upgrades/range",
+   "text": "Utilisable dans : $(l:hives/advanced_hives#expanded)ruches étendues$(/l), $(l:blocks/catcher)capteur$(/l).",
+   "anchor": "range"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Installée dans une ruche, la portée d'action des abeilles fermières et collectrices/amasseuses augmente de 1 par amélioration, à partir de 4 par défaut. Installée dans un capteur, l'amélioration de portée étend la zone d'action de 1 bloc dans toutes les directions. Plusieurs améliorations de portée peuvent être installées."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "productivebees:upgrades/anti_teleport",
+   "text": "Utilisable dans : $(l:hives/advanced_hives#expanded)ruches étendues$(/l).",
+   "anchor": "anti_teleport"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Installée dans une ruche, les abeilles capables de se téléporter ne se téléporteront plus quand elles vivent dans la ruche qui a l'amélioration."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "productivebees:upgrades/bee_sampler",
+   "text": "Utilisable dans : $(l:hives/advanced_hives#expanded)ruches étendues$(/l).",
+   "anchor": "sampler"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Installée dans une ruche, un petit échantillon des abeilles qui pollinisent est prélevé à chaque visite. Ça ne devrait pas leur faire de mal. Plusieurs peuvent être installées dans la même ruche pour un meilleur taux."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "productivebees:upgrades/comb_block",
+   "text": "Utilisable dans : $(l:hives/advanced_hives#expanded)ruches étendues$(/l).",
+   "anchor": "comb_block"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Installée dans une ruche, les abeilles produiront des blocs de rayon entiers au lieu de rayons de miel."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "productivebees:upgrades/simulator",
+   "text": "Utilisable dans : $(l:hives/advanced_hives#expanded)ruches étendues$(/l).",
+   "anchor": "simulator"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Installée dans une ruche, les abeilles ne sortiront plus de la ruche : leur trajet jusqu'aux fleurs sera simulé, pour de meilleures performances du serveur. Le bloc de fleur des abeilles, ou la dalle d'alimentation avec des blocs de fleurs, doit être placé au pied de la ruche, sans bloquer l'avant, mais juste en dessous."
+  },
+  {
+   "type": "multiblock",
+   "name": "Ruche simulée",
+   "multiblock": {
+    "mapping": {
+     "H": "productivebees:advanced_oak_beehive[expanded=up]",
+     "E": "productivebees:expansion_box_oak[expanded=up]",
+     "F": "productivebees:feeder[type=top]"
+    },
+    "pattern": [
+     [
+      " E"
+     ],
+     [
+      " H"
+     ],
+     [
+      "F0"
+     ]
+    ],
+    "offset": [
+     0,
+     1,
+     0
+    ]
+   },
+   "enable_visualize": false
+  },
+  {
+   "type": "multiblock",
+   "name": "Ruche simulée",
+   "multiblock": {
+    "mapping": {
+     "H": "productivebees:advanced_oak_beehive[expanded=left,facing=east]",
+     "E": "productivebees:expansion_box_oak[expanded=left,facing=east]",
+     "F": "minecraft:iron_block"
+    },
+    "pattern": [
+     [
+      "HE",
+      "  "
+     ],
+     [
+      "0 ",
+      "F "
+     ]
+    ],
+    "offset": [
+     0,
+     1,
+     0
+    ]
+   },
+   "enable_visualize": false
+  }
+ ]
+}

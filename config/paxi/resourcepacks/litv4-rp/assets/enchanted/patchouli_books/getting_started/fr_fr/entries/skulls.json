@@ -1,0 +1,26 @@
+{
+ "name": "Améliorations de crâne",
+ "icon": "enchanted:chalice_filled",
+ "category": "enchanted:altars",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les crânes peuvent augmenter la capacité et la vitesse de recharge d'un autel, avec une efficacité variable. $(br2)$(bold)Squelette$() +1x capacité de puissance +1x vitesse de recharge$(br)$(bold)Wither$() +2x capacité de puissance +2x vitesse de recharge$(br)$(bold)Joueur$() +2,5x capacité de puissance +3x vitesse de recharge"
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "minecraft:skeleton_skull"
+    },
+    "pattern": [
+     [
+      " 0 "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

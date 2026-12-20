@@ -1,0 +1,14 @@
+{
+ "tool": "tconstruct:plate_helmet",
+ "text": [
+  {
+   "text": "Le casque en plaques est un casque défensif, à forte protection, avec peu d'emplacements d'aptitude et beaucoup d'emplacements de défense."
+  }
+ ],
+ "properties": [
+  "Stats de défense complètes",
+  "2 emplacements d'amélioration",
+  "3 emplacements de défense",
+  "2 traits de matériau"
+ ]
+}

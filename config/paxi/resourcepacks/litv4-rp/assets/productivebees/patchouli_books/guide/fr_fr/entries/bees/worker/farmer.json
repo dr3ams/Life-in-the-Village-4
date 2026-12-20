@@ -1,0 +1,18 @@
+{
+ "name": "Abeille fermière",
+ "icon": "minecraft:wheat",
+ "read_by_default": true,
+ "sortnum": 1,
+ "category": "productivebees:bees_worker",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Abeille fermière",
+   "text": "Récolte les cultures proches et laisse la production au sol. Elle travaille dans un rayon de 4 blocs autour de sa ruche, extensible avec des améliorations de portée. Si tu as un mod qui ajoute la récolte par clic droit, l'abeille fera exactement ça."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "productivebees:farmer_bee"
+  }
+ ]
+}

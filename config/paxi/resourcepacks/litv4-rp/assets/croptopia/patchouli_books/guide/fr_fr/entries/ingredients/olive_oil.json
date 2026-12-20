@@ -1,0 +1,12 @@
+{
+ "name": "Huile d'olive",
+ "icon": "croptopia:olive_oil",
+ "category": "croptopia:ingredients",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:olive_oil",
+   "text": "Recette de l'huile d'olive."
+  }
+ ]
+}

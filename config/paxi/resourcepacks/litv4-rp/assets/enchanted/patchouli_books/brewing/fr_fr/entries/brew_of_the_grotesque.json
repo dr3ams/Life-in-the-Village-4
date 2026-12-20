@@ -1,0 +1,16 @@
+{
+ "name": "Breuvage du grotesque",
+ "icon": "enchanted:brew_of_the_grotesque",
+ "category": "enchanted:kettle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ce breuvage rend celui qui le boit méconnaissablement grotesque, ce qui empêche les créatures proches de l'approcher. $(br2)Il sert aussi de base à la plupart des malédictions."
+  },
+  {
+   "type": "enchanted:kettle_recipe",
+   "recipe": "enchanted:kettle/brew_of_the_grotesque"
+  }
+ ],
+ "read_by_default": true
+}

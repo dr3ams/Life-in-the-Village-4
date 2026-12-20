@@ -1,0 +1,14 @@
+{
+ "modifier_id": "tconstruct:minimap",
+ "text": [
+  {
+   "text": "Affiche la carte sur ta tête, pour un affichage tête haute."
+  }
+ ],
+ "effects": [
+  "Ajoute des emplacements au casque, interagis pour y accéder",
+  "Le casque explore la carte quand il est porté",
+  "Change de carte avec Ctrl + interaction du casque",
+  "Nécessite 1 emplacement d'amélioration par niveau"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:protection",
+ "text": [
+  {
+   "text": "Donne +5% de résistance contre tous les dégâts par pièce ayant ce modificateur. Plafonné à 80% sur tout l'ensemble, y compris les autres types de protection."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

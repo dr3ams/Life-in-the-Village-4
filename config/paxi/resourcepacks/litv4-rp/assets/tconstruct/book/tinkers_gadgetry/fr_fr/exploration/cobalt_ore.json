@@ -1,0 +1,10 @@
+{
+ "title": "Minerai de cobalt",
+ "item": "tconstruct:cobalt_ore",
+ "text": [
+  {
+   "text": "Le minerai de cobalt se trouve éparpillé dans le Nether. Il est plus courant près des débris antiques entre les altitudes 8 et 32, mais on peut en trouver à toute hauteur en plus petites quantités. Comme le minerai affleure souvent à l'air libre, on le repère facilement à sa teinte particulière dans les murs ou le plafond du Nether.",
+   "paragraph": true
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "title": "Éclats de cobalt",
+ "item": "tconstruct:cobalt_shard",
+ "text": [
+  {
+   "text": "Les éclats de cobalt ne s'obtiennent pas sur les slimes, ils n'apparaissent que dans les géodes d'ichor. Ils servent surtout de source alternative du minerai.",
+   "paragraph": true
+  }
+ ]
+}

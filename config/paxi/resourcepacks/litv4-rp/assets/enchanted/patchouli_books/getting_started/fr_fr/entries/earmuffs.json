@@ -1,0 +1,16 @@
+{
+ "name": "Cache-oreilles",
+ "icon": "enchanted:earmuffs",
+ "category": "enchanted:tools",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les cache-oreilles offrent une certaine protection contre les ennemis qui utilisent des attaques sonores comme les cris ; ils peuvent même être jugés indispensables face aux mandragores et aux banshees."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:earmuffs"
+  }
+ ],
+ "read_by_default": true
+}

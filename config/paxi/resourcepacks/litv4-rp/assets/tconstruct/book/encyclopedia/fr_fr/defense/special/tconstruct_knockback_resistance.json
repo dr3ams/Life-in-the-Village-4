@@ -1,0 +1,13 @@
+{
+ "modifier_id": "tconstruct:knockback_resistance",
+ "text": [
+  {
+   "text": "Réduit de 10% le recul reçu."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau par pièce",
+  "Nécessite 1 emplacement de défense"
+ ]
+}

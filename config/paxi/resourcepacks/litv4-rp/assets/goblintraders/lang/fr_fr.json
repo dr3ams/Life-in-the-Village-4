@@ -1,0 +1,21 @@
+{
+ "entity.goblintraders.goblin_trader": "Marchand gobelin",
+ "entity.goblintraders.vein_goblin_trader": "Marchand gobelin des filons",
+ "item.goblintraders.goblin_trader_spawn_egg": "Œuf d'apparition de marchand gobelin",
+ "item.goblintraders.vein_goblin_trader_spawn_egg": "Œuf d'apparition de marchand gobelin des filons",
+ "item.minecraft.lingering_potion.effect.absorption": "Potion d'absorption persistante",
+ "item.minecraft.lingering_potion.effect.dolphins_grace": "Potion de grâce du dauphin persistante",
+ "item.minecraft.lingering_potion.effect.haste": "Potion de célérité persistante",
+ "item.minecraft.potion.effect.absorption": "Potion d'absorption",
+ "item.minecraft.potion.effect.dolphins_grace": "Potion de grâce du dauphin",
+ "item.minecraft.potion.effect.haste": "Potion de célérité",
+ "item.minecraft.splash_potion.effect.absorption": "Potion d'absorption jetable",
+ "item.minecraft.splash_potion.effect.dolphins_grace": "Potion de grâce du dauphin jetable",
+ "item.minecraft.splash_potion.effect.haste": "Potion de célérité jetable",
+ "mob_spawner.type.creeper": "Creeper",
+ "mob_spawner.type.skeleton": "Squelette",
+ "mob_spawner.type.zombie": "Zombie",
+ "stat.goblintraders.trade_with_goblin": "Échanges avec des gobelins",
+ "subtitle.goblintraders.goblin_trader.annoyed_grunt": "Grognement agacé",
+ "subtitle.goblintraders.goblin_trader.idle_grunt": "Grognement tranquille"
+}

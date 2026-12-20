@@ -1,0 +1,29 @@
+{
+ "name": "Mousse ardente",
+ "icon": "enchanted:textures/block/ember_moss.png",
+ "category": "enchanted:mutated_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La mousse ardente, du genre Takakia, est une plante dotée d'un mécanisme de défense très particulier : elle s'embrase au moindre contact ou à la moindre perturbation.$(br2)À récolter avec des cisailles pour éviter de la détruire.$(br)$(br2)$(bold)Obtention :$()$(br)Mutation de petites plantes."
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:ember_moss"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

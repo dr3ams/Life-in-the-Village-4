@@ -1,0 +1,5 @@
+{
+ "item.patchouli:pamphlet.landing": "Une brochure de test, c’est-à-dire un livre avec une seule catégorie.",
+ "item.patchouli:pamphlet.name": "Brochure de test",
+ "patchouli.gui.lexicon.button.toggle_mock_header": "Basculer l’en-tête factice"
+}

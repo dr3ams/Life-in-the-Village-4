@@ -1,0 +1,42 @@
+{
+ "name": "Collecte de gènes",
+ "icon": "productivebees:gene",
+ "category": "productivebees:genetics",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "L'embouteilleuse, avec un piston, permet de mettre des abeilles en bouteille. Place une abeille au milieu et tire le levier. Vérifie que l'embouteilleuse contient des bouteilles vides. Jette l'abeille en bouteille dans une centrifugeuse pour séparer le bon grain de l'ivraie."
+  },
+  {
+   "type": "multiblock",
+   "name": "Embouteilleuse d'abeilles",
+   "multiblock": {
+    "mapping": {
+     "P": "minecraft:piston[facing=down]",
+     "B": "productivebees:bottler[has_bottle=true]"
+    },
+    "pattern": [
+     [
+      "P"
+     ],
+     [
+      " "
+     ],
+     [
+      "B"
+     ],
+     [
+      "0"
+     ]
+    ],
+    "symmetrical": true,
+    "offset": [
+     0,
+     1,
+     0
+    ]
+   },
+   "enable_visualize": false
+  }
+ ]
+}

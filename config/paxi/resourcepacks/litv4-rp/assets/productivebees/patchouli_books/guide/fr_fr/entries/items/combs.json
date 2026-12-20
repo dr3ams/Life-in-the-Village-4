@@ -1,0 +1,11 @@
+{
+ "name": "Rayons",
+ "icon": "minecraft:honeycomb",
+ "category": "productivebees:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les abeilles vivant dans des ruches avancées produisent des rayons de ressources, qu'on peut mettre dans une centrifugeuse pour en extraire les ressources.$(br)Les rayons peuvent aussi être compressés en blocs de rayon pour un stockage plus facile."
+  }
+ ]
+}

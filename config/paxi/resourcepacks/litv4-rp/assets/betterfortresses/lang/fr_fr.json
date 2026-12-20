@@ -1,0 +1,6 @@
+{
+ "Use /locate structure betterfortresses:fortress instead!": "Utilise plutôt /locate structure betterfortresses:fortress !",
+ "text.autoconfig.betterfortresses-fabric-1_20.option.general.disableVanillaFortresses": "Désactiver les forteresses du Nether classiques",
+ "text.autoconfig.betterfortresses-fabric-1_20.option.general.disableVanillaFortresses.@Tooltip": "Indique si les forteresses du Nether classiques doivent être désactivées.",
+ "text.autoconfig.betterfortresses-fabric-1_20.title": "YUNG's Better Nether Fortresses"
+}

@@ -1,0 +1,16 @@
+{
+ "modifier_id": "tconstruct:crystalshot",
+ "text": [
+  {
+   "text": "S'il n'y a pas de munitions dans l'inventaire, l'arc produit ses propres flèches de cristal."
+  },
+  {
+   "text": "L'outil subit 4 dégâts supplémentaires par flèche produite."
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Maximum de 1 niveau",
+  "Nécessite 1 emplacement d'aptitude"
+ ]
+}

@@ -1,0 +1,5 @@
+{
+ "name": "Trains",
+ "description": "Les wagons ressemblent aux wagonnets, mais peuvent être reliés avec des $(l:spring)chaînes de bateau$(). Attache une locomotive pour tirer le train.",
+ "icon": "littlelogistics:steam_locomotive"
+}

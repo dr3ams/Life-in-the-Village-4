@@ -1,0 +1,16 @@
+{
+ "name": "Âme du monde",
+ "icon": "enchanted:soul_of_the_world",
+ "category": "enchanted:kettle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "L'âme du monde est un dérivé de la soupe de redstone imprégné de l'énergie de la nature, utilisé pour les infusions humaines. $(br2)Cette infusion est extrêmement toxique et ne doit pas être consommée."
+  },
+  {
+   "type": "enchanted:kettle_recipe",
+   "recipe": "enchanted:kettle/soul_of_the_world"
+  }
+ ],
+ "read_by_default": true
+}

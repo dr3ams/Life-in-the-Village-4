@@ -1,0 +1,12 @@
+{
+ "name": "Confiture d'igname",
+ "icon": "croptopia:yam_jam",
+ "category": "croptopia:desserts",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:yam_jam",
+   "text": "Recette de la confiture d'igname."
+  }
+ ]
+}

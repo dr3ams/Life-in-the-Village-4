@@ -1,0 +1,18 @@
+{
+ "modifier_id": "tconstruct:banner",
+ "text": [
+  {
+   "text": "Ajoute la bannière sur le devant du bouclier."
+  },
+  {
+   "text": "Le résultat peut différer un peu de la bannière d'origine.",
+   "paragraph": true
+  }
+ ],
+ "more_text_space": true,
+ "effects": [
+  "Applique à nouveau pour changer la bannière",
+  "Utilise du céletslime pour masquer le fond uni",
+  "Sans emplacement"
+ ]
+}

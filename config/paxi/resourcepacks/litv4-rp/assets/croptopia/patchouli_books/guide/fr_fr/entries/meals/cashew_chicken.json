@@ -1,0 +1,12 @@
+{
+ "name": "Poulet aux noix de cajou",
+ "icon": "croptopia:cashew_chicken",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:cashew_chicken",
+   "text": "Recette du poulet aux noix de cajou."
+  }
+ ]
+}
