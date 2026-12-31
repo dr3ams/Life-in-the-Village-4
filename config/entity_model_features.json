@@ -17,6 +17,7 @@
   "retainDetailOnLowFps": true,
   "retainDetailOnLargerMobs": true,
   "animationFrameSkipDuringIrisShadowPass": true,
+  "sodiumFastVertexWriting": true,
   "preventFirstPersonHandAnimating": false,
   "onlyClientPlayerModel": false,
   "doubleChestAnimFix": true,

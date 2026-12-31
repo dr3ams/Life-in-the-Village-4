@@ -45,10 +45,10 @@ modpackMode = false
   blueBand = true
 
   # Overrides vanilla fog with the start/end/shape values below
-  custom = true
+  custom = false
 
   # Value must be less than '1000' and greater than '-1000'
-  start = -1000
+  start = 0
 
   # Value must be less than '10000' and greater than '100'
   end = 192

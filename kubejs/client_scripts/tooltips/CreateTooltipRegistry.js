@@ -66,7 +66,7 @@ GRAY_AND_RED
 
 const $ItemDescription = Java.loadClass('com.simibubi.create.foundation.item.ItemDescription$Modifier')
 const $TooltipModifier = Java.loadClass('com.simibubi.create.foundation.item.TooltipModifier')
-const $Palette = Java.loadClass('com.simibubi.create.foundation.item.TooltipHelper$Palette')
+const $Palette = Java.loadClass('net.createmod.catnip.lang.FontHelper$Palette')
 
 /**
  * Prototype class to handle both registering and lang using Create's tooltip registry.

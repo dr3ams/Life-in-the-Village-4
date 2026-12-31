@@ -20,30 +20,6 @@
     "void": 1
   },
   "regions": {
-    "abyssalcraft_dark": {
-      "overall": 1,
-      "suspense.suspense": 1
-    },
-    "end_unknown": {
-      "overall": 1,
-      "suspense.suspense": 1
-    },
-    "galacticraft_planets_wind": {
-      "overall": 1,
-      "wind.light-wind": 1
-    },
-    "nether_suspense": {
-      "overall": 1,
-      "nether": 1
-    },
-    "twilightforest_unknown": {
-      "overall": 1,
-      "suspense.suspense": 1
-    },
-    "void_dark": {
-      "overall": 1,
-      "suspense.suspense": 1
-    },
     "beach": {
       "overall": 1,
       "beach": 1,
@@ -69,6 +45,10 @@
       "overall": 1,
       "cave-lush": 1,
       "frog": 1
+    },
+    "cave_sulfur": {
+      "overall": 1,
+      "cave-sulfur": 1
     },
     "cold_artic": {
       "overall": 1,
@@ -224,5 +204,8 @@
   },
   "fade-volume": 0.005,
   "fade-pitch": 0.005,
-  "silent-dimensions": []
+  "silent-dimensions": [],
+  "variables": {
+    "minimum-level-height": -64
+  }
 }

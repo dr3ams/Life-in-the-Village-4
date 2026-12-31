@@ -1,0 +1,62 @@
+
+[ritual]
+	#Extraction time at Expertise 0, in seconds.
+	#Range: 0.5 ~ 600.0
+	castSeconds = 10.0
+	#Shortest extraction time, reached at fullSpeedLevel.
+	#Range: 0.5 ~ 600.0
+	castSecondsMin = 2.0
+	#Cooldown at Expertise 0, in seconds.
+	#Range: 0.0 ~ 3600.0
+	cooldownSeconds = 30.0
+	#Shortest cooldown, reached at fullSpeedLevel.
+	#Range: 0.0 ~ 3600.0
+	cooldownSecondsMin = 5.0
+	#Expertise at which extraction time and cooldown are shortest.
+	#Range: 1 ~ 100000
+	fullSpeedLevel = 150
+	#Items used as fuel, 1 per ritual. Empty list = no fuel needed.
+	fuelItems = ["spawnerextraction:blessed_incense", "kubejs:blessed_incense"]
+	#Blocks that can be extracted and what they turn into: block=replacement (a|b = one at random).
+	extractableBlocks = ["minecraft:spawner=minecraft:obsidian"]
+
+#Chances: 0.05 = 5%, 0 = never, 1 = always.
+[risk]
+	#Backfire at Expertise 0 (a Temporal Remnant attacks). Drops by 0.1% per level.
+	#Range: 0.0 ~ 1.0
+	backfireStart = 0.3
+	#Lowest backfire chance.
+	#Range: 0.0 ~ 1.0
+	backfireMin = 0.05
+	#Chance to fail at any level. 3 in 10 of these also destroy the spawner.
+	#Range: 0.0 ~ 1.0
+	instability = 0.05
+
+#Items and themes are in datapack JSON files, see the wiki.
+[loot]
+	#Expertise levels per Tier.
+	#Range: 1 ~ 100000
+	levelsPerTier = 10
+	#Tier that unlocks Rare loot.
+	#Range: 0 ~ 100000
+	rareTier = 3
+	#Tier that unlocks Epic loot.
+	#Range: 0 ~ 100000
+	epicTier = 10
+	#Chance of bonus gold in a tome.
+	#Range: 0.0 ~ 1.0
+	bonusGoldChance = 0.7
+	#Chance of a Nether Star in a tome from Tier 50.
+	#Range: 0.0 ~ 1.0
+	jackpotChance = 0.01
+	#Rewards for discovering 10, 20 and 30 themes.
+	collectionRewards = true
+
+[interface]
+	#Show loot you have not found yet as ??? in the journal.
+	hideUnseenLoot = true
+	#The journal can hold one Echo Extractor. Open it without the item with /extraction or a keybind.
+	extractorStorage = false
+	#Short text above the hotbar when a ritual is refused or breaks off.
+	actionBarMessages = true
+

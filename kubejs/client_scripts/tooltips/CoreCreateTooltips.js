@@ -199,7 +199,7 @@ ClientEvents.lang('en_us', event => {
     "block.minecraft.soul_campfire.tooltip.condition1": "When nearby:",
     "block.minecraft.soul_campfire.tooltip.behaviour1": "Campfires can now _regenerate_ your health. _<wave>Cozy!</wave>_",
     "block.minecraft.soul_campfire.tooltip.condition2": "When placed in front of a powered Encased Fan:",
-    "block.minecraft.soul_campfire.tooltip.behaviour2": "Permits _Bulk Haunting_ for items.",,
+    "block.minecraft.soul_campfire.tooltip.behaviour2": "Permits _Bulk Haunting_ for items.",
     "item.minecraft.nether_star.tooltip": "NETHER STAR",
     "item.minecraft.nether_star.tooltip.summary": "Now has _additional uses_.",
     "item.minecraft.nether_star.tooltip.condition1": "Usage",

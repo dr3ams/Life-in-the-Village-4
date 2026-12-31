@@ -46,6 +46,10 @@
 	enable = false
 	# only show health bar for entities the player is directly looking at (if false, shows health bar for all nearby entities)
 	only_show_target = true
+	# show health numbers on the health bar (e.g. 14 / 20)
+	show_health_numbers = true
+	# health bar style: "rounded", "flat", "minimal", or "hearts"
+	style = "rounded"
 
 # an overlay of red outlining your screen when you take damage
 [blood_overlay]

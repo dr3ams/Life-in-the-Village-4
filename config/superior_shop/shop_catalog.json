@@ -136,7 +136,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -231,7 +231,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -326,7 +326,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -421,7 +421,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -516,7 +516,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -611,7 +611,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -706,7 +706,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -801,7 +801,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -896,7 +896,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -991,7 +991,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -1086,7 +1086,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -1181,7 +1181,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -1276,7 +1276,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -1371,7 +1371,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -1466,7 +1466,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -1561,7 +1561,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -1656,7 +1656,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -1751,7 +1751,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -1846,7 +1846,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -1941,7 +1941,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -2036,7 +2036,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -2131,7 +2131,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -2226,7 +2226,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -2321,7 +2321,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -2416,7 +2416,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -2511,7 +2511,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -2606,7 +2606,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -2701,7 +2701,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -2796,7 +2796,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -2891,7 +2891,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -2986,7 +2986,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -3081,7 +3081,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -3176,7 +3176,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -3244,7 +3244,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -3339,7 +3339,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -3407,7 +3407,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -3502,7 +3502,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -3570,7 +3570,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -3665,7 +3665,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -3733,7 +3733,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -3828,7 +3828,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -3896,7 +3896,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -3991,7 +3991,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -4059,7 +4059,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -4154,7 +4154,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -4222,7 +4222,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -4317,7 +4317,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -4385,7 +4385,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -4480,7 +4480,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -4548,7 +4548,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -4643,7 +4643,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -4711,7 +4711,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -4806,7 +4806,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -4874,7 +4874,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -4969,7 +4969,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -5037,7 +5037,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -5132,7 +5132,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -5200,7 +5200,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -5295,7 +5295,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -5390,7 +5390,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -5485,7 +5485,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -5580,7 +5580,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -5675,7 +5675,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -5743,7 +5743,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -5838,7 +5838,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -5906,7 +5906,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -6001,7 +6001,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -6069,7 +6069,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -6164,7 +6164,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -6232,7 +6232,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -6327,7 +6327,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -6395,7 +6395,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -6490,7 +6490,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -6558,7 +6558,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -6653,7 +6653,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -6721,7 +6721,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -6816,7 +6816,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -6884,7 +6884,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -6979,7 +6979,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -7047,7 +7047,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -7142,7 +7142,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -7210,7 +7210,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -7305,7 +7305,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -7373,7 +7373,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -7468,7 +7468,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -7536,7 +7536,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -7631,7 +7631,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -7699,7 +7699,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -7794,7 +7794,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -7862,7 +7862,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -7957,7 +7957,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -8025,7 +8025,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -8120,7 +8120,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -8188,7 +8188,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -8283,7 +8283,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -8378,7 +8378,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -8473,7 +8473,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -8568,7 +8568,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -8663,7 +8663,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -8758,7 +8758,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -8853,7 +8853,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -8948,7 +8948,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -9043,7 +9043,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -9138,7 +9138,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -9233,7 +9233,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -9328,7 +9328,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -9423,7 +9423,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -9518,7 +9518,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -9613,7 +9613,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -9708,7 +9708,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -9803,7 +9803,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -9898,7 +9898,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -9993,7 +9993,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -10088,7 +10088,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -10183,7 +10183,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -10278,7 +10278,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -10373,7 +10373,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -10468,7 +10468,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -10563,7 +10563,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -10658,7 +10658,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -10753,7 +10753,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -10848,7 +10848,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -10943,7 +10943,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -11038,7 +11038,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -11133,7 +11133,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -11228,7 +11228,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -11323,7 +11323,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -11418,7 +11418,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -11513,7 +11513,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -11608,7 +11608,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -11703,7 +11703,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -11798,7 +11798,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -11893,7 +11893,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -11988,7 +11988,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -12083,7 +12083,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -12178,7 +12178,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -12273,7 +12273,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -12368,7 +12368,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -12463,7 +12463,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -12558,7 +12558,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -12653,7 +12653,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -12748,7 +12748,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -12843,7 +12843,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -12938,7 +12938,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -13033,7 +13033,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -13128,7 +13128,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -13223,7 +13223,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -13318,7 +13318,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -13413,7 +13413,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -13508,7 +13508,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -13603,7 +13603,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -13698,7 +13698,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -13793,7 +13793,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -13888,7 +13888,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -13956,7 +13956,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -14051,7 +14051,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -14119,7 +14119,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -14214,7 +14214,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -14282,7 +14282,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -14377,7 +14377,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -14445,7 +14445,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -14540,7 +14540,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -14608,7 +14608,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -14703,7 +14703,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -14771,7 +14771,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -14866,7 +14866,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -14934,7 +14934,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -15029,7 +15029,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -15097,7 +15097,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -15192,7 +15192,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -15260,7 +15260,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -15355,7 +15355,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -15423,7 +15423,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -15518,7 +15518,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -15586,7 +15586,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -15681,7 +15681,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -15776,7 +15776,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -15871,7 +15871,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -15966,7 +15966,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -16034,7 +16034,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -16129,7 +16129,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -16197,7 +16197,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -16292,7 +16292,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -16387,7 +16387,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -16455,7 +16455,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -16550,7 +16550,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -16645,7 +16645,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -16713,7 +16713,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -16808,7 +16808,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -16876,7 +16876,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -16971,7 +16971,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -17066,7 +17066,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -17161,7 +17161,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -17256,7 +17256,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -17351,7 +17351,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -17446,7 +17446,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -17541,7 +17541,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -17636,7 +17636,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -17731,7 +17731,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -17826,7 +17826,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -17921,7 +17921,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -18016,7 +18016,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -18111,7 +18111,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -18206,7 +18206,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -18301,7 +18301,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -18396,7 +18396,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -18491,7 +18491,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -18586,7 +18586,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -18681,7 +18681,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -18776,7 +18776,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -18871,7 +18871,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -18966,7 +18966,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -19061,7 +19061,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -19156,7 +19156,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -19251,7 +19251,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -19346,7 +19346,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -19441,7 +19441,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -19536,7 +19536,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -19631,7 +19631,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -19726,7 +19726,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -19821,7 +19821,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -19916,7 +19916,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -20011,7 +20011,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -20106,7 +20106,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -20201,7 +20201,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -20296,7 +20296,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -20391,7 +20391,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -20486,7 +20486,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -20581,7 +20581,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -20676,7 +20676,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -20771,7 +20771,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -20866,7 +20866,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -20961,7 +20961,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -21056,7 +21056,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -21151,7 +21151,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -21246,7 +21246,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -21341,7 +21341,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -21436,7 +21436,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -21531,7 +21531,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -21626,7 +21626,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -21721,7 +21721,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -21816,7 +21816,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -21911,7 +21911,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -22006,7 +22006,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -22101,7 +22101,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -22196,7 +22196,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -22291,7 +22291,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -22386,7 +22386,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -22481,7 +22481,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -22576,7 +22576,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -22671,7 +22671,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -22766,7 +22766,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -22861,7 +22861,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -22956,7 +22956,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -23051,7 +23051,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -23146,7 +23146,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -23241,7 +23241,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -23336,7 +23336,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -23431,7 +23431,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -23526,7 +23526,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -23621,7 +23621,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -23716,7 +23716,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -23811,7 +23811,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -23906,7 +23906,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -24001,7 +24001,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -24096,7 +24096,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -24191,7 +24191,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -24286,7 +24286,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -24381,7 +24381,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -24476,7 +24476,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -24571,7 +24571,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -24666,7 +24666,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -24761,7 +24761,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -24856,7 +24856,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -24951,7 +24951,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -25046,7 +25046,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -25114,7 +25114,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -25209,7 +25209,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -25277,7 +25277,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -25372,7 +25372,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -25440,7 +25440,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -25535,7 +25535,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -25603,7 +25603,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -25698,7 +25698,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -25766,7 +25766,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -25861,7 +25861,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -25929,7 +25929,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -26024,7 +26024,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -26092,7 +26092,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -26187,7 +26187,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -26255,7 +26255,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -26350,7 +26350,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -26418,7 +26418,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -26513,7 +26513,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -26581,7 +26581,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -26676,7 +26676,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -26744,7 +26744,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -26839,7 +26839,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -26907,7 +26907,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -27002,7 +27002,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -27070,7 +27070,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -27165,7 +27165,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -27233,7 +27233,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -27328,7 +27328,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -27396,7 +27396,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -27491,7 +27491,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -27559,7 +27559,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -27654,7 +27654,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -27722,7 +27722,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -27817,7 +27817,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -27885,7 +27885,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -27980,7 +27980,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -28048,7 +28048,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -28143,7 +28143,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -28211,7 +28211,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -28306,7 +28306,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -28374,7 +28374,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -28469,7 +28469,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -28537,7 +28537,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -28632,7 +28632,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -28700,7 +28700,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -28795,7 +28795,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -28863,7 +28863,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -28958,7 +28958,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -29026,7 +29026,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -29121,7 +29121,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -29189,7 +29189,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -29284,7 +29284,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -29352,7 +29352,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -29447,7 +29447,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -29515,7 +29515,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -29610,7 +29610,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -29678,7 +29678,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -29773,7 +29773,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -29841,7 +29841,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -29936,7 +29936,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -30004,7 +30004,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -30099,7 +30099,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -30167,7 +30167,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -30262,7 +30262,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -30330,7 +30330,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -30425,7 +30425,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -30520,7 +30520,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -30615,7 +30615,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -30710,7 +30710,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -30805,7 +30805,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -30873,7 +30873,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -30968,7 +30968,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -31036,7 +31036,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -31131,7 +31131,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -31199,7 +31199,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -31294,7 +31294,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -31389,7 +31389,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -31484,7 +31484,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -31579,7 +31579,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -31674,7 +31674,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -31769,7 +31769,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -31864,7 +31864,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -31959,7 +31959,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -32054,7 +32054,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -32149,7 +32149,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -32244,7 +32244,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -32339,7 +32339,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -32434,7 +32434,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -32529,7 +32529,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -32624,7 +32624,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -32719,7 +32719,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -32814,7 +32814,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -32909,7 +32909,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -33004,7 +33004,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -33099,7 +33099,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -33194,7 +33194,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -33289,7 +33289,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -33384,7 +33384,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -33479,7 +33479,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -33574,7 +33574,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -33669,7 +33669,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -33764,7 +33764,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -33859,7 +33859,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -33954,7 +33954,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -34049,7 +34049,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -34144,7 +34144,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -34239,7 +34239,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -34334,7 +34334,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -34429,7 +34429,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -34524,7 +34524,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -34619,7 +34619,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -34714,7 +34714,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -34809,7 +34809,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -34904,7 +34904,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -34999,7 +34999,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -35094,7 +35094,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -35189,7 +35189,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -35284,7 +35284,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -35379,7 +35379,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -35474,7 +35474,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -35569,7 +35569,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -35664,7 +35664,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -35759,7 +35759,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -35854,7 +35854,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -35949,7 +35949,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -36044,7 +36044,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -36139,7 +36139,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -36234,7 +36234,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -36329,7 +36329,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -36424,7 +36424,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -36519,7 +36519,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -36614,7 +36614,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -36709,7 +36709,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -36804,7 +36804,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -36899,7 +36899,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -36994,7 +36994,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -37089,7 +37089,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -37184,7 +37184,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -37279,7 +37279,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -37374,7 +37374,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -37469,7 +37469,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -37564,7 +37564,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -37659,7 +37659,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {
@@ -37754,7 +37754,7 @@
           "currentTradeCount": 0,
           "limit": {
             "count": 0,
-            "windowId": "permanent",
+            "windowId": "daily",
             "scope": "player"
           },
           "scaling": {

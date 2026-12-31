@@ -1,0 +1,191 @@
+# ADVENTURER SKILLS
+# Changes take effect after restarting the game or dedicated server.
+
+# SKILL SETTINGS
+# Point costs: 1-10000. Bonuses affect the values used by the skill tree.
+# Percent modifiers: -99 to 1000. Flat amounts: -1000 to 1000.
+# Health is measured in health points (2 points = 1 heart).
+
+[skills.movement_speed]
+point-cost = 1
+movement-speed-percent = 3
+
+[skills.stamina]
+point-cost = 1
+stamina-percent = 4
+
+[skills.luck]
+point-cost = 1
+luck-amount = 0.25
+
+[skills.jump]
+point-cost = 1
+jump-percent = 2
+
+[skills.anvil_repair_cost]
+point-cost = 1
+repair-cost-percent = -6
+
+[skills.pickaxe_speed]
+point-cost = 1
+pickaxe-speed-percent = 4
+
+[skills.axe_speed]
+point-cost = 1
+axe-speed-percent = 4
+
+[skills.shovel_speed]
+point-cost = 1
+shovel-speed-percent = 4
+
+[skills.fortune]
+point-cost = 1
+fortune-amount = 0.1
+
+[skills.insightful]
+point-cost = 2
+repair-cost-percent = -18
+luck-amount = 1
+
+[skills.excavator]
+point-cost = 2
+pickaxe-speed-percent = 10
+shovel-speed-percent = 10
+axe-speed-percent = 10
+fortune-amount = 0.2
+
+[skills.fitness]
+point-cost = 2
+sprinting-speed-percent = 8
+jump-percent = 10
+stamina-percent = 8
+
+[skills.axe_damage]
+point-cost = 1
+axe-damage-percent = 5
+
+[skills.armor_shred]
+point-cost = 1
+armor-shred-percent = 5
+
+[skills.attack_speed]
+point-cost = 1
+attack-speed-percent = 3
+
+[skills.ranged_damage]
+point-cost = 1
+ranged-damage-percent = 3
+
+[skills.projectile_speed]
+point-cost = 1
+bow-projectile-speed-percent = 12
+crossbow-projectile-speed-percent = 12
+
+[skills.magic_damage]
+point-cost = 1
+magic-damage-percent = 3
+
+[skills.hunter]
+point-cost = 2
+ranged-damage-percent = 9
+bow-projectile-speed-percent = 12
+crossbow-projectile-speed-percent = 12
+
+[skills.martial_prowess]
+point-cost = 2
+sword-damage-percent = 8
+armor-shred-percent = 6
+
+[skills.berserker]
+point-cost = 2
+attack-speed-percent = 12
+axe-damage-percent = 8
+
+[skills.max_health]
+point-cost = 1
+max-health-amount = 2
+
+[skills.healing]
+point-cost = 1
+healing-percent = 3
+
+[skills.armor]
+point-cost = 1
+armor-amount = 1
+
+[skills.resistance]
+point-cost = 1
+resistance-percent = 1
+
+[skills.ranged_resistance]
+point-cost = 1
+ranged-resistance-percent = 2
+
+[skills.magic_resistance]
+point-cost = 1
+magic-resistance-percent = 2
+
+[skills.bulwark]
+point-cost = 2
+armor-amount = 3
+melee-resistance-percent = 8
+
+[skills.colossus]
+point-cost = 2
+max-health-amount = 10
+healing-percent = 10
+
+[skills.endurance]
+point-cost = 2
+resistance-percent = 5
+natural-regeneration-percent = 12
+
+[skills.root_utilities]
+point-cost = 1
+
+[skills.root_offensive]
+point-cost = 1
+
+[skills.root_defensive]
+point-cost = 1
+
+[skills.root_versatile]
+point-cost = 1
+
+[skills.tamed_damage]
+point-cost = 1
+tamed-damage-amount = 1
+
+[skills.tamed_resistance]
+point-cost = 1
+tamed-resistance-amount = 1
+
+[skills.orbs_experience]
+point-cost = 1
+experience-percent = 12
+
+[skills.pack_leader]
+point-cost = 2
+tamed-damage-percent = 25
+tamed-resistance-percent = 25
+
+[skills.enlightenment]
+point-cost = 2
+experience-percent = 25
+
+[skills.consuming_speed]
+point-cost = 1
+consuming-speed-percent = 6
+
+[skills.natural_regeneration]
+point-cost = 1
+natural-regeneration-percent = 6
+
+[skills.sword_damage]
+point-cost = 1
+sword-damage-percent = 5
+
+[skills.wayfarer]
+point-cost = 2
+sprinting-speed-percent = 8
+fall-reduction-amount = 1.5

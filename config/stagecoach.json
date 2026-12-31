@@ -21,6 +21,7 @@
   "discoveryRequired": true,
   "onlyOwnerCanBreak": true,
   "opsCanManageAnyCoach": true,
+  "anyoneCanMakeGlobal": false,
   "maxCoachesPerPlayer": 0,
   "maxNameLength": 24,
   "blockedDimensions": [],
@@ -37,5 +38,16 @@
   "generationWeightMultiplier": 1.0,
   "disabledInjections": [],
   "maxGeneratedStopsPerStructure": 1,
-  "generatedCoachesBreakable": false
+  "generatedCoachesBreakable": false,
+  "companionsTravel": true,
+  "companionRange": 10,
+  "requireRoad": false,
+  "ambushChancePercent": 0,
+  "ambushMinDistance": 1000,
+  "ambushMobs": [
+    "minecraft:pillager",
+    "minecraft:vindicator"
+  ],
+  "ambushMobCount": 3,
+  "waystones": true
 }

@@ -55,6 +55,17 @@
 	#Blocks above the target's feet
 	#Range: 0.0 ~ 1.0
 	yOffset = 0.03
+	#Tint the ring from green (full health) through yellow to red (low health) instead of using the tier colour.
+	#While the target is in reach, inReach mode COLOR still overrides this colour.
+	healthTint = true
+	#Ring look:
+	#SOLID = plain ring, SEGMENTED_ARC = counter-rotating arcs, RUNIC = subtle glyph pattern,
+	#ROTATING_RUNES = orbiting enchanting-table glyphs, MOTES = orbiting lights (no outline)
+	#Allowed Values: SOLID, SEGMENTED_ARC, RUNIC, ROTATING_RUNES, MOTES
+	style = "SOLID"
+	#Rotation speed of the animated styles in degrees per second (0 = static)
+	#Range: 0.0 ~ 360.0
+	rotationSpeed = 20.0
 
 [marker]
 	#Draw a small diamond above the target's head
@@ -65,6 +76,9 @@
 	#Marker half-width in blocks
 	#Range: 0.02 ~ 1.0
 	size = 0.12
+	#Which markers stay visible behind obstacles: OFF, BOSS (bosses only) or ALL
+	#Allowed Values: OFF, BOSS, ALL
+	throughWalls = "BOSS"
 
 [color]
 	#Colour of normal enemies (ring and marker) as RRGGBB hex
@@ -109,4 +123,121 @@
 	#Extra item ids that count as weapons (modded weapons are not always recognised). Item ids, or "modid:*".
 	#Example: ["simplyswords:*", "ars_nouveau:novice_spell_book"]
 	extraItems = []
+
+[ranged]
+	#Ranged mode: while aiming a bow, crossbow, trident or listed item, use a longer range and a narrower cone, and show the draw progress on the ring
+	enabled = true
+	#AIMING = only while drawing, charging, or holding a loaded crossbow. HOLDING = whenever a ranged weapon is held.
+	#Allowed Values: AIMING, HOLDING
+	trigger = "AIMING"
+	#Ticks to keep ranged mode after you stop aiming, so the highlight doesn't flicker (10 = 0.5 s)
+	#Range: 0 ~ 100
+	lingerTicks = 10
+	#Search range in blocks while in ranged mode
+	#Range: 5.0 ~ 128.0
+	range = 40.0
+	#Half-angle of the acquisition cone in ranged mode, in degrees. Narrower than melee because small aim errors matter at distance
+	#Range: 1.0 ~ 45.0
+	coneHalfAngle = 7.0
+	#Enlarge the ring and marker with distance in ranged mode so they stay readable
+	scaleWithDistance = true
+	#Largest size multiplier from distance scaling (reached at about 6 blocks times this value)
+	#Range: 1.0 ~ 8.0
+	maxScale = 4.0
+	#The ring follows the draw progress: BRIGHTEN mode fades it up while drawing, COLOR mode switches colour at full draw (see [inReach])
+	chargeBrightness = true
+	#Extra item ids treated as ranged weapons, such as spell casters or modded launchers. Item ids, or "modid:*". They count as aiming while the item is in use.
+	#Example: ["ars_nouveau:novice_spell_book", "somemod:*"]
+	extraItems = []
+
+[label]
+	#Show a small text label above the marker with the target's name and health
+	enabled = false
+	#When the label is shown:
+	#HOVERED = only on the highlighted target (the enemy nearest your crosshair)
+	#ALWAYS = on every enemy within renderDistance, the highlighted one included
+	#Allowed Values: HOVERED, ALWAYS
+	visibility = "HOVERED"
+	#Only used when visibility is ALWAYS: labels are drawn on enemies within this many blocks.
+	#The highlighted target is always labelled, whatever its distance.
+	#Range: 4.0 ~ 128.0
+	renderDistance = 32.0
+	#Include the target's name
+	showName = true
+	#Include the target's health
+	showHealth = true
+	#VALUE = 14/20, PERCENT = 70%
+	#Allowed Values: VALUE, PERCENT
+	healthFormat = "VALUE"
+	#Text size multiplier (it also grows with distance in ranged mode)
+	#Range: 0.25 ~ 4.0
+	scale = 1.0
+	#Blocks between the top of the marker (or the head, if the marker is off) and the label
+	#Range: 0.0 ~ 3.0
+	height = 0.15
+	#Draw the label through walls
+	seeThrough = false
+
+[trajectory]
+	#Drop and lead indicator for bows, loaded crossbows and tridents. It draws the flight path of your shot, where it will land,
+	#and (with a highlighted target) the point to aim at so the shot hits despite arrow drop and the target's movement.
+	#Uses vanilla arrow physics. Modded launchers with their own physics are not covered.
+	enabled = false
+	#Draw the predicted flight path as a dotted arc
+	showArc = true
+	#Draw a marker where the shot will land (on a block, or on the highlighted target)
+	showLanding = true
+	#Draw the aim point for the highlighted target: put your crosshair on it to hit a moving target.
+	#Only horizontal movement is predicted; the marker is hidden when the target is out of reach.
+	showLead = true
+	#How many ticks of flight to simulate (20 ticks = 1 s). Longer = the arc extends farther
+	#Range: 10 ~ 200
+	maxTicks = 80
+	#One dot on the arc every N ticks of flight (higher = sparser)
+	#Range: 1 ~ 6
+	dotEveryTicks = 2
+	#Colour of the arc and the landing marker, RRGGBB hex
+	arcHex = "FFFFFF"
+	#Colour of the aim point, and of the landing marker when the shot hits the target, RRGGBB hex
+	leadHex = "FFB347"
+	#Opacity of the indicator, 0-255
+	#Range: 0 ~ 255
+	alpha = 170
+
+[zoom]
+	#Zoom the view while drawing a bow, charging a crossbow or winding up a trident, and while holding a loaded crossbow
+	enabled = true
+	#Zoom factor at full draw (1.5 = field of view divided by 1.5). Stacks with vanilla's small bow zoom. Mouse sensitivity is not changed, so high values make aiming touchy.
+	#Range: 1.0 ~ 4.0
+	maxZoom = 2.0
+	#How fast the zoom follows the draw, as a fraction of the remaining distance per tick (higher = snappier)
+	#Range: 0.05 ~ 1.0
+	speed = 0.3
+
+[damageNumbers]
+	#Show floating damage numbers when a mob is struck. Damage is read from the mob's health, so it works without any server mod.
+	enabled = false
+	#Only show numbers for the currently highlighted target
+	onlyTarget = false
+	#Smallest health change that gets a number
+	#Range: 0.1 ~ 100.0
+	minDamage = 0.5
+	#Only watch mobs within this many blocks of you
+	#Range: 4.0 ~ 96.0
+	range = 32.0
+	#How long a number stays, in ticks (24 = 1.2 s)
+	#Range: 10 ~ 80
+	durationTicks = 24
+	#Text size multiplier
+	#Range: 0.25 ~ 4.0
+	scale = 1.0
+	#Colour of normal hits, RRGGBB hex
+	hex = "FF6B5A"
+	#A hit of at least this percentage of the mob's maximum health counts as big and is drawn larger in the big-hit colour (0 = off)
+	#Range: 0 ~ 100
+	bigHitPercent = 20
+	#Colour of big hits, RRGGBB hex
+	bigHex = "FFD040"
+	#Also show green numbers when a mob regains health
+	showHealing = false
 

@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "world:minecraft:overworld": {
+      "entryIds": [
+        "magic__enchanted_alder_sapling__0__00000000"
+      ]
+    }
+  }
+}

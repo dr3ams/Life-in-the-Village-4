@@ -48,4 +48,23 @@
 		#A WORLD RESTART IS REQUIRED FOR CHANGES TO TAKE EFFECT!
 		#Range: 0 ~ 32
 		thread_count = 0
+		#in Kibibytes
+		#The largest payload a single request or response may have. Messages above this size are split across several packets and reassembled by the receiver, which needs this much memory per message. Anything larger should use a stream packet instead. (Default: 16384 = 16 MiB)
+		#Range: 32 ~ 262144
+		max_message_size = 16384
+		#in Kibibytes
+		#How much memory all unfinished incoming messages of one connection may occupy together. Protects the server against peers that announce large messages and never finish them. (Default: 65536 = 64 MiB)
+		#Range: 64 ~ 1048576
+		reassembly_budget = 65536
+		#in Seconds
+		#How long an unfinished incoming message is kept before it is discarded. (Default: 30)
+		#Range: 5 ~ 600
+		reassembly_timeout = 30
+		#in Kibibytes
+		#Default size of a single stream chunk. Larger chunks mean less overhead, smaller chunks mean smoother progress and lower memory use. (Default: 256)
+		#Range: 4 ~ 900
+		stream_chunk_size = 256
+		#How many stream chunks may be in flight before the sender waits for the receiver to catch up. Higher values use the connection better on high latency links at the cost of memory. (Default: 8)
+		#Range: 1 ~ 64
+		stream_window = 8
 

@@ -73,8 +73,6 @@
 		{ count: 32, item: "minecraft:redstone_ore" }
 		{ count: 16, item: "minecraft:glowstone" }
 		{ count: 5, item: "aquaculture:treasure_chest" }
-		{ item: "waystones:warp_scroll" }
-		{ item: "waystones:bound_scroll" }
 		{
 			item: {
 				Count: 1

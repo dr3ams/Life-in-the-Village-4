@@ -48,7 +48,7 @@ modpackMode = false
   custom = true
 
   # Value must be less than '1000' and greater than '-1000'
-  start = 1000
+  start = -1000
 
   # Value must be less than '10000' and greater than '100'
   end = 192

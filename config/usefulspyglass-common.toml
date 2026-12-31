@@ -14,4 +14,7 @@
 "Spotter duration" = 900
 #If enabled and Jade is installed, tooltips will not be shown unless using a spyglass.
 "Jade tooltips require spyglass" = false
+#When marking an entity, other players on the same team within this distance will also see the marked entity. Set to 0 to disable.
+#Range: 0.0 ~ 64.0
+"Marked entities team share range" = 16.0
 

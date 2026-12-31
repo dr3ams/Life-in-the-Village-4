@@ -1,14 +1,14 @@
 {
   "uiMode": "MODERN",
   "appearance": {
-    "mainColor": "slate",
-    "accentColor": "#000000",
-    "selectionColor": "#4FFF3D",
-    "surfaceColor": "#000000",
-    "panelColor": "#000000",
-    "controlColor": "#34425D",
-    "frameColor": "#587090",
-    "textColor": "#F8FAFD"
+    "mainColor": "#120A1F",
+    "accentColor": "#2B3038",
+    "selectionColor": "#FFEA00",
+    "surfaceColor": "#120A1F",
+    "panelColor": "#1E1433",
+    "controlColor": "#27385A",
+    "frameColor": "#00E5FF",
+    "textColor": "#F9FAFF"
   },
   "effects": {
     "profile": "PREMIUM",

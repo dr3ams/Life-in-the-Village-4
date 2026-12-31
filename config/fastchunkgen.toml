@@ -17,6 +17,8 @@ maxViewDistance = "default"
 	enforceSafeWorldRandomAccess = "default"
 	# (Default: true) Fix vanilla world generation bugs.
 	vanillaWorldGenBugs = "default"
+	# (Default: true) If a thread fails inside a DataFixerUpper type rewrite, release the threads waiting on it with the same error instead of leaving them blocked forever.
+	releaseFailedDataFixerRewrites = "default"
 
 [generalOptimizations]
 	# (Default: true) Reduce allocations in hot paths.
@@ -31,6 +33,8 @@ maxViewDistance = "default"
 	optimizeScheduling = "default"
 	# (Default: 100000) Nanoseconds between chunk tasks run inside the tick loop. -1 disables.
 	midTickChunkTasksInterval = "default"
+	# (Default: -1) Chunks a player may have loading at once while exploring. Vanilla allows 4, each freed only when its chunk is fully ready. -1 matches the worker thread count (never below 4!!).
+	playerTicketSlots = "default"
 
 	[generalOptimizations.autoSave]
 		# (Default: ENHANCED) VANILLA, ENHANCED (save during idle time) or PERIODIC (every 6000 ticks). Keep the quotes.
@@ -41,18 +45,14 @@ maxViewDistance = "default"
 [ioSystem]
 	# (Default: true) Enable chunk IO optimizations.
 	optimizations = "default"
-	# (Default: 8192) Cached chunk writes before flushing to disk starts.
+	# (Default: 8192) Cached chunk writes before flushing to disk starts. Only used when replaceImpl is off.
 	chunkDataCacheSoftLimit = "default"
-	# (Default: 32768) Hard cap on cached chunk writes.
+	# (Default: 32768) Hard cap on cached chunk writes. Only used when replaceImpl is off.
 	chunkDataCacheLimit = "default"
 	# (Default: -1) Compression for newly saved chunks. -1 vanilla, 1 GZip, 2 Zlib, 3 none. Existing chunks stay readable.
 	chunkStreamVersion = "default"
 	# (Default: true) Check that the oversized chunk file exists before deleting it after each chunk save. Avoids an internal exception per save on Windows.
 	skipMissingExternalChunkDelete = "default"
-	# (Default: false) Allocation-free chunk writer. Cannot fire Forge ChunkDataEvent.Save, so mods lose their per-chunk data. Back up first.
-	# Set to false for the following reasons: 
-	# Incompatible with architectury@9.2.14 (*) (defined in fastchunkgen) 
-	gcFreeChunkSerializer = "default"
 	# (Default: true) Use the rewritten IO implementation.
 	replaceImpl = "default"
 	# (Default: true) Load and unload chunks off the server thread.
@@ -61,10 +61,10 @@ maxViewDistance = "default"
 	recoverFromErrors = "default"
 	# (Default: true) Fire Forge ChunkDataEvent.Save on async saves. Turning off may cause some data-loss.
 	fireForgeChunkDataEvents = "default"
-	# (Default: true) Fire Forge chunk data events and deserialize chunk capabilities on the server thread. Crash and data-loss risk on some mods.
+	# (Default: true) Fire Forge chunk data events and deserialize chunk capabilities on the server thread. Turning off risks crashes and data loss with some mods.
 	forgeChunkDataEventsOnMainThread = "default"
-	# (Default: true) Snapshot block entity NBT on the server thread when a chunk save starts. Disabling it WILL improve performance but will also cause many possible problems in modded environments.
-	serializeBlockEntitiesOnMainThread = "default"
+	# (Default: true) Write chunk section block palettes straight to NBT instead of through codecs. Same output.
+	directBlockStateEncoding = "default"
 
 [vanillaWorldGenOptimizations]
 	# (Default: true) Cheaper random instances during world generation.
@@ -85,6 +85,34 @@ maxViewDistance = "default"
 	identityPreservingDensityFunctionMapAll = "default"
 	# (Default: true) Build the surface rule tree once per worker and some less GC churns.
 	reuseSurfaceRules = "default"
+	# (Default: true) Skip post-processing fluid ticks and shape updates that provably change nothing.
+	skipNoOpPostProcessing = "default"
+	# (Default: true) Remember what height-independent flat caches answer for columns outside their chunk, and share it between neighbouring chunks. Checked against the original now and then, and switched off for good if it ever differs.
+	memoizeFlatCacheColumns = "default"
+	# (Default: true) Skip the block write after a post-processing shape update that changed nothing.
+	skipRedundantPostProcessSetBlock = "default"
+	# (Default: true) Reuse structure decoration groups and random spread positions.
+	optimizeStructureGeneration = "default"
+	# (Default: true) A weighted jigsaw element that already failed to place fails again: skip the retry and only repeat its random number draws. Same structures. Stands down next to Structure Layout Optimizer, which already skips repeats.
+	rewindRepeatedJigsawElements = "default"
+	# (Default: true) Skip surface rules whose only guard is a fixed height range (bedrock, deepslate, roofs) instead of testing them at every block. Checked against the full rule list now and then, and switched off for good if it ever differs.
+	foldSurfaceRules = "default"
+	# (Default: true) Write the stone, water and lava of new chunks straight into the chunk section instead of one block at a time. Same blocks.
+	writeNoiseDirectly = "default"
+	# (Default: true) Below the surface, where the surface rules only depend on height (deepslate, bedrock), apply them directly instead of tracking stone depth block by block. Checked against the full rules now and then, and switched off for good if it ever differs.
+	skipDeepSurfaceRules = "default"
+	# (Default: true) Faster biome parameter lookup with the same results.
+	flatClimateSearch = "default"
+	# (Default: true) Sample height-independent climate noise once per biome column.
+	columnClimateCache = "default"
+	# (Default: true) Sample the height-independent parts of the terrain noise once per block column instead of once per block.
+	columnDensityCache = "default"
+	# (Default: true) Hold the terrain noise interpolation arrays only while a chunk's terrain is being filled instead of for as long as the unfinished chunk exists.
+	releaseInterpolationSlices = "default"
+	# (Default: true) Drop a chunk's terrain noise state once its caves are carved instead of keeping it until the chunk is finished. Nothing reads it after that step, and it is rebuilt if anything asks again.
+	releaseNoiseChunkAfterCarving = "default"
+	# (Default: true) Drop a chunk's cave carving masks once its features are placed instead of keeping them until the chunk is finished. Features are the last step that reads them, and an unfinished chunk keeps two of them, 24 KB, for as long as it waits at the edge of the loaded area.
+	releaseCarvingMasksAfterFeatures = "default"
 
 [threadedLighting]
 	# (Default: true) Run light updates on a dedicated thread.

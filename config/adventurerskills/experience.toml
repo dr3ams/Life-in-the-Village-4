@@ -1,0 +1,49 @@
+# ADVENTURER SKILLS
+# Changes take effect after restarting the game or dedicated server.
+
+# LEVEL CURVE
+# XP required = min(level ^ exponent * multiplier + base-xp, maximum-xp).
+# Exponent: 0.1-6. Multiplier: 0-1000. Base and maximum XP: 1-1000000.
+[level-curve]
+exponent = 1.45
+multiplier = 3.0
+base-xp = 95
+maximum-xp = 650
+
+# MOB KILLS
+# Regular kills use dropped XP and max health. Passive animals give a fixed amount.
+# Multipliers: 0-1000. Maximum XP per kill: 1-1000000. Passive animal XP: 0-1000000.
+# Limit per chunk: 1-10000. Reset: 1-86400 seconds.
+[mob-kills]
+dropped-xp-multiplier = 0.65
+max-health-multiplier = 0.025
+maximum-xp-per-kill = 18
+passive-animal-xp = 1
+limit-per-chunk = 20
+reset-after-seconds = 120
+
+# ENCHANTING
+# XP per enchanting level reported by Minecraft: 0-10000.
+[enchanting]
+xp-per-level = 2
+
+# FISHING
+# XP for catching a fish: 0-10000.
+[fishing]
+xp-per-fish = 5
+
+# SPECIAL MOBS
+# Fixed XP per kill, instead of regular combat XP: 0-1000000.
+[special-mobs]
+wither-xp = 220
+ender-dragon-xp = 350
+warden-xp = 150
+elder-guardian-xp = 100
+ravager-xp = 50
+evoker-xp = 35
+
+# MINING
+# XP per naturally generated ore: 0-10000. Rare ores include diamond, emerald and ancient debris.
+[mining]
+xp-per-ore = 2
+xp-per-rare-ore = 6

@@ -5,5 +5,6 @@ PlayerEvents.loggedIn(event => {
     event.player.stages.add('starting_items')
     // Give some items to player
 	event.player.give('ftbquests:book')
+	event.player.give('usefulrecycling:item_recycler')
   }
 })

@@ -1,0 +1,50 @@
+
+[machine]
+	#Seconds to process a single item at the first rank.
+	#Range: 0.05 ~ 600.0
+	secondsOneItem = 1.0
+	#Seconds to process 64 items at the first rank. Smaller stacks scale evenly in between.
+	#Range: 0.05 ~ 600.0
+	secondsFullStack = 8.0
+	#How many times faster the last rank works. Ranks in between scale evenly.
+	#Range: 0.1 ~ 100.0
+	lastRankSpeed = 3.0
+	#Keep processing while the screen is closed. It always pauses while the player is offline.
+	runWhileClosed = true
+	#Ranks (1 = first) that unlock the 2nd and 3rd trash row.
+	extraRowRanks = [3, 5]
+	#true = the recycler has to sit in its own slot in the screen (open it without the item with /recycling or a keybind).
+	#false = carrying a recycler is enough.
+	recyclerSlot = false
+
+#Finds per 1000 worth of trash at luck 1. A normal mob drop is worth 1, so 1000 worth is about 16 stacks.
+#Common and uncommon are multiplied by the rank's luck, rare and epic by luck x luck.
+[rewards]
+	#Experience per point of worth (a normal mob drop is worth 1).
+	#Range: 0.0 ~ 1000.0
+	xpPerWorth = 0.2
+	#Range: 0.0 ~ 10000.0
+	commonFinds = 15.0
+	#Range: 0.0 ~ 10000.0
+	uncommonFinds = 4.0
+	#Range: 0.0 ~ 10000.0
+	rareFinds = 0.6
+	#Range: 0.0 ~ 10000.0
+	epicFinds = 0.06
+	#Worth that has to be recycled for one Compacted Cube. 0 = no cubes.
+	#Range: 0 ~ 100000000
+	cubeWorth = 1000
+	#Chance that a cube holds an epic find instead of a rare one, multiplied by luck.
+	#Range: 0.0 ~ 1.0
+	cubeEpicChance = 0.1
+	#Rewards for discovering finds.
+	collectionRewards = true
+
+[ranks]
+	#id, items recycled, jam chance, luck, experience multiplier. A jam burns the item for nothing.
+	ranks = ["novice,            0, 0.100, 1.00, 1.00", "journeyman,     1000, 0.090, 1.10, 1.04", "craftsman,      3000, 0.080, 1.20, 1.08", "expert,         5000, 0.070, 1.30, 1.12", "specialist,    10000, 0.060, 1.40, 1.16", "professional,  15000, 0.050, 1.55, 1.20", "master,        20000, 0.045, 1.70, 1.25", "artisan,       30000, 0.040, 1.85, 1.30", "elite,         40000, 0.035, 2.00, 1.35", "legend,        50000, 0.030, 2.15, 1.40", "mythic,        75000, 0.020, 2.30, 1.45", "grandmaster,  100000, 0.010, 2.50, 1.50"]
+
+[interface]
+	#Messages when a run ends with the screen closed, and on rank-ups.
+	messages = true
+

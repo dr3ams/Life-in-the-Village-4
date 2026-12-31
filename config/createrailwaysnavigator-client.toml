@@ -8,6 +8,8 @@
 	#Display Time Format. (Default: Hours 24)
 	#Allowed Values: HOURS_24, HOURS_12, TICKS
 	time_format = "HOURS_24"
+	#If active, copied display configurations will be placed in the computer-wide clipboard and when pasting display configurations will be taken from the computer-wide clipboard.
+	use_native_clipboard = false
 
 	[createrailwaysnavigator_client_config.general]
 		#[in Ticks]
